@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-23T17:16:49.971363+00:00",
+  "updated_at": "2026-11-29T02:00:11.228922+00:00",
   "method": "官方公開頁面文字擷取；片段為自動候選，絕不直接寫入已核實能力。網站不可讀取時保留既有人工核實證據。",
   "pages": [
     {
       "company": "KLA",
       "url": "https://ir.kla.com/news-events/press-releases/detail/9/kla-announces-enhanced-portfolio-of-systems-for-advanced",
-      "checked_at": "2026-11-23T17:16:49.971363+00:00",
+      "checked_at": "2026-11-29T02:00:11.228922+00:00",
       "status": "fetched",
       "matches": {
         "3d": {
@@ -34,7 +34,7 @@
     {
       "company": "Camtek",
       "url": "https://www.camtek.com/markets/advanced-packaging/",
-      "checked_at": "2026-11-23T17:16:49.971363+00:00",
+      "checked_at": "2026-11-29T02:00:11.228922+00:00",
       "status": "fetched",
       "matches": {
         "3d": {
@@ -63,7 +63,7 @@
     {
       "company": "Camtek",
       "url": "https://www.camtek.com/products/eaglet-ap/",
-      "checked_at": "2026-11-23T17:16:49.971363+00:00",
+      "checked_at": "2026-11-29T02:00:11.228922+00:00",
       "status": "fetched",
       "matches": {
         "3d": {
@@ -91,7 +91,7 @@
     {
       "company": "Onto Innovation",
       "url": "https://ontoinnovation.com/products/dragonfly-g3/",
-      "checked_at": "2026-11-23T17:16:49.971363+00:00",
+      "checked_at": "2026-11-29T02:00:11.228922+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {
@@ -130,12 +130,12 @@
       },
       "changed_since_last_scan": true,
       "page_title": "Sub-Micron 2D/3D Inspection + Metrology System | Onto Innovation",
-      "page_text_hash": "2b2fd5973fb3d75baeabd30426cf7eea3672ac8a02135affad207427d706e2d4"
+      "page_text_hash": "ac3954fa2cd17075cc0474978f157a80b599d89cfebd6f90fef3836792126ea0"
     },
     {
       "company": "由田",
       "url": "https://www.utechzone.com.tw/",
-      "checked_at": "2026-11-23T17:16:49.971363+00:00",
+      "checked_at": "2026-11-29T02:00:11.228922+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {
@@ -147,14 +147,14 @@
           ]
         }
       },
-      "changed_since_last_scan": false,
+      "changed_since_last_scan": true,
       "page_title": "由田新技股份有限公司",
-      "page_text_hash": "8983b7bea4cef94399f02c3c5398a96f4ef936495d88e9e85e0c1dd27d9d006c"
+      "page_text_hash": "af9f9e30dcd80cc7e68cb04cdedc5e34bb1feaf67e4c0bce48f241e277efadbc"
     },
     {
       "company": "牧德",
       "url": "https://www.machvision.com.tw/",
-      "checked_at": "2026-11-23T17:16:49.971363+00:00",
+      "checked_at": "2026-11-29T02:00:11.228922+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {
@@ -187,7 +187,7 @@
     {
       "company": "SixSense",
       "url": "https://www.sixsense.ai/product/",
-      "checked_at": "2026-11-23T17:16:49.971363+00:00",
+      "checked_at": "2026-11-29T02:00:11.228922+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-24T01:17:19+08:00",
+  "generated_at": "2026-11-29T10:00:36+08:00",
   "model": "gpt-4.1-mini",
   "title": "倍利科技本週決策封面",
   "focus": {
@@ -28,9 +28,9 @@
       "company": "Micron",
       "priority": "高",
       "impact_type": "擴廠動態",
-      "evidence_summary": "Micron於新加坡HBM先進封裝廠首次設備進駐，廠區計畫於2027年初開始產出。",
-      "beli_implication": "推論：倍利可關注HBM先進封裝廠設備需求與導入時程，提供相關檢測系統或設備商機。",
-      "next_check": "Micron後續設備購置節奏及對AOI、AI缺陷分類設備需求為何？",
+      "evidence_summary": "標題顯示Micron在新加坡HBM先進封裝廠完成首批設備導入，意味擴產正在推進",
+      "beli_implication": "推論倍利如專注先進封裝設備驗證導入，Micron此擴廠可成商機潛在機會",
+      "next_check": "確認Micron新加坡HBM廠對AOI或相關檢測設備需求與合作廠商狀況",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
@@ -41,29 +41,29 @@
           "source": "Singapore Economic Development Board (EDB)"
         },
         {
+          "id": "7d301230fcabe92560",
+          "title": "Micron's First Tool Moves Into Singapore HBM Plant as Taoyuan Labor Standoff Becomes Biggest Variable for Expansion - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KYmFnYlhwQlp0MnhvMGhubkRaNUppLUY4c0RkT0JiOXBuLVAxRTFyUi1wVzZxa3VzOTVCQUVMX3RxYnVTWmxRTldHSjVxRWtsUVdRVGJ0aDFMMzROczR4QjA0M3hrbUN3Rk92Vk5hOXZndGNCV0E?oc=5",
+          "date": "2026-11-20",
+          "source": "BigGo Finance"
+        },
+        {
           "id": "488cb5aec46fe4a0e2",
           "title": "US Micron moves first tool into Singapore HBM packaging plant, output due early 2027 - TNGlobal",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmtGSGVTNm83ZGl1eXRRb0JBZTROdG01T3B2SWNmV1c4NGI4Mk9ndHl4R24xN3RFdHFRUDBZMlE3MzRvZWszMTZnTnVPd2dBY2ZlZTlsUXJGU1c0c0lOSDh3YzZSeHRNbm1hNEVkT3RrNXV2RFF5NXpUSTV3NEpmanBvcHYwU0lMQjRHMjhtS1EzNnhIVFVXdVpoVkktZ2V4MVZ4MGtWZU1XZ0hnMUhhNC1sWnhKc1AxbGp3?oc=5",
           "date": "2026-11-20",
           "source": "TNGlobal"
-        },
-        {
-          "id": "052477fb9b2c13b3b2",
-          "title": "[News] Micron Singapore HBM Plant Receives First Equipment Ahead of 2027 Output as Taoyuan Labor Dispute Persists - TrendForce",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQlg3cUNlSkI1T2Y5b3VxLVhSUDRxaUR3S1pydGpoX3NWQkI1R2pNX09oOHpqcEkwU0l0V1F4dE41ZDlBODJSM0JSVTBKNG5QQUtQVjVKWHlkVFNjQ2dGMktKVmpWcXd4OC1nVlpEUHJBSmdWbzV1RzFJX0UwZmdxRzhyeWNaSTllZ3R5LVkyV2xIblRTQ3I1aUFobmc1V3FxZ1Rsa2VQSVFyc2Q5NnJUS1dCOTFKT3FURXBXRlRIdDNHSDNMcEtmZ3Awd1M5Z0w3RkswYXRTVm1leDEyVkJoUDBpN1RtTTNjdVlz?oc=5",
-          "date": "2026-11-20",
-          "source": "TrendForce"
         }
       ]
     },
     {
-      "headline": "Samsung布局3D Cube-H先進封裝及擴產計畫",
+      "headline": "三星計畫2027年初推出3D Cube-H先進封裝",
       "company": "Samsung",
       "priority": "高",
-      "impact_type": "擴廠動態",
-      "evidence_summary": "Samsung計畫2027年初推3D Cube-H混合鍵合先進封裝新技術並同步擴充封裝產能。",
-      "beli_implication": "推論：倍利應留意三星先進封裝對先進AOI和3D量測設備的需求。",
-      "next_check": "三星3D Cube-H封裝導入時間點及設備驗證與導入時程？",
+      "impact_type": "先進封裝",
+      "evidence_summary": "標題指三星研發新型3D堆疊封裝技術且2027年初計畫推展，代表先進封裝技術趨勢重要進展",
+      "beli_implication": "推論此新先進封裝技術增強封裝測試及AOI需求，倍利可持續聚焦相關設備技術趨勢",
+      "next_check": "確認三星3D Cube-H封裝測試需求與是否涉及AI缺陷分類設備",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
@@ -79,98 +79,98 @@
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYnBRanVnbXI5b0o2MmdVZDhOR0NicWJoUEl4Y0lkWC1IUHEyNlA1Wm16N0ZpbG5IUV9LVUxZdnFuY1AzX1lFWk5YY0ZlUGw1VldKQ3ExMDdRVWZtSjBqQm9RZm9oQWVzVVhNYVM1aWRfOEVYVUdsNGRoSnFubDZzZ2tGQmphVnFNQUxQVXAwaU1QajEybU5OODBDUlRMb1lGc2JONDF5Qkt0VWUzenJYT0RwWE8wVF83dDZqQjljLUd6Z3c?oc=5",
           "date": "2026-11-13",
           "source": "TechInsights"
-        },
-        {
-          "id": "bb811d025b41026084",
-          "title": "A ‘semiconductor heart’: HBM hub in Chungcheong ... Samsung bets on advanced packaging - 매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82OE5WYVZzOEgxbzVSVU9LR0pNcnJLVVc4eDhKNzJIZVVoaUVMTlphSWlDSk1BVF82clRLZFFIM2F0T2NLdmhnTk5ocUY5bGRpNU5j?oc=5",
-          "date": "2026-11-12",
-          "source": "매일경제"
         }
       ]
     },
     {
-      "headline": "SK hynix推動全晶圓良率檢測及HBM出口主導",
-      "company": "SK hynix",
-      "priority": "中",
-      "impact_type": "技術趨勢",
-      "evidence_summary": "SK hynix採用全晶圓檢測技術強化良率並以HBM貢獻逾42%晶片出口，並規劃擴充供應鏈。",
-      "beli_implication": "推論：倍利可聚焦AI缺陷分類、全晶圓檢測相關技術及應用趨勢。",
-      "next_check": "SK hynix在AI缺陷檢測及全晶圓檢測技術應用細節及驗證進度？",
-      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
-      "sources": [
-        {
-          "id": "48a41995367b38cb5d",
-          "title": "South Korea's MIR Tech Takes On Chip Yield: A 33-Year SK Hynix Engineer Bets on Full-Wafer Inspection - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZlVXRzNoZDgxZDNsNjU1YkFPY2ZOXzN0R2Q3LTZZSHI4eTR1d3M0VVdpMFpxZGc2Zmw2bHVRQ0FZUklmOC04enBUeUR1c0VFbE83aUVKZWM0dlluNFltNHVYcFgxMU4yRy1qZjJWMXMyRnFWZ0E?oc=5",
-          "date": "2026-11-20",
-          "source": "BigGo Finance"
-        },
-        {
-          "id": "8495200fc46d32dbf3",
-          "title": "South Korea's SK Hynix Says HBM Drove 42.8% of Chip Exports; 'Trinity Fab' to Broaden Supplier Ecosystem - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTZNUWpfTzVqRFg2bWpCbWVtS0x1SC1tMEVma0xkNkt4Sjh4OXB0cHNZdUtoUXVEMHlDWlFMQmNJcGRuYmhxSjlGdFhfYkRlSFo2SVZqS3hKX2twYW14eFI2ZTVRMnM4dHVFRWFmQmNEeWNyenc?oc=5",
-          "date": "2026-11-19",
-          "source": "BigGo Finance"
-        },
-        {
-          "id": "d51d718d9e2b335913",
-          "title": "SK hynix’s HBM, developed with local suppliers, helps drive ‘$1 trillion in exports’ - 더글로벌기빙뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FSlowRGNhYlZENm94QXU4US1vSEMzbUllcnA3SzBudk9iOTFzR0JrZnZ6alJfUTdlU0szQjA1QmRNOUFjMTVkVXRyQTVTM2ZtZ3c2bQ?oc=5",
-          "date": "2026-11-19",
-          "source": "더글로벌기빙뉴스"
-        }
-      ]
-    },
-    {
-      "headline": "GlobalFoundries美日合資廠摩登化擴產與智能化導入",
-      "company": "GlobalFoundries",
-      "priority": "中",
+      "headline": "台積電推22.6億美元德州先進晶圓廠計畫",
+      "company": "台積電",
+      "priority": "高",
       "impact_type": "擴廠動態",
-      "evidence_summary": "GlobalFoundries於紐約展開100億美元擴產，並嘗試在晶圓廠導入人形機器人提升自動化。",
-      "beli_implication": "推論：倍利應關注半導體產線用智能檢測及機器人輔助設備需求。",
-      "next_check": "GlobalFoundries智能化設備導入計畫具體時程與標準？",
+      "evidence_summary": "標題揭露台積電大規模投資新晶圓廠或先進封裝相關設施，擴充產能以因應未來需求",
+      "beli_implication": "推論台積電擴廠將帶動設備驗證與採購時程，倍利應重點掌握與台積電協力廠商需求",
+      "next_check": "台積電德州廠具體投資細節及設備導入時間線為何？",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
-          "id": "91327ed7c839989c75",
-          "title": "GlobalFoundries starts New York expansion with U.S.-Japan fab - Spectrum News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLTJyaXphS1dnR083alppT0hQWS1MN0ZqUi1naUZGUTB6OHZVN2N3ZEtOeVhGclM3dEdRbHZYdHJvSWM4NzdCQ1V5WlhCUmRWVGlaWFNZb3o3ZElpU3lZN3FkMWlicjVCVEFSNHlwR0hoR1k0YmVLbHpXbk12TXpkSEdzY1VGUkZNdTN1dFdJSjZDOGZSUnoxNjhOV1B0S191bGl2ekE3T1c5d3BEUlhlN1JGWDIzUTI5SmNJ?oc=5",
-          "date": "2026-11-13",
-          "source": "Spectrum News"
+          "id": "0909924c297b151e65",
+          "title": "[News] Trump to Join TSMC’s Arizona Expansion Ceremony; Jensen Huang’s Possible Visit, Fab Plans in Focus - TrendForce",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdEpfd2RrbG1mYy1hS2xVSDVQSUVob29reXVQYVU2NXl2bHU0NWdaU2hXQ2ZMaFZUOWh2dkJiTFBtblVmQnF4eUpsZUd4V2tlWEhhY21wZWIxU1VrcFFhaUNPS2ZNUHA3T3F6ZTZqRXNPNEVKSTVsdjVCWTdBZ2VmVnZoOWF2d2k0ZlpGUWFSdGtBWHh3QWZRaWNaSGEzaFV4ZUt0cTE1TzBERGwyZ0hENTRyaTU2VXJGOTR0V09VQ2RKOU5tU2hHN0phUkZjWFNxZWFZNmlUWkFuY28?oc=5",
+          "date": "2026-11-26",
+          "source": "TrendForce"
         },
         {
-          "id": "56b0bddff370005757",
-          "title": "GlobalFoundries Breaks Ground on $10B New York Fab - Construction Owners",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0hUdjFRTmNpY2pLOFdIYmVCQlg4ZzdfekIyUmd5NklkVlVhZ2ZqVlFwRG82MWVSVWgwQVdSOXhWU2szclNBWUtObW1UOWR2TjdhcDFkOVpoT2pNZDdzaFVtVkJIUWZTcVZmRkhyRkx4V29ZUWdwUVZMS25iSFg4QUZka1h4alhyTTJkY1VFdXlCUjZlSWtjRGpjcXBFYnBzbUFRNG43ZDBTcFRkdFhiNUE2aw?oc=5",
-          "date": "2026-11-19",
-          "source": "Construction Owners"
+          "id": "c0d078a53bebef5fe9",
+          "title": "TSMC proposes $22.6B advanced wafer facility in Texas - Manufacturing Dive",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlV4Y1Y5RGVPYXE1NFpfTkRZSlFjamhzVlpXN1VOUnM5aHA4RXhhRVE5d0lDeDJnNE1uODk4T2pJeERUcVZHUktQaldKLTk5NWVZUExyX2N6d18zMW5zZXFjS0dDbFg3MGJxMjZ4WE9GQ3BzSnBwR21lZlNQako4X1JLbmx1MHJVMVpCd0NXczV3MVl5NDlUMENaLTVHTEsza1hKTmNNZVlOcHJf?oc=5",
+          "date": "2026-11-25",
+          "source": "Manufacturing Dive"
         },
         {
-          "id": "a17408310fa0428413",
-          "title": "GlobalFoundries to test using humanoid robots at its semiconductor fabs - Albany Business Review - The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUE0MjlmS1NKNmVkTUJ0WG81NzJUa3l5aGhBNjhkNGM0bFVQRjZSU2RIdm11OHpJbHpEVl9FLTlpS2tSdVNocEJEd2NKNU5GM284cnZxcDRBQkFaYmc2ZDRtRVk4Q2FaU0d5ZnZjWGNmNjFBbzcxcGtQZzlLenBIdVY0a21nMmVkX3RqSmVmNWl0MlZXX29JUWhR?oc=5",
-          "date": "2026-11-17",
+          "id": "7594200b1adfddd3f6",
+          "title": "Trump to visit TSMC in Phoenix as chip giant weighs expansion - The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU09HYnAtZFpReXAwY3ZiZXpHOFpISEFXcUpEQkxTLUpXWVZSMmx4bHFXc3hmU01JRTRRMzRTU05vZEJ1QXEyWUFFVG91U2NEcmZNempTdmpvMk1yRGV4em82anpVMFU0aUEtNGQwb1pVblFtenBCejFKUmEwUXNJMnBwYW92N1R4NXB1R0stdDFPNDdqb1hLZnNRMnFxdnBidVQxckNPMlc?oc=5",
+          "date": "2026-11-25",
           "source": "The Business Journals"
         }
       ]
     },
     {
-      "headline": "Camtek獲分析師看好，受惠先進封裝檢測需求升溫",
-      "company": "Camtek",
+      "headline": "多家公司推進AI檢測技術擴展實時視覺檢查",
+      "company": "多家公司",
       "priority": "中",
-      "impact_type": "檢測設備",
-      "evidence_summary": "先進封裝市場需求帶動Camtek檢測設備股價上漲與分析師評價提升。",
-      "beli_implication": "推論：倍利應密切追蹤先進封裝AOI及相關檢測設備市場變化提供策略參考。",
-      "next_check": "Camtek具體先進封裝檢測設備導入客戶與技術對應方案？",
+      "impact_type": "AI 與技術",
+      "evidence_summary": "報導提多家公司新增AI影像檢測及即時視覺檢察資金注入，帶動檢測設備技術升級",
+      "beli_implication": "推論倍利可關注ADC、AOI領域AI技術能力與合作機會，促進技術升級",
+      "next_check": "市面上AI即時視覺檢測設備技術趨勢及市場接受度如何？",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
-          "id": "7e7c8a741fb7379549",
-          "title": "Advanced Packaging Demand Lifts Camtek Stock Case After Analyst Upgrade - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdG91SC05a0lmOG1oSXpjOHREVDIxQ3FpVUhUemtKYmRXM3BuQXU0ejl1MW1wMnVaZ2NRWURkTy1rYjI1RldYdGZaTW0yb2pGQjdVVlh4c0NZdmNRei1LM1d3b3ZETG44NFAyWlpQam5Sd29BT3ROaGMwd3Y0N0dWTXE1VHdJekI0b1dhaUxvZUhIeEJoODFFSnJjUC1Sd0xKd1Z1cWpB?oc=5",
-          "date": "2026-11-21",
-          "source": "Yahoo Finance"
+          "id": "141b66c7a356ffa329",
+          "title": "Tristar AI Raises $12.4 Million to Expand Real-Time AI Visual Inspection - Metrology and Quality News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW1zaGhTUVRSc0xydUp2ZFRwWHBDZFRnRHJiNjZMYXF5UVV6WkVfU25UeEpZQW1zT3Q4ZVcwcmU5SWo3SDFvYlZIS005SndBc19PM0VjWUZPR0licWFNNzJVNnA1U1NKcXlWUHBWc2ZLVWFlT3BWZFdoMFFIanRWOWxJN2ZieUk2bXhUdlpaa2ZISm9IVUJSMV9zaw?oc=5",
+          "date": "2026-11-18",
+          "source": "Metrology and Quality News"
+        },
+        {
+          "id": "c128ae094793599637",
+          "title": "AI Chip Race Moves Beyond HBM to Advanced Packaging - Korea IT Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90ZmNaYnE3eUVyQnBiOEg3RFU0d3pxMXJBX0NDZEMxMzl0cDEwRTJaUnE0R1hEakEwU3hUUDFpQ2Q3LU5hVXRJMnE4aDN1VkJiYk5FQXA2LWtpM2kyRHVIajV3WVVzRy12Wi1WTjVRUmo?oc=5",
+          "date": "2026-11-08",
+          "source": "Korea IT Times"
+        },
+        {
+          "id": "86de08374e68afc171",
+          "title": "AI feature detection designed for routine microscopic inspection - Laser Focus World",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU25fNWtkUEVxQmlKMVdtMmZNSWRZTldoRTZmbkg3NUZtNXQtMmtJRzBJUTdmeVN2TWwzeEZCZ2hjOHdNM3NmYlZZNzU1RXplOE50NWd6dm4zbUhxWHEzeUlKYmNGbXJrSUJYeWdQRWpNUldNODIzZEZXX2VCaU1yNl94YjVvc1doVWI3MmtYR01LYllmNmpZTjc0cjNoYWJ3VGg4aEViVHhtb0dXRUs4Q2NUclEwemJTVmNvS1Z4Q0VGaEJqQ3R3TlJfWUZnbmNjSjhnRzRlV3JqWE1UamRVSUJVN0R2TDJLS2g4?oc=5",
+          "date": "2026-11-23",
+          "source": "Laser Focus World"
+        }
+      ]
+    },
+    {
+      "headline": "Intel展示先進封裝及AI良率控制技術",
+      "company": "Intel",
+      "priority": "中",
+      "impact_type": "擴廠動態",
+      "evidence_summary": "Intel在SEMICON West展示先進封裝相關量測、包裝測試與AI良率控制，彰顯技術升級趨勢",
+      "beli_implication": "推論Intel技術發展加速推動高端檢測設備導入，倍利可關注相關設備需求切入點",
+      "next_check": "Intel先進封裝測試方案與AI良率控制應用細節為何？是否涉足新檢測設備驗證",
+      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
+      "sources": [
+        {
+          "id": "3dcd63a014e1d0ed3c",
+          "title": "Intel Foundry at SEMICON West 2026: Metrology, Packaging Test and AI Yield Control - News and Statistics - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2ltS1R1Zk1sNWl2TjR0SXp5cGFQWk04TV9fVmVYbXJCRUtheEdheFFLbkJxQm5vX25mSDlpYW55M05CQllvMlNQYjN6Nllzbk1FQUdKNGFUMW01UmY1NW5SWFdRc1BESTJfakJYODJ4SkUxWldIRFFUeUsyd2tLejZOVndLYWJxeG5maVVmdUd4SlItRm9lQXVfOVMwTF9tTkdwMF9TbmNWQnhr?oc=5",
+          "date": "2026-11-19",
+          "source": "IndexBox"
+        },
+        {
+          "id": "454cc9bcd19f6922c0",
+          "title": "Exclusive: Could An “AI Nose” Have Stopped Intel’s $600 Million Israel Fab Disaster? Inside The $9 Million Bet By Ainos To Give Chip Factories a Sense of Smell - Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUmpINUpEZ2dsUHRHaHU3S3hvemhZLTVDMW9MOFl2S0d4OTZLMjZxU0s0cnUxMUg5Uk0zX0o0QzN5enJGWmNJbFdfR0xUUVZhZkplaGc1ai1UTVF5SS13TjVYSUMwLV80SFVOSnpXdGd1Xzk4NXprNEdYSm9yYzRhZFlQZUJOaFBfZmNuaE00TE01M0JyT0xWNzB3MHdCQjliY2lJcmhBMWxJZUZ3SzRaQ0U5a2xUcXVuZjh1aEZJS2NCZEJ2VVFhZ1JDZGVsUmM1X2lfZGx4Sl8zV1k4R0pSY0h6WEFWUGxhVjVkZnNkS0hSeTI3QjVRRUhGU2p5WThvWjlKN9IBigJBVV95cUxOUEVjR2p3eGxkWWVQMXFqN1FkYU05M0syQUZnRXdQSnFBN0huaTNYSW1xN1BPX1RhV0ZxVHItZVlqbFFQRTNvQzR6cnVlU0p2OHBSVzhPZVcyS2JybW1FdC1yZElrY1BlYlNqQkZrS0RhZGJQTVRLYmpyUWNXSDRzTEo3RnJrTDJyczVyWjdaMmg3ZkFVV3RCblF0R2xCTHFTV1RvOWlXMG1XYWlCaUF3UWFZbER2S3JTYTNtWUlWeU5vRzd1ZmZvR293TmJ0Nkhocm9uVllVVFA0c3VzNTlleGpUWngtU1ozdk1va2hOZ0RwWU9PS3J1TlFPZE56S042bU5Uc3RtdWg3UQ?oc=5",
+          "date": "2026-11-22",
+          "source": "Wccftech"
         }
       ]
     }
@@ -178,50 +178,50 @@
   "actions": [
     {
       "priority": "本週優先",
-      "owner_suggestion": "業務/FAE",
-      "question": "Micron新加坡HBM廠後續設備採購方向與需求時間表？",
-      "why": "聚焦HBM先進封裝新產線設備採購帶來的短期商機"
-    },
-    {
-      "priority": "本週優先",
-      "owner_suggestion": "研發/PM",
-      "question": "三星3D Cube-H混合鍵合封裝技術相關測試與導入需求細節？",
-      "why": "技術創新可能驅動倍利新檢測產品開發和應用"
+      "owner_suggestion": "業務",
+      "question": "Micron新加坡HBM廠的設備採購與AOI、ADC需求詳情？",
+      "why": "確認Micron擴產帶來的設備需求，挖掘商機"
     },
     {
       "priority": "持續追蹤",
       "owner_suggestion": "研發",
-      "question": "SK hynix全晶圓AI缺陷檢測技術現況與未來標準？",
-      "why": "相關技術趨勢可指引倍利產品方向調整"
-    },
-    {
-      "priority": "持續追蹤",
-      "owner_suggestion": "管理層/業務",
-      "question": "GlobalFoundries智能自動化設備規劃與合作機會？",
-      "why": "機器人與檢測設備整合趨勢值得關注"
+      "question": "三星3D Cube-H先進封裝關鍵檢測技術及AI缺陷分類應用情形？",
+      "why": "掌握先進封裝最新技術發展，強化產品技術對接"
     },
     {
       "priority": "本週優先",
-      "owner_suggestion": "業務/FAE",
-      "question": "Camtek先進封裝檢測設備的市場動態和客戶群？",
-      "why": "市場及競品動向為倍利業務策略參考重點"
+      "owner_suggestion": "FAE",
+      "question": "台積電德州新晶圓廠的設備導入時程與技術標準？",
+      "why": "提前擬定設備驗證支援方案，爭取合作機會"
+    },
+    {
+      "priority": "持續追蹤",
+      "owner_suggestion": "管理層",
+      "question": "AI即時視覺檢測市場趨勢與關鍵供應商技術優勢？",
+      "why": "指導技術發展策略及投資方向"
+    },
+    {
+      "priority": "持續追蹤",
+      "owner_suggestion": "PM",
+      "question": "Intel先進封裝與AI良率控制具體應用與合作可能？",
+      "why": "評估新應用場景擴展產品線可能性"
     }
   ],
   "risks": [
     {
       "level": "中",
-      "title": "晶圓代工與先進封裝廠產能不及預期或推遲",
-      "detail": "多家廠商積極擴廠與新技術導入，但勞動爭議或原料缺乏可能影響擴產時程與設備裝機，造成市場需求波動和商機不確定。"
+      "title": "台積電德州廠投資時程及設備需求變動風險",
+      "detail": "台積電新廠計畫規模大，若政策或市場環境變化，可能導致投資時程延遲或需求調整，對倍利相關設備商機產生不確定性"
     },
     {
       "level": "中",
-      "title": "AI缺陷檢測與全晶圓檢測技術轉換風險",
-      "detail": "先進的AI檢測與全晶圓檢測技術推廣尚處早期階段，標準化及導入時間可能延遲，影響相關設備採購節奏和技術優勢損失。"
+      "title": "AI檢測技術市場競爭加劇風險",
+      "detail": "多家公司投入AI缺陷分類與視覺檢測技術，倍利面臨技術快速更新與競爭對手壓力，需持續技術創新保持競爭力"
     },
     {
       "level": "低",
-      "title": "全球半導體設備競爭激烈風險",
-      "detail": "先進封裝及檢測設備重要廠商眾多，技術突破與新進入者可能稀釋倍利在市場的競爭力與訂單來源。"
+      "title": "先進封裝新技術落地不確定性",
+      "detail": "三星等新封裝技術雖具發展潛力，但量產穩定性與市場接受度待觀察，倍利應留意技術趨勢與客戶實際採用情況"
     }
   ],
   "disclaimer": "此封面僅根據公開 RSS 新聞標題進行初步推論；未交叉核對全文、企業官方公告、機型規格或客戶資訊。所列商機、產品應用、建議確認方向與風險均為假設，不代表倍利已具備相關能力、已有客戶採購需求或取得訂單。禁止放入任何未公開的 Intel／客戶或公司內部保密資料。"

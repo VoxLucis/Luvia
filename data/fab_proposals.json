@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-11-24T01:16:44.652800+08:00",
-  "scan_status": "6 個廠區已執行搜尋；雜訊排除 5 則；新增 0 筆；AI 比對完成（僅標題層級，須人工查證）；RSS 警告 0 項",
+  "updated_at": "2026-11-29T10:00:05.495805+08:00",
+  "scan_status": "6 個廠區已執行搜尋；雜訊排除 8 則；新增 1 筆；AI 比對完成（僅標題層級，須人工查證）；RSS 警告 0 項",
   "warnings": [],
   "proposals": [
+    {
+      "id": "53509d3d82ed8aa2",
+      "project_id": "tsmc-az-fab2",
+      "project_name": "Arizona Fab 2",
+      "current_stage": "設備進駐",
+      "current_summary": "台積電於 2026 年第三季法說表示第二廠建築工程已完成，正在進行設備搬入與安裝。",
+      "latest_verified": "2026-10-15",
+      "title": "Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant - 24/7 Wall St.",
+      "source_date": "2026-11-27",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXBCM01wNWZqejdvRVNVNWZwQW1fNWVTb2J2dGo5aFpJZ2lVWmtrNUVvNnZaRThlX3NlYkstSjF3T2JBSy1KRDFILWt2TFJ2cW1mMEpaV3hXVzNieURJODcwNHdtTV8weTlKZWp1c3VIalRIOVZfbHdqOEtNVW04Tl9vR3RFVWJKNEhHUXNwaUdZYXhjNUtQVjZ3WnZkdEFzSnpXQVlNc2RNNk9SRl9WVC1SN0Q?oc=5",
+      "source_name": "24/7 Wall St.",
+      "status": "pending",
+      "first_seen": "2026-11-29T10:00:05.495805+08:00",
+      "comparison": "標題提及舉行動土典禮，與現有階段「設備進駐」不符，可能顯示該廠尚未進入設備搬入階段。",
+      "proposed_stage": "保持原階段",
+      "ai_status": "AI初步比對（未查核）",
+      "relevance": "中"
+    },
     {
       "id": "0c94e4bc986bf784",
       "project_id": "ase-renwu",
