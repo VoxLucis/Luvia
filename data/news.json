@@ -1,7 +1,1207 @@
 {
-  "updated_at": "2026-11-29T09:59:40.924795+08:00",
+  "updated_at": "2026-12-06T10:01:59.826866+08:00",
   "mode": "automated-candidates",
   "items": [
+    {
+      "id": "fcdf8630b6e80bc0a3",
+      "title": "Onto Innovation (ONTO) Dropped, So What Is Drawing Attention Now? - Simply Wall St",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Onto Innovation",
+      "region": "全球",
+      "date": "2026-12-06",
+      "source": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM2ZTQnlsdE1WaDJrSUdfRnAyQ25oYU5Ha0dJS1BBT3FzYVlxYmx4cHMyOHl3eEF1aThvUTFveVFWcHUtSUpaTGYxQTMxU21wSjJzbURmc01fLURDQTRNUk9vTzhGdHFJVW9EYkN0UmRTUTg1Y3FyVWlkZGtEaXBYWXBxUGFTT05HRVhIdE9sZnlSTGQ1clh3UDViMUJFTDdGd1o3R0lCSElGX3F1aTNEak5uUjZkRXBLMFkzQ1RRaThNZG1ZU3ZlODF0ZWxEUzhsYTZvUNIB2gFBVV95cUxQaDVDUXRYSE44aElSTU1NSW9BMFZlT2syd0JEdVdMMEZDTWFPMllfQU04SzBibl9DZjJaOEFfbDhUVWlPQmRnWGxpRHZBck1XbTlnVUswMWZzWGtlVnFkUldpOFNPZEdYY1dFSVYzUjZDMGJYUnVJRnM1LTQ2WlhJLUxIVW5ZSU85Vmg4UGhDMGVZcTNMbWhHM0kzRjZneXlCMEpRcURZNDJfODJaLWVJclhpTWxwT01BbUFsaHV6RTYxUmctZDlxanpHY0l5UDJ1bm10RXFWSWV2Zw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Onto Innovation"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "c22804a0ab45133505",
+      "title": "Trump celebrates Arizona chip boom, claiming credit the CHIPS Act earned - Arizona Mirror",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "美國",
+      "date": "2026-12-05",
+      "source": "Arizona Mirror",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTk2b0p5UHdocW5vendyZnZlcGlpMFl3Wm5LQk41S1NJeGxydktVajlzd29ZNEFfMExXWU5VTGVUQW1VUUhLVUxwOU9kVUhKR0ROeVB5U2ZSYUxzZlJXaUs0a2RTNzFfcTg2UmtmM0JhUkFXYl95bE10NFlUOFJrNjBaYnNUcGRSZjNrcEJONTgzWWU4ZHRNNzZlUVpEQ29HZklxdTBvdw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "739b93c8f8274dae6c",
+      "title": "Trump touts chip investment at TSMC groundbreaking while skipping mention of its largest customer - The Business Journals",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "台積電",
+      "region": "全球",
+      "date": "2026-12-05",
+      "source": "The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQjdsQlBuZXJFcnNCX25JdlR5TUthQWN3Y1otbGRYVGpfMElCYjVGbUJfSko2Q2l1Y2RaV0RIcktxbE9yazZIQlU3T1Nldm1oVW83amt4MGZtbUktR21GVDdaU2lsTlhkdWNmMDRodWVDMlQwX3VZajVCUTZqZDRBLVFOUFBRRV9JQUpDZnNuQ0VHVmxadzFmOW9kTTJmQk81Z3BBeUJ3SFZIVmc?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "台積電"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "388bcd1f2213ca5aa8",
+      "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review - Bloomberg.com",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "台灣",
+      "date": "2026-12-05",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NBR0M3REUzeGxSSXRCZnpZSzZaS2xOejdud1pveTVKT3JISTFKdFBJWmp5b0hTemNBbHdCSmFyVjlDZmpFNGk3OUlJWEF4dndhQ3JjMzdvMFNUZnNFd0NYZHlJYXdGRlVLdC0zZ1c0M1RqQ0ZNcGRiNmVUcjVrNHJWV3k2a211TGJLcUo3T0dtdXlVTU9ueFkzQzJrQ004eVJQNUNEcDliU2hfb1E?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "d218774c86f074c05d",
+      "title": "Metrology Market Growth Could Strengthen The Case For Onto Innovation Stock - Simply Wall St",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Onto Innovation",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQajlLbDhvT0RDOFNFeEFKb1RiV3ZBTHliLTFoQVkteGVVNGxHUmlXQzZfaTN2djVOV1U5WkNvckxiNHc1cXZQTFRTdWFXd1luVFgyMnBqbkFaWU84WnhrOHhFLV9FNEpVNHVKa0lpdjNPbElENExtMXJhNEItQm54cmtrOXhhbFFqNTgyMjVWQy1weHVRUzBuVVcyaEZLTG0zQmRkTkU3Zm5mTnVINnlHaTMxRVMxQWdBTXk2MkJpUklwaGI5QUlGRUpZbjVmSjFxRHVqdtIB2gFBVV95cUxQLTRWYWdRWW0yNUhQUkhKYk9EcXZHdlJfMGo4aTNvT3dqSllUanNHOWhwMmVydUtqLTZOOF9zOGd2YVo1SGFvZTZnOElteTZ1SlpfNFU5YTlWcW9pRnVTcWFtakROMkhxYkU2eHh6MDAzdS11T2tCbnp5ZE00OWY2dnBORENIOFJNeExQQzEzRUkxZGlJTzFra1RCekNiTnE4WjVvekNlOHlpUWl4Nm12SjJyM1ZybTlKbXBxOEt5RFJjc3ppbGRtN25hN25sRGFmOHMyT0pCVXB0QQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Onto Innovation"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "cec644785458cce258",
+      "title": "China & Taiwan Update, December 4, 2026 - Institute for the Study of War",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "台灣",
+      "date": "2026-12-04",
+      "source": "Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekFXWjJNYVRFNGs3bEZPbmpqZzlDSFJEd2tJQkZ4bTNIQzBOUlpOYTgwQUJTLUVNOV9wM2NESGxING90SDhmbHlTZFl3OW04S3plYjRDZ0pYVUw5VWtRSmhSY0wyOXo4S2JiS0RObE1aMWJVa2ZWajRqSjNvZWxTT2pETVdGWF9MZzFDSV9VRF8?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "b9d96343e12a026928",
+      "title": "Machine Vision Market Set to Boom: AI's Role in Expansion Through 2030 - Supply & Demand Chain Executive",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "AI 與技術",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSV9UbzV1dXpKRHZmVTNJcjF2M3FsVjBtQ0JBVTRtaDlGN0Y4QnJlTkRkU19LNFZHaFJGel9HQVpNalBheWF3UG51eXYzWno1czVfT0hEUDJWWHRjRlY0Nm9pRV9zN2pidGlQM1ZRVGJWWmNOaXdGQk4waGE0OVZQQlFFQm1yTnZWUVFhbC13WXV6R1FyeTZYNlRuRUJrRW0wclpkVTBKY0RxN3dZMzRWR2pIZHNzTXpqOUZ1NUU5M21oU0hHSDRTMkhscUFjZWZHbVppUUVGbVltSGNXd3dHeEJsVDB5YXg1?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "ab16fd63d6df671f37",
+      "title": "AMD stock falls 9% as OpenAI revenue shortfall threatens AI chip demand - Beinsure",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "供應鏈與資本支出",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR18xRG1SOTZHZS00dDdkTkZPQlJvT2k3bTFLOGVPUzNOemw0Zm50bWdfdGc5ektrUFJPYjgwTXVBMGhfX3FSb28xOEVCdjZIQnRveVBuRW5mUW5pcUJGUnB6UEFLTGxFYUt2QUtBZ1J3QXVQUWphUTc3LUIySVhzQW9pdDlVR3R3X3EzNTZWS1A4WXpxM3JRMElQWkdPUQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "93bb7e0e5d4871860b",
+      "title": "Global Semiconductor Equipment Billings Increased 45% In Q3 2026: SEMI Report - Canadian Manufacturing",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "供應鏈與資本支出",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "Canadian Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUWJOZDhyaTZjc0VkZ3VXMWtabVRWSDluVm5LSWZrZ0VPWjN3QVRmTFFDZ2Y1eWJCODZMbmVYWlM0ZFpqR0k4WXhMUE9KUUdaVENxaTc1NVg5cWZSM1lNcmd1UmhXWTMzV0VqcXBEWjA3QkFOVC1lQkg0ZTJndlNiajV0ci1wbHFScHg4ZkdQUzBGS0xjbXpjT29sTF9IRHY4LWtDNXlYQjBmb29NaWdMOE84QXEyX0xBdGlrRjZSTE84V2JFS09jZ2lEeE9oUkRl?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "829b364373681e94ac",
+      "title": "牧德11月營收續登峰 明年成長力道可望更強 - 台視全球資訊網",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "牧德",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1U1bWZCRDlzZWFfRGEyVjV1R3c4anBzWUp2Y1RmdC1rMTJGckdGVmdabmJON1VycVlpaTNUOHpWc0pndm9EMTNuOUxVSjBNdjAwOHhEZnAwa1VubE5lNUhyMzdwSG5ybXl2NG9jamVOblhaY0FvSGV4Q2JYbXZQQUJnR1hoaEc2X282ZTliVHBQMDFiZnB0NDFhZE8?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "牧德"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "7ffde3c2a84380d462",
+      "title": "Global Research Selection | Goldman Sachs’ 2027 Semiconductor Outlook: AI Investment Has Not Peaked; Equipment Sector Poised to Lead - Moomoo",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "供應鏈與資本支出",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQams2cnJFc3dwWXd2dDJFck94SHlmLVVJcUlxcUJLNW5FX2pwYi1YUU1FczNsUTF5OUZkMVNsd1FNcVpFNFVuc2NfOEhuTGYtRmZlSHIzZzF0TDA3QTZQNFRsbjMxR2lobVZsTC04SjJKSXFOTFF0Mmo2QWVCZ3lHZG8zTUc4Q0UxOG9mWkpSaFpiaFBIdVB3Q1dSNVVFck9DZHNmM2g0U1YzTDZfTjRZa3JRY0NPd0lYSnJyT1l6RXBmZw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "7f7814b076b2a9ef19",
+      "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "台積電",
+      "region": "美國",
+      "date": "2026-12-04",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "台積電"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "7cc975a72b4764d0a2",
+      "title": "UMC November Sales Rise 17.5% to NT$24.95 Billion - grafa.com",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "UMC",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "grafa.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkZHbFBfb2JHNWtDaEdXVTVUaFI3YmZsMW95T2ZEM3Z4Q3Jral9FU2lsVEF5VUxGSTlOVlltUlhRbVZhcHh3eXVQWFZiSXhoR0FzbDdVQmdVU1JCN2lOTkVtSkYtNFZ6WlV2RjIxVXBDcm12Q0NOWURLSm5wbXB1d0NPOS1OT1BTVVRVYWQzVVY3MWdlZzhwdzh6a01TYUg0dHM1X2piZGd1MzFHZGpHMUFR?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "UMC"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "7c7c26857ae2f9b2a2",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech - CNBC",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "台積電",
+      "region": "美國",
+      "date": "2026-12-04",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94bEE2RzZvX3FjaTZvT3FfVWN6dTNYaFdSTkpnWDhzc1dod1E1bW5ScWQ0S0dZQjFxenBIWlBpMjFkaFpyMzJOZ0lsSXp2UnRRb1NObTlfUGlzRW1UUHMxY194VmFCNFdMaVlJMFVUZl9ZSGpxaURDNlVKTG5QUQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "台積電"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "49e3330aaee9aaf7d0",
+      "title": "TSMC Celebrates Continued U.S. Expansion|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "台積電",
+      "region": "台灣",
+      "date": "2026-12-04",
+      "source": "TSMC",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tY3FkU01BZFVUSElLcmc5NXRMaU9QMFpCTVU5YU5fdGlJbGFoV1QyVkFjMGVFa1RWdldNQ1VfdmRyWDZ5YTVYNmJKNVJ6dw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "台積電"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "429a28f92db1931163",
+      "title": "Semiconductor Export Controls In 2026: Dual-Use Risk, Re-export, Sanctions Exposure, And Compliance Strategy - Legal 500",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRnZWaHBQNURGQWozdndlODhwZGtWZkNLUXZaQm9vRUxKcHF0ZWdDMTR0ajhfM09kMExSYUNHblVhb0pxYkZVbTBqSk1iS2g3TXpKUzNIcndpcFp5aG9KOW8ydDZ6ZTNBWTNDNi00aUJmV2pFVkJHV2ZnUUc3QjRHdGVmc0UteEtmWmZsX2M0MFFOZC1wUEh6SWh1bFVyZ041VHBYNWVqdEZlSEVCODdxdUZ0RVluNmVlbHMzbERrR1hmcHdHMnNEam9qVGo1SjVsM28yOGkzTTNxeUoyTnlQSmdtMm9yVUZ0U2w0MERTcURCMW1ULUlDVkN0MHVFZ1R2Mm1jdQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "3c8b413205f7862421",
+      "title": "AI and the Global Capital Markets: Industrial Power - Financial Concentration and Systemic Risk - https://debuglies.com",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "供應鏈與資本支出",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "https://debuglies.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQal9CcnkzSHozM1BlMXQ1VnRYWkI2LURNblQ1TDNGOUI3YnBISG16TzVISk1xMGNmcUo0TTRLVTRkeVA5SGtmV2t2dV9yLXdZUlV3b0dZNnk1X0hsVVdsLWlSclhTb2gzbE9jTW5IVkJLRm41cElTbEJsTWhYU3BKcU5xZ21jTlJvWDdJUEVGSmdwWlA0U3QzRDVEeW5ZZUZldm5sOHVIQk1CNWxVNEt4Y2N6cF9OaGtnNDlOWEZzYjhnTUJn?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "265000bfa3d02a1721",
+      "title": "Trump wants a China policy deal, but Congress has its own plans - Asia Times",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "中國",
+      "date": "2026-12-04",
+      "source": "Asia Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVElBNUt5NllDMEVIT3hkWXVPMWhjSFB0UW5aQUdhbUZjbUd5d0dQcjFLV0VDeFZqSllWS0dSN1ZYMFY3cUwyMk5LamNhQ3l0SFE3c2NmUTJXSjdsVHZpS3djUmZxaDJTYy1LUjdDQ3p0Q09hX0xWZWFJbkVEbkNTazNaWVl4U240VDdMTFA5QXpkVjlFbDRnQg?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "0e2f6093e6eae70ff6",
+      "title": "Goldman Sachs Turns Bullish on 2027 Semiconductors: AI Capex Seen Reaching $2 Trillion, Equipment Segment Most Favored - BigGo Finance",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "供應鏈與資本支出",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-04",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzSWdoTDNDd0RlYUxkSTBFdzZmNzduMDQ4UDhRSTlVa0hveWZxS3lFX0RoM0tDdjZBd3F5djRRRnhtYWhWX3BrbFdsaTZKeGM4R0V0YVRMVTlRTXR2cVI2WnNSTEt6MlJOSXVmZEx0U2JNZENSM0E?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "fcb0826bd29f084fed",
+      "title": "After years of delays, Intel's new Israeli chip plant appears to be moving forward - CTech",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "Intel",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "CTech",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvcjlEV2FrbGQwVmZlRkhXNzZGeEROaTZSMVdEeElCWHQ2dkdQSEVYN0tQUnRNWmt4NkRXZXB1MUJuVUFmUmZrQVdmajFSejQ3aDdKTWg0YlcxbjI2YzRWai1MbFZsSUU?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Intel"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "e429941607efe5e365",
+      "title": "Applied Materials Sees No AI Spending Slowdown, Expects Revenue to Rise Over 40% - TradingView",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Applied Materials",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMnhjZHF1OFZGaEx3a2c1d0cwZEdLYUpITzV6a21jUkRlUTJTZjdFd0J5T3lfaWN0cnE1aUtBNktnaVpPdHAyTjMzSG5yYzNLdmlMTkl5NGlXYklka25fc3pfRDJLOTdreC1TNmpWOEk1WGh4UDlQMXhKcTRhQmRwRVRXWU9TLUYyTlJSOWJZY2tOMDhCNGh5NXlaNEFzaE1UWXRPWi1DbXQ3Q3ViNTBSYnA4YzZpSTQwVU9SY0lLRVJweFh1a1VqUnFYMmlXTi13SXpSWUZn?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Applied Materials"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "cf682b026356c3251f",
+      "title": "US expands advanced computing export controls to address remote access and diversion risks - Norton Rose Fulbright",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "Norton Rose Fulbright",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWU82RUdmM0NtREZSNUd6R1pqYzU3RTBwS1JobjNsWERPazZOaTdpVFlYa2p5Q28zdnNOSldReG14MHU1MGU3bHc1SUM2NFN6eWdFRFB5ZUx5akRfdlJsNnZNc3lHcjlwVUFHcm1Cbl85aFdoZC16Um10YzdsbERFVFp5NUVkYU1DSzlwYUkzb2o1c1Mwc3hXbklIdXEwQmtOeG1TR1B2aGo4eXFZMHBMOVFZeEhTcWFfUHhiX2huN2JuQVhmZmNONXNIVTJLUW5HaHl4UVVDWUZ0NDBpWDloOEhXdVBHeXRELUdpaEl0U3hDWlA3?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "c1660201cc27b02e31",
+      "title": "Inventing and Building the Future in America | Semiconductors - Intel",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "Intel",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "Intel",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUJ6OUY4d1B6MGJxYmVhbU1WZ2hESzBtRTFuYi0ybGQ2RWstZXF3TFRaX3dnUU9SWjhSY1ZwLW1DZlVVLXIyQ3ZkZkJaZ3pCamFjUzdJakE0N1pHbUctZmFhRnR6Yjh0TVhFYVJCZk9uaGpGdnFQREVIUmR1YkF6SHRMWmtJdDRzbzN2SEV4QWZfdWpRMmRVU3dMMmF1akNV?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Intel"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "a7b807c379fa0fe481",
+      "title": "KLA Corp Stock (KLAC) Moved Up by 3.44% on Dec 3: Key Drivers Unveiled - TradingKey",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "KLA",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkUyTXFzUjhQZTZ5TGpQSU5uWGI1NDEtTHdpUG5vXzVHMmFoMjNyOUdEMWdGS09EXzRRZXZvTmRBNUdwSXQzVS12R3RsQ1hVdV8wQVgxR0pyV0Nyb2lhMnFTMEhLd0ZMYWFLaUxfdVNQUjJScnN4WGg5OTBzak9qSUpHdXN4Qy1rQVlN?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "KLA"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "9fc874f2c36a6e4bb1",
+      "title": "ASE Technology Holding Co Ltd Stock (ASX) Moved Up by 5.37% on Dec 3: Key Drivers Unveiled - TradingKey",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "日月光",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSUhTWVpTeTdMa1pGbEdjMC1QSlVMSUx2dEFPb2FmamNBZnJKenlTdk1OUUY4MHFWbjlPdXptX1BPUU96RjB6eEtfRVNfWk0zMXFRekVfcDlyY3hJN01iLWltNG9PZ3J2ekNTTUladHdJajR4V1VrdG5zN0NyeWNwaXc4VV9qRFdFSGc?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "日月光"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "8d1a9af366c205f1a0",
+      "title": "What to know about Nvidia, its chips and US export policy - ABC News - Breaking News, Latest News and Videos",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRld5ZkdfSWdxMk9GRjVxY3VDa19mNklraXMwdVNXakUycGRyZVk1RTJadUlIVm1ya2ZyYUpyaUhkcGx6R2NONjJzYWdzTE1NS09nTF96amFqeGVmZnN2ZWhzRnFjdV9TbHRzMWxhWUkzOGliajdTbE9ValkyQTd1R1VHTdIBiAFBVV95cUxObzVGYjJKeVRIUEZBd0FRMEhOLUpnU0FiOGdqdkU2V3RuLUNBRERBQ0IxdG9Vd0RCV1lPNDNpeExNRXR1dUp4QWRJeXBPTDdPNnNsb2pTVmItdVp5dDJkSEJpRDlSUUwxSDVNTWJ5YzEzelE0NXRnTEwyeVI3QlNZdVRyVHdGWmxE?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "87d2850bac8e1023e5",
+      "title": "Priortech Invests $16 Million to Increase Camtek Stake to 20.94% - Spherical Insights",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Camtek",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "Spherical Insights",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1Yya1RSNlNqWlBYdllpb0NaRm52SEdLQ3FsVWdCcTY1UDJmRUdQQk5zVThSY0l2U2w0TzFTYkxNYXFrempMU1pJWF83V2w5V004anVjeXJ3bm5xVjJkZVRReWd3LXhWdi1LM19SWkxVLWhUQW1uN05wRVVTRkE2cnBjQW1LdDJnMUlzMkdIcEJiUkVKbkdjUi1jeHBqVnNBei0w?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Camtek"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "849dbd68547aec3d63",
+      "title": "Industrial Metrology Market to Reach USD 27.6 Billion by 2036, with Hexagon, Zeiss and KLA in Focus - openPR.com",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "KLA",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "openPR.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSmVXMVNxcGlsNGM3Z3JXVXkwVl9pd3BXZTB5eThhYmEtV3ZTMUNiUHhOdng5Y215QjQxVmgxRTZ6TWxjTFpXcWVpb2hodHVkd2o3MHVOUGJMZGZUbnBtX3F6RW1SU2xyVHRQSUFpQWtGSmR1WVd0dE9MMmFoQ3lnbGJoS3JITWxpUndoSEZzbHRJbTlNY2dJdWxyYlFQdw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "KLA"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "6b2940bb16c6028e06",
+      "title": "Jensen Huang Testimony: The Geopolitical Stakes of the US-China AI Rivalry - Diplomacy and Law",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "中國",
+      "date": "2026-12-03",
+      "source": "Diplomacy and Law",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53azllYXNZYkoySm8xWWVaTzlGXzlRX0hqMmJ0Z3NkQ3hLQnlKUWxfblVLM3EzZkJZUGZvSG4tSS1xN3V1WmRTUHNyWldvTFg0LURNME5OaEdaa21udXVNMDBDMXktbmIyTTdz?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "6684dfb42fb5ca9e47",
+      "title": "InvestingPro called Lam Research’s 47% drop six months early By Investing.com - Investing.com",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Lam Research",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTEpXNW1wakcyOFh1UlFFRmhkUF84QzMwYmxKd1hDU09FNEN4eEN6UkFsYzd2OEw3ckh4aTRQTWEzaE5jNlJoak5KN3Y5Y3RNYmZ0RmVvRm81VDFrOUFKT0xpZ2pmajExNDUxblowdU1hckJrX3d3czd5WkQwZVIyQ29OdjJ6Mm4wbm9rZE8xRmZVckItT0Iwak8wMENmMENGVG5OMEozaWQySTdlY3FkLTYxY1dsV3FiRVlz?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Lam Research"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "51c0ba591073a09587",
+      "title": "【11:30 即時新聞】由田(3455)亮燈漲停，半導體設備族群反彈續燒 - CMoney投資網誌",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "由田",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXc0eEZMOXNzWlZVNzVpUm1vSTJ5UmhzZ0I0VFlsdkNrV29NaUhUYi1JS0RxR0NoZWZtcjZfb3ltN3Q4TkpJYWRNTHBqVVVfZEotSDY4bUk3VVJNaEtLSVRpc3JKSERBMHItU2N3OG1sWWxFZTNfemFrYW1Bd29tTlAyY21vMG5zdHVoUnNB?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "由田"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "40b32efea7716ff101",
+      "title": "【12:43 即時新聞】牧德(3563)亮燈漲停，AI檢測設備題材受關注 - CMoney投資網誌",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "牧德",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX19qVm11SnpSWDdBbzZXYWFJVW5RS0ZVVjdqS3dYNnpGY0pYVEtVRXdLUjZUUmw0Ri1hWkhWaGNVWS1udzNxallHRGsyUGxCaVcxY3U5ekoyUkNEM2NHTFBGZk12YVJMZVpuOElVMnNuRWdMeWZyUnVKZDF2WEZmUVdyWTVwMjdodEZpYmVR?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "牧德"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "3d064942f920e60164",
+      "title": "Global Semiconductor Equipment Billings Increased 45% Year-Over-Year in Q3 2026, SEMI Reports - The Malaysian Reserve",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "供應鏈與資本支出",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "The Malaysian Reserve",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMGNSMTctZ0Qyanh1NXpnUWRuc3BLM1ZCNEhNNU5FWUdRdjJDbE9veEpKMzdhR2wwNXhfaEpaSkFLdWlCX0RNNFFISzNOQThwVWRaOUtMcWxvRGl0TFY1LW9KakpFSDFMcndGY0Z1VW9YN24wNlBlWVFsd1A5dGtjaFNiQ1B6cU9ScjloemI4a3NyOUp3cUtQekh1RTFiWlY3Z0JHdFptaDAtQ1NCZVlid2E4cU9YcjNpSnQ4bDZtOU9zbEJILUdsR1pmUTdaWVZaSlFaMWpn?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "3c2f0066bde08964a9",
+      "title": "Micron Looks to Hire HBM Engineers From Samsung and SK Hynix in South Korea: Reports - Analytics India Magazine",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "Samsung",
+      "region": "韓國",
+      "date": "2026-12-03",
+      "source": "Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbUhaZDI1QlRCYUFxdVpPOTAtS1VlbG5PbVdOZUlDSXV6YTZOM1BIc1JQa0ZuYTRXN0psaTR1RjFSTkh1SUZHTW54Um5uT0gxU1FYRkdqY0NSbmJMQU1iOGcwOFFJQThkZUlUMGk0eUJXZ3ItR01tNFRaZkt6UHVNY2F2MEdXb1BxZ214QnQwQTNLQm9RUFpoOUxtT3dPaW9aMmhsSjVqMlhsbDdUXzdvZGYxTDRaRnRfcmxQazhR?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Samsung"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "272194c366f98fb1f7",
+      "title": "Wafer Cleaning Equipment Market: USD 9.32 Billion Opportunity by 2034 as AI Chips and Advanced Packaging Redefine Semiconductor Manufacturing, reports Maximize Market Research - Fidelity Investments",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "AI 與技術",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-03",
+      "source": "Fidelity Investments",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRlBUaEVndjQwSTU2LUpOcVhpSUhGU2p4ejFmYmhWLURldlVabGNHWjMxNDRUekR5bzl1bmM5ZE5CQ05YY3RMbG1XSzNZa1VlMGk1V2pmVkwzTy16QXhlRmFTc1h0LXJMbWJiUGpsWnBNbDI2dk5TbFlsOUJLd2YtSVdwUTJKWGxlSWljNkxB?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "242db6f76e2d9f0bae",
+      "title": "US Chip Export Rules Hit Taiwan Suppliers (2026) - CASRAI",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "台灣",
+      "date": "2026-12-03",
+      "source": "CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkxaZzFtcnNQM2cwTXRjcEszS3o5YnVmb3VzbkRza0Z4RHNYcjdYbTJoVlM5U3ZTYjgtM2l2ZUs0UWE0V185a1dTck1lNjhpQi1tU1RWTEJ6STA0bXU5MjIxS3F6OWRNMENnVFM2eVQ4SjVJamQ0ZTJJa3FHMjhaN3k1MjY?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "f2d35ed3c7526dd7e3",
+      "title": "Taiwan Semiconductor Is Up 24% This Year but It's Lagging Behind Intel and AMD. Could TSM Stock Catch Up and Hit $500 in 2027? - 24/7 Wall St.",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "Intel",
+      "region": "台灣",
+      "date": "2026-12-02",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU1ZIRE9wN0tfTHA1S0hZeHpHeXBhREdnU080Qll0a2RfZFlfVG1LcE45Y0tsdDM3Uy1uTTh2Q0ZrdjZRbS01U3JTSEQ4UEVLMGg2YU9Zbk80bUhWalM3aTJWVHpGV1hZMVc1anFuQVpyR0hkMGZNRTROUGNxQ0JERFZLQTFYS3BTOG4ycnV6emVoQ1JkdXhWYjZTbHZfRGZWcUNvOVAyX2lFc1FGMnNKWGlkT2tOTl9UaHNhREhWbFJ3aUlsVDYybElRdzV2cWFoZmV2WmN3VzRhMlBGSHgwUDZ0eXZDbjEtdHlaRzc1MkZibDFvVmc5eA?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Intel"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "ea440fe4d066f6c283",
+      "title": "How Lam Research Stacks Up Against KLA And Teradyne, And The Rest Of The Semiconductors & Semiconductor E - Benzinga",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "KLA",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeXN5YXpJUUhvUmRBbUpuN1llWWJDbW9Hc2hIZUVNR191a25vYy1ZMm0yQW1hVzA2LXFHV05EaWhYQlRSalB4elM1enRLWEVGTklqQXdPcG0zc0ZuVEV3UGJXWElOaGF0Yi1UdVJ4ZzIyVEhabUV3eGNXcFhqS04tUDNJcm1EUmRRc1E0YmhNdS1INENhVXNPWkRkQy1FaVo3UFJ4RDU1bmp0Yjc3cVNjTjhQdFFmeE5HaGhERzZTcmpuTE5lbkptSjRCRC1lZER5a0hqdkREcmVJT0JOcmdBaVBWZUhwRU1PRFdQQ3JDaUNGZmFR?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "KLA"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "a2f908e42a5e31245a",
+      "title": "How Process Instrumentation Supports Semiconductor Manufacturing - Tech Briefs",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "AI 與技術",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "Tech Briefs",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVy1lQjdITURfWWptSlFHdHpGS1VVbzBXemQ2VVVUeFVOd0FuaGRxVUVhWVRyMGg0bDFDbVJ2Z3FjYlB0NU9xSThyS3U2cGtHSFVET0NMQ1NrMFNWYkNtT21WV1RYb0ZxN01oeDRZdUhpd0xKcGgxeG40bkRFbW52eUMzMzZsSGVkVmNiMjB5ZUhXUTJ1X010NFpZMVZXZlk0azV4Mk10V1p3MVkwYXBfaEt4b0d3c1dDNllwUDR6LVQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "9477947c631ad9b573",
+      "title": "Perennial No. 3 bets big on US chip revival to close gap with Samsung, SK hynix - 헤럴드경제",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "Samsung",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KbEFUeklmM2pxN2QwcnhDVm5tXzBnUEswNkczY0FXSGdRT1FJMVVEaVZ3bExIaG9rLUhuMFJBOTc1MUdhSkdPaW5qX3Zxd3FzT3pBQ0ozNA?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Samsung"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "6baad0a00997fa231c",
+      "title": "Lam Research (NASDAQ:LRCX): Affordable Growth at a Reasonable Valuation - ChartMill",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Lam Research",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "ChartMill",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEtYUXlYX1dJeHdocFNwVHJTMUtpWUYxN18tTjR0WE9NTkozUWMxTTNoQUhvbWVuMkVnc0syOWhtYzZOdmxxQWhrS3RfUkJnWVFzQzBqRlVDNkJqZkF1MjV4cFAzcmw0SVZnUWQ2NEtiS2plakdFQk1XNDZ4eUpVSDF6cV9Hb0tjQ0tTWXhLWXBDUjMweGZxUHMzSk9nelRWODk4MzZjSmkwQk4yaEFST2Q0aE44R2ZWQU04?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Lam Research"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "6912b26d9a340d7daf",
+      "title": "SK hynix Opens Chipmaking Infrastructure to Strengthen Semiconductor Supply Chain Competitiveness - Korea IT Times",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "SK hynix",
+      "region": "韓國",
+      "date": "2026-12-02",
+      "source": "Korea IT Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96R0pkWU9iQjQ3aG5MUEpuODJqTWVRRWhlc0VfajNNNHdQazhoWnI5d1J6cHltR3kzLU9GZFZDX2lJdERyc3BhUmF1eFROYk5PcjlaUjRBd3drM0dSVFBxekdRUi1md3FWc1dnODR1SVQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "SK hynix"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "6692727046b51d3bd6",
+      "title": "Air Products Eyes $15bn in Chip Gas Projects - Wisevoter",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbzd6SWRpU000dE5hb3Z3TFdXZEc1aW1ZZEFkbkJSWDFxN2dJWkpzbDUxOElueG5PejN5MU0yNllDMkFXWUozcWNVVjRlem9mRTg2TS1ZNWFPYTdpUFJJVkJoSjNiYjNYaGlBN3BCZlZpZlZ5ekFtOWlkNmFSdWNaR1VsTzB2TmhyMm10ZzBFaHpFWldTMEpka0xB?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "559ebbaa039c07bb95",
+      "title": "Why is Applied Materials stock sliding today? - Investing.com",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Applied Materials",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWlSYWhJeElxRVMtSlpLVnJvb1c5Q0s2NDM4XzhIUGV5RmQ0YnlLdzZYbjZVbjNfZXZxMnpsenF6RDVjUnh4dkVsaXF6aU9fcXpRMWM1dVRXYmdXLTE5TWtZZVhPbXIwcG42N21QMjFzWUlJaXhvMC1YYnpqOW82WWJlbDYtOEIxVkt3dGpNcW9qRkJvNm8xYWkyanZZUXk4d0RtZExZRTNvZw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Applied Materials"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "225fb2db153075bfbb",
+      "title": "AMAT Surges 30% in a Year: Time to Buy, Sell or Hold the Stock? - TradingView",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkxwTEtNY19IQVBRemFGMU5RN05NVXNtZ3RiaU8tajk3TFViVk9MaHNwYTdyaldXMldzRkktcnJlRzkxQXVxSzl4UTAtV0dOcGdKSmNtWnRxRUVvMTlQRW4tUUctMlFZdmp3di1xREwySDVNT21rN2VnT1BDZDhvSEd5emlpbzZtMy1jZXZFdzdrcmpiYnhGQzNQcWViUjFEeTlUbkZRLVpycG43UlcyaW1OV0s2UQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "1921844fd9db70ea2e",
+      "title": "Hot Topics in International Trade - December 2026 - Counting Your Chips – Export Controls on Semiconductor Chips and Related Devices - JD Supra",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "JD Supra",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOXRnS21HdlczT3o5MXk3d1VKZW9ia1FKRXVBMjZMTllDR2lhS2cySmFiWXZwNGdhNVBPQm9LeDN1U2pSX3Bia2NGOGpRNzgtbHlRYWpvSDIwUk5aU29KV3ROOGVtSExRb1Y5ZFp1SFc1aWRzYW95TlJVVFFzN1NyalJR?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "14c602d55aaa740f45",
+      "title": "KLA Corp Stock (KLAC) Closed Down by 3.73% on Dec 2: What Investors Need To Know - TradingKey",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "KLA",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWpUVUgxRlJjdzBHYVprdmdKMkY1bjJsMmFJQU0xVG5tTGNvXzE4WlRwRzk4OER3YjJTSVFDa0I5V0I5blFQdVFsQ1lRVkRUNDhVaUZGQ1Foaml5NzUxS2FELVQ4dV9ZSnFOZXFidkI3UEhWNlpyTVJFaDZGbkQ1cG5mYVc3czFCWHBN?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "KLA"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "0f8ee1e1cf61288b54",
+      "title": "Is Lam Research Stock Outperforming the Dow? - Yahoo Finance",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Lam Research",
+      "region": "全球",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1Y2SzY5S083ZVI0bWUzZHBjZlMya3pZU3NMZFNISHB4M0h2UGpOcy1vYzZlUDBJc0J6SnBoRmsycFNHdjRxOGd4LTkxY3Q3SEtXRU9jMThHbUtDVVFORUI0LVZwbVlFM3R1eUx0RVhtZzl2SjFPNlBsaW1QMmVUQnhDOWp5c0ljX1BISFlGQ1d4NTNOS2JJQl9DYjdBZUo4YmRZ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Lam Research"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "fe7e66cfd2077db4ac",
+      "title": "Advanced Packaging Momentum Lifts Onto Innovation (NYSE:ONTO) 5% Pre-Market as Chip Equipment Rebounds - Kalkine",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Onto Innovation",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkFJVXU3cFpPRzNSalNDR3JCbzFNZE5kSkEwSTBSaU1rTDA4REN0eWJGMnctc2xFQ2hpcXdpZkttdVQxVkp2bkk2MXZLSUVGYzgzRTBrd2VpSVM0SVdCWWRTM0QzQW1uMDV0eGx0NDFmRzhFVmVSdGxxWUNydHF5VTIwNDRZT2dZOV8xSDl4TGh2cXk5OWp4SE1MSFhGYW9BTjM1ZGhvNjNBQURhelVmSlgyME9naEtrcVpzQXJOQkRycWJ3U2dkNDFmRXVvdmZwSXlN?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Onto Innovation"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "fd1bcd3cfcc7b1792f",
+      "title": "South Korea's SK Hynix Denies Report of Ohio DRAM Fab Groundbreaking This Year: \"Under Review, But Nothing Decided\" - BigGo Finance",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "SK hynix",
+      "region": "韓國",
+      "date": "2026-12-01",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qRThfY29nSWhkNDZhUXE0c1FDbzEyTEkzYUlETFVEYkdVWDRTdUVqUjlOTnNJWGRIdzNUNlRucU9oakZlWFpOMnFlUm5fd201akNlcWdTSG1ZaVdZMGczTFhnNVZmd0xBV1FNeVZmbnI0d0w1S1E?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "SK hynix"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "f68f2f2b50226b6c25",
+      "title": "US Semiconductor Plant Projects Advance as Chipmakers Expand Domestic Manufacturing Capacity - Construction Review",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajFEWVZ6Y055bnkzVzR3eE1YaV9hTEZfcG05UlpxNlB3NE9qZDU2bTRJczVSUmFYYkFtR3MtZEUydE5pd3NSMDNheEs3UFA3ZjdoMWdwakVBSkgyeEV1dzBGa1ZNTWFxQ2tvQzh6RmZmMk5yTFl3QVYtX1pfQVYtMmEwZ0tCSTVLdXpuVU40WGdPOTQ4VDkwdmxSdXBkcFJ1TTZ1eVoxSQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "d56464ae998848250e",
+      "title": "Is ASE Technology's $10.5B CapEx Plan Key to Capturing AI Demand? - qz.com",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "日月光",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "qz.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWZhLURfanNzTTRfUnNvVGt3RDE2NE1RSWo4c2ZUbnRRcks5TXE2d3FsZThHX0RRaTM2OWN4NmVTdnBHM19qQWVtZTdOZG1ISUdleDJxWG9jU1ByMkh6ZlVsVWxMSzRMZ2RPRkR4Tk9jTUlFSHlDREJCYXRlQzRyY2paQVE?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "日月光"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "c5f0d1ded5b089451c",
+      "title": "KLA Corp Stock (KLAC) Moved Up by 3.25% on Dec 1: A Full Analysis - TradingKey",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "KLA",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV3phd1QwdTBVYXJZYVVMd09sWjR3U25GclAtYjUwR2JfcFRDdU5aOVI5WW5JQTA5Z3k5UUV1bnN5WEwtcFFCLUlHbS1mcjZRWm9UVUV0YldOWmUzQkFIbUZoN2cydGN4T3JlRk1pLUloZm5kaHJ4TEJGZjRFbDQwbFpiZklCcy1LbENJ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "KLA"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "b7f00b81fafa4b7d4f",
+      "title": "Globalfoundries breaks ground on new fab in Singapore - Singapore Economic Development Board (EDB)",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "GlobalFoundries",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVkdYTDZSTGpxeDhmRTNWVVg1eEs0X01aSi1yUWwyZFZaU0ZHOXhVZDFMMkFjcnBMWEE3Uno0eWhCYTJPc2czUXdLdV9udy1WeVM5YVNkVVBpME9ZYUdzRTdXM2JUYkdNYUhJLV9vQ2FJRXA2enNLXzRFdV82ZmFFQktOSnlCZmVpbVlPZnM0RVMwS1JuSzY2dW53?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "GlobalFoundries"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "a3ba304643ea34941f",
+      "title": "Machine Vision Camera Market to Exceed $26 Bn by 2031 Driven by Factory Automation and Edge AI Adoption, Says Mordor Intelligence - Yahoo Finance",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "AI 與技術",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWmNKOTdoOFh3T1ZBT0M3MFZ0ZXB2eGRpelcxdTNKaUJBdUljNXplVkJneGZicjVuN2hoWGJrVGZDamtPNFJpdUR6cGFSSHpVN1hwWnI4c2lGeUZsQVlRN2ExSE5OcUdqVFhVd3ZDR2h3aWZxc3E3ckk4OVVaejVXX3RUWjMzMG1hMGlmcFZjTTA3SmVrR2FpLWJ2U3A?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "9d524d24702e0c632a",
+      "title": "SMIC, the foundry China is filling faster than it is building - marketscreener.com",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "SMIC",
+      "region": "中國",
+      "date": "2026-12-01",
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2JudU1iczNtb1Y0QjA2QWhNR1BQYzBfd2c3Skl5R2s1MkhXSFlmYlp5V253TE1yYzJyX01iNHQtak9pODdpYUhITlN3ZUg5RlFzRnZRUTN2VW9Cc29wOEY3U2pxTjFBODVZdXlzMnVld05TeDlBUExSUFQ3eWtCOGdxdDQzY2hiUV9UMGx1OW5XNDRUMXBwTHpWanJUdnd3bG5qYmRxVzhtWEM0bWVHb3gyWQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "SMIC"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "5597216a8955447516",
+      "title": "ASE Technology Holding Co Ltd Stock (ASX) Closed Up by 6.19% on Dec 1: Facts Behind the Movement - TradingKey",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "日月光",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR0h6aUdWUWZ5TmNZYzRoR1lKTm5rVTlteThYMWgxU19EV3ZQV3lkTmlsbWlOQUowS1NtUUpTbDRjMERtUkVzSmNIaVhFZjRYQ0ZINExEZ29McWN3bU0wNDlTbzhQWTdoTm9yVktvbzBaa1AxNzlFYkdzemZjaTNlY2kzai1qeGNPU3c?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "日月光"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "41a18cfd9481872996",
+      "title": "Applied Materials: Stronger Earnings, Bigger Margins, More Upside (NASDAQ:AMAT) - Seeking Alpha",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Applied Materials",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmw5eWp2aTYwUy1OMjdSSHUya0o4c0E3X1pYYzM4cGV3R1JTbHpHUnlvdzdYbEcwNXJaZXZCM0Jra2lHUDRpdl9nbE1HWU9hTkl0UnotNjI1WlhmbXFYNVhlZUF5Q2RDYUJnakIzQzhfNC0yQ2lCc2tDZ1hKZU9MbV91V3pqdTR5S3ZiZGhoS1BSeEJfTVJjZDBnTjdveWU2ODVRa05sQUN6LWxxQ0E?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Applied Materials"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "2e9f851e3271cd5cfe",
+      "title": "ISTE Wins FOUP Cleaner Order for SK hynix’s Yongin Fab - thelec.net",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "SK hynix",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "thelec.net",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10SnhDVFBHTTIzQ09HdDFGLVR0Zm5GSzhydFJXSFItOHcwcXh4YTZseEdWUGZlel93RFgwNDA4TVZhYW9yVEhjUzBrekpoNno1Y2RGQ1Y2R09ieDZFT05keUtoenZqMFE?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "SK hynix"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "14d183f0ef3c9cf642",
+      "title": "SK hynix eyes Ohio DRAM plant to meet AI demand, avoid U.S. tariffs - 매일경제",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "SK hynix",
+      "region": "全球",
+      "date": "2026-12-01",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mMVFpNHdWWmxGZUlrSFEzNTV5cDBUU2pPZHIyY0h4ZXpvT2pOeUdoN0hhY0NRUTN2WkxEY0RZY0dxR29wWUo4aUdSX2xpVS1oWGdQMGxBcw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "SK hynix"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "ec82bda5f520dfbfcd",
+      "title": "SK Hynix Plans Ohio Chip Fab, Potentially Putting Intel's Delayed Campus To Use: Report - Yahoo Finance",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "SK hynix",
+      "region": "全球",
+      "date": "2026-11-30",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFVJeUtxQkUzaGdiS3FXY25UMDRkS0VDS0F0M1R3bEVkRHo4UTVnS2Y0cWlFekdSdk1TSGVjVFRPbkhNNVdfZ3ZicHVnVlo3S0d1a3hCQ094WWpucUdDVlBJVEJMbHl4di0zY2ZndWpjcm55dGFvQ0tLWnJCajAyZkVjZzVsTzZFeVFQaE5B?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "SK hynix"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "c9299b239a760c3662",
+      "title": "Tracking CHIPS and Science Act awards - Manufacturing Dive",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-11-30",
+      "source": "Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMk1ETzdLLXp3Z19hM0hvS21talpEUUMzNnNOMHpUczJGUndUSjI4ZXd0X3lRRWlNYnZrQWYyaUJzZFdLVXNkLWpYN1FGdUhQYVl2MUR5MkNpRTlOWkJXeDJDelh1WW9aQmdmdW5LQkdNS205aHZoOUF0MHpXS0pucVAwZWNjWXoydHQ4bWZ3STg5N3k2c0pmRVJtbExnaG8zZ3owTDVlMA?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "b8a2ab76bb3f0c4ebf",
+      "title": "Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400? - 24/7 Wall St.",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Applied Materials",
+      "region": "全球",
+      "date": "2026-11-30",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdzd4T2pfMHFmWXp6OUh5bXJEbl9Yb3pQS2NMWmwwby1ibGtuSlFYR2tBRTdNSHVSU2h6eW9tZlgzMXMtSnFKY3pWTW1KVk4taU9fanREenF2aEstcWRsSjVsYjFRUmFVRk5ZSnF0U24weG5tODc1empNbmtheTBBQVZvVjBDMjdmcnZjOTVfNjExd09yM1lFdHlZSERqdTMzdXRSUnhQNXBGWk9PRVg5Sg?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Applied Materials"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "b636e79f6b76a9b47e",
+      "title": "What Taiwan Can Teach America About Building a Chip Industry - The New York Times",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "台灣",
+      "date": "2026-11-30",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG1zRVB4SzJkZEJJbVV4cXFiNVdCUTJiZlNDRU5Hbnh6Q2w0N19UU2Y0U1hVT3NWMGxaME5mR1BrN1puYkFpVXdmQlpKQ2ZOUk5YZmhrVVIwbGprRzRTX0FSS0U3aWpPbjNzTVF3UjlnUFFGcWQwYmwtZnpHVEc0aDZsMk55UQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "99df8d92fa8112b450",
+      "title": "Semiconductor Industry Races to Eliminate Defects as HBM Prices Surge - 조선일보",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "AI 與技術",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-11-30",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0c4SVBCY3l1WFR4TjJQbmdHYjlMRDlwcFkwdHhUNGk4UHBSRWNFTHVXTjZPdnhxLVA4M29tTVZ3N3RudmxUZ3U0MktlelhMTmFhWnVEcDFkWjdWVy1VOGhnRGNFOWhFZ0UyODlHSEJxUkZjV3dLSTVKbEJlNUxKU21fWDE3RDhQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "76615e4a55370ff0c2",
+      "title": "AI Vision Systems in Manufacturing - Thomasnet",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "AI 與技術",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-11-30",
+      "source": "Thomasnet",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pMGtpdUFmVlB1MTJ5M3Y3M2hCOGt4ckJkVllDTk1uVmNuSjQ3MkY1ZGphVzVVc1RiT3R4R0FGMFZVbFZzQnVXdnpQUTZKazFRXzdqbWk5RW5IcVFFLUE0LVE4OTNTaHV3ZUNia2R2bFlJeGNQTlA1UFNn?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "56d3386033d942883f",
+      "title": "A*STAR inks R&D pact with US semiconductor equipment maker Lam Research - The Straits Times",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Lam Research",
+      "region": "全球",
+      "date": "2026-11-30",
+      "source": "The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3JKYlpad3N0dnRwVVg4RldTR3NCakxManFYakx1UmltTElaamtKbzlNOHRsekdiS1BoYjNLX3BaN3lzNUs0ZlJwbUd4cU9SWVphelk4Q2NDcXdMSWhkVWozbXNSTlhfTmtJQ2EzUFRSR1B3TUFRdHhTaUQwbFdvNEJJUnhNRVpmWjhmWVNEU0MwUUxsRUpyajVkd0MzUEZQRnhPcTMwYUZUdlU?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Lam Research"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "50a3c856dea729b0fb",
+      "title": "Applied Materials Stock: Is AMAT Outperforming the Technology Sector? - Yahoo Finance",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Applied Materials",
+      "region": "全球",
+      "date": "2026-11-30",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0dQN0ZJV0hMNGRPTEFlNDdxVV80cDdEYkVzN3NXeHlRdjI4aVlLLU1kR1ZhUmxDNlc0RzJhbjdSenBidEdUSFNjN19IdS1CWFAxNDB5RGZFUGVUd0F6OHVXY1VqTWhzVGJReFFwNy1kZ0xzVlRxLW9ZWU0wRmE2RHAzV2I0ZVB5d2l3SThnalE2R3dydXU1cVY0VTR6TjJrTFdUQVZHTnNRRGc?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Applied Materials"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "4c93130f8c8463631a",
+      "title": "[Exclusive] Chey Tae-won's SK hynix Eyes Ohio Fab to Meet AI Demand, Avoid Tariffs - 매일경제",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "SK hynix",
+      "region": "全球",
+      "date": "2026-11-30",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HM1dsckRJc3dEX0Z5TGJBWlB1LUhOdXBnY1p3WFhXSFdKSHFKTl9LcjF2STRjNFBrLXdFeVhIaFptOENEVVlINkhhUHp1bWZGMC1V?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "SK hynix"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "296e9b841f8d134d9f",
+      "title": "Why the 2027 AI Spending Slowdown Could Be Bullish for Hyperscaler Stocks - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "供應鏈與資本支出",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-11-30",
+      "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEZQTUR1V0drWjRGOFc3ZTdYVmZaZnYwc3RfR056RjNoV2hGdVU5LVh6cXhraGp0RnhCYWU5OHZFcDdRMmlLTUhmenFFNnVBNlBlaE5HbzU0enhXeW9wcnBGcjdwRFZUVHFfRy16M2FhNXV2UXV5dFdZTEhPZkFVdw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "59325afb5dd0d3bfa7",
+      "title": "America’s Failed Gamble on the CHIPS Act - Columbia Political Review",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-11-29",
+      "source": "Columbia Political Review",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JOEliOG8zdTg2S2NVME1mZW80SmttRlNraU1yWUN3QTNrS1kxdXpNM3p3MF8tY1JpM2NkenhiYWliZC1Qek1COTlKQTRIRlRmM2Rfc1NETmEwREJ6Q2phYW5LT1hRd3lCVllER3FFcTc1R3lOcmhKbTVfbw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "25b482155c96965e08",
+      "title": "Onto Innovation Inc. $ONTO Stock: Marshall Wace LLP Cuts Holdings - MarketBeat",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Onto Innovation",
+      "region": "全球",
+      "date": "2026-11-29",
+      "source": "MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNXE2V3AzbFpxOG5wN3pPQWNqcllWaDhrckM3dTU2M2NjcUhpTWxCd1RsTEMzNVRyUFN4aHM1aFBuTjlvbkliaUdaeEZkUk5tXzlnNDNlRTlOdEZ6VVl4ckhGelhVWHdDRkZEb09pTkozclRRWnljOWJ4WDJFaXE1OVdhSjFQRTl0RWF2ZjlYSEFoNndKVFEtakEyaGVHSVdTX2RwOUNoc3p3ZDNtMmdteElDRTg2NThhZlVGbUZsV1E?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Onto Innovation"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "1e951517824ba3acca",
+      "title": "Taiwan semiconductor firm UMC pours billions into Singapore to claim a stake in the AI boom - Singapore Economic Development Board (EDB)",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "UMC",
+      "region": "台灣",
+      "date": "2026-11-29",
+      "source": "Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSHdnejdSbUFEV0lQM3pSeHNVR2ZVVE4wMmNRNVI5Z2dNNVcxVkpSdTc5cmQ2dHNqUWd4bWpNVGhEQUtCdkRTejVQMTBQQ1h5QkYzNWJNUW9rVGcxa1N4X0JMRXptVTU5YTlEVDRaeVhmTUJTRUw0VHJfa0ZZVXdabjBhMU9rMy16VkpxLXllMU1yX2lIeFVHV0Jmc05yVVpidkZONXFyaUJlNWJxWXFRMHM2emk5WGhyNzBKNnF2UERsZFh5ZGc?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "UMC"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "122de173f496ac7f98",
+      "title": "Applied Materials Stock Is Poised to Be a Big Beneficiary of the Continuing AI Boom - Barchart.com",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Applied Materials",
+      "region": "全球",
+      "date": "2026-11-29",
+      "source": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lnSXIwZEZwWmRndklTcHBvcE5FTzVJU09lb3VKdm1kSV9VZmtacDJrckxOOVFrT1NLeWdxT1hTYnc1UDJGZGo3c2szQmVoQVJzREdBTDZzWHJaaHNfbEpFOVBLb1g0cWFYeXFtZzVJekY5X1dSU1ZmYnhNdXNBTks0TjJMMjhPTGswQnYzMVdHOHo4M245VUhxTUFmaVRZODVHRXhaVWQxbWFHc1ZDQV9aM2JwVll6d3BiUEtxSW1ZVFk3aEE?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Applied Materials"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
     {
       "id": "c180937066e6caa032",
       "title": "Wafer Drying Chemicals Market To 2035: Advanced Node Demand Drives Growth - News and Statistics - IndexBox",
@@ -84,6 +1284,21 @@
         "Samsung"
       ],
       "collected_at": "2026-11-29T09:59:40.924795+08:00"
+    },
+    {
+      "id": "b5d494a4b7f07023a0",
+      "title": "U.S. MATCH Act Puts Semiconductor Inspection in Focus - EE Times",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "AI 與技術",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-11-27",
+      "source": "EE Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXJ2c24tckhFZmhURmZlNFhvRUROMEdXdVctTEl1MTViOUxOYllYNXFPbHVrUVNDcnp0YjN5NzR4cm1aMDR3UHNJRkpIQ3ZHMzhSMFh4LWJnaDRiaE1fd05MOVF5VDdCZEYzdC1HVTMyTEtWeE5vTF9DeGNDMk05VUpLUEJ6ZnRMLWUwVkM0Wi1vMVFVaWVJ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
     },
     {
       "id": "b11ba08b2f8cf13a04",
@@ -188,6 +1403,23 @@
       "collected_at": "2026-11-29T09:59:40.924795+08:00"
     },
     {
+      "id": "a3b399b9f22c964f9a",
+      "title": "Advanced Packaging Drives Lam Research's Growth: Can It Gain More Share? - TradingView",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Lam Research",
+      "region": "全球",
+      "date": "2026-11-26",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ1RUNl9rWlc4TnR6cUlhS0hFT1NrZzZBZWVaYVBLYmdNTE9VVG1NMzJWeXNuTUVKcnNKRTVKczF0M2t4c0NzYWJ0T3ZHRExqZjQ2VmFCLWlOeWpXY3ZoRzBGR2V5WFJyMlZrRTVaeVlwVkVSXzdfLVhPWHJ1SnRlQk5ad1U0SkRlZ01jY2RmZ0daZWRwcUJjRWh3SnEtNEZ4UU1VY3lIdUFwOWE5Sm13dk44OUhCcmdLbEdQNHZHVVVkdzBQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Lam Research"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
       "id": "85b2d743fad4ee6cd7",
       "title": "Is Lam Research Corporation (LRCX) Oversold as Strong AI Demand Supports Recovery? - Yahoo Finance",
       "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
@@ -220,6 +1452,21 @@
         "台積電"
       ],
       "collected_at": "2026-11-29T09:59:40.924795+08:00"
+    },
+    {
+      "id": "21383d819e9a4f0046",
+      "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say - CNBC",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "政治與政策",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-11-26",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ydHdQWUpYRU16SjgyRXBibzZ6UFN4RThEMUV3VkRJV0NCNmk1Nm1wTFlvTnpsLS1VVHdmczlIQjZRN0RKZnlBdm5oSmFUY0lCaWV5dTY2bDBiRHcyV0lfMjk3ZS1TQW1oM3F0TTJFRdIBdEFVX3lxTE1hb0dnX1V6U3RzcVduQUhNcHBONFFMMVVaaThOcEc5dy1EOVMwUXBVM1lSMWljNm12aTJXT0FvMWdkaUdyTEZyZGY0dHJ0R3kxQllKQ2RaMl9MYmxIY2pHcTh6TWVDRkhCSkVqUVUtbVFOam81?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
     },
     {
       "id": "0909924c297b151e65",
@@ -384,6 +1631,23 @@
       "collected_at": "2026-11-29T09:59:40.924795+08:00"
     },
     {
+      "id": "b57d2840f4d065c29c",
+      "title": "GLOBALFOUNDRIES (NasdaqGS:GFS) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "GlobalFoundries",
+      "region": "全球",
+      "date": "2026-11-25",
+      "source": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY0FXYzRQQ0ZtbmV6UklBQ3R4cUtLcmQ0UU13UVhEOUpnN2pRYXU3REJIbnhJbVV1clBqUTRBVFoxci1MRDNCOXUyeHl0c21fUXZCVmFIalBqVjlGLW5jMzlGaVVWX2JFaVNZT045RG5kZjdMQmJyZUh2dm1zU0pxWURjdTlzTlU?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "GlobalFoundries"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
       "id": "b13ba26534fcc400bd",
       "title": "Neocloud Stocks Collapse, but My Revised 2027 AI Spending Forecast Still Approaches $1.5 Trillion - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
       "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
@@ -448,6 +1712,21 @@
         "Samsung"
       ],
       "collected_at": "2026-11-29T09:59:40.924795+08:00"
+    },
+    {
+      "id": "96eee509f3f5150fa3",
+      "title": "Q2 2026 Memory Technology Review: Strategic Memory Intelligence in the AI Era - TechInsights",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "先進封裝",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-11-25",
+      "source": "TechInsights",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYllqbWUwdE5LRFp6N3pMNzJZWkJBYTJaSHZTdno0ZkhFU0dSRnFKSWNSNDY4T0tUemNWWWFHRmU2MHY3RkxNUGxyazRmX2RuR3NQbXcxTVZHdVRTWFVmbi1JalcxX3FGN0V4YUlncGVIN21hRHA0QWVkSS1Zdk5uRDNmTmZ3bWhiOFJKb1hZMVZUVUw3Qmc3bDdHeWlkUnVfaUJOdnJn?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
     },
     {
       "id": "830fc6dbbc93ead27f",
@@ -531,6 +1810,23 @@
       "collected_at": "2026-11-29T09:59:40.924795+08:00"
     },
     {
+      "id": "6300aa1f498749987b",
+      "title": "Samsung Unveils First Imager Featuring Hybrid Bond Technology - TechInsights",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "先進封裝",
+      "company": "Samsung",
+      "region": "全球",
+      "date": "2026-11-25",
+      "source": "TechInsights",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXNQSkhzV3A2NWVVUkI1bDRrbW1WdVMwUVVBd0NBTnNzQlVxcDBEYW1nMldiS044TUFkZmpVakxFd2wxWG5fX0ZlX1ZXZmtCSVZldy1nTG51cVFESWROUGFDeE4xeVNkdDQ5c3dUYnQ1Q3JIWFQybGJ4ZF9rTVFzWk9xc083cFljTC0xaEYybjBGYUwxNU81ZFVpMA?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Samsung"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
       "id": "621a03e60bbb660571",
       "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories - ABC News - Breaking News, Latest News and Videos",
       "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
@@ -548,6 +1844,23 @@
       "collected_at": "2026-11-29T09:59:40.924795+08:00"
     },
     {
+      "id": "61d18aa5a78bffe6b5",
+      "title": "Applied Materials Falls 6% Despite UBS's $575 Target as China Chip Curbs Hit Equipment Stocks; Lam Research Drops 7%, KLA Edges Lower - 24/7 Wall St.",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "Applied Materials",
+      "region": "中國",
+      "date": "2026-11-25",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdGpLOUYxV29JMndaUTJzTFlranZsdHl0bkJ2YUcxSW5aNWE2SGE2OS1KVm1TVEJ1NVN5Qm4yZkg2S1pqZlpHVGhjODJpdTJlMnJzZkpMYlkwNDhHcFJDbHl6aDJ1VURhcVFlcGVZUHZyakJ3S0ZBbC1leER3cnA3VVVBcE9ObEJMMXpxQlNIVDJWcjg4Q0owWC1tNkhTTjNPZjcyYVFFNkRJWTEzN2FHdTZFWVMtOS01N0N0NDJ6WTBzdlJXVy1IcHBpOWtJdjFIeG1ZWl96ZXV4MDFma2I4dmpKdzZRVTUxWlZRNHhISTM3R3hCa3k5eTBGZWxkTUY1?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Applied Materials"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
       "id": "6166966e036cd1c9a3",
       "title": "The 4F² Breakthrough: VCT DRAM and the Hybrid Bonding Era for sub-10nm DRAM - TechInsights",
       "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
@@ -561,6 +1874,55 @@
       "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
       "tags": [],
       "collected_at": "2026-11-29T09:59:40.924795+08:00"
+    },
+    {
+      "id": "4cd471221af54697d3",
+      "title": "KLA Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & TER? - The Globe and Mail",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "檢測設備",
+      "company": "KLA",
+      "region": "全球",
+      "date": "2026-11-25",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQenNxRFpEMEVDNUJVU3N5eGVNdkRvZnRGbXFlV2F1M2RXNGJhcnJlVm5NbHZZY3I3cjNLSC1IX3ktOURKRklyVTAycHVITlN2UFVkX3RCdHFneTVHVmpMeG5BRUFWSGo5VFdKS002NXdPUWhWbmN6dUp1dmw1R3BJNVNuVWxwVVVxNWxET3Z4VGttR2ZOaVhVNzg3VzJ3STFWTkZQWTlOV0N5UW1jQ21WLVJEa296WDZtNW4xWmhJNGEzTmNGRV9HZEJLMElCZVo2TldlLVNIX0lzUHk1VkVtRExlMk0?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "KLA"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "4c6b56b1eeb34e8911",
+      "title": "KIOXIA/WD BiCS8 218L CBA 3D TLC NAND - TechInsights",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "先進封裝",
+      "company": "多家公司",
+      "region": "全球",
+      "date": "2026-11-25",
+      "source": "TechInsights",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12ZDZ3ODZQRDBMSVhVX0xyTkk2QlVJZEhKdzRJeXk5QXRXMHk5VGdqRUQwT0Utb0JyOXZwMEZqQzhuckJNWGpKeFREV3d4aXJ6Y1FEQXk4bS1JdkRySVlhVG5NOVN1emRKTHk4UENGOG0yeXpwM29pSw?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
+    },
+    {
+      "id": "3cc06d9c18ffffd98d",
+      "title": "SMIC 7nm N+2 in Huawei Mate 60 Pro - Uncovering the innovation inside the chip - TechInsights",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "SMIC",
+      "region": "全球",
+      "date": "2026-11-25",
+      "source": "TechInsights",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMm43ekRiSFlqRWZhb0p4enQzWHN4dlZ4REFMR1lGOEJLeTJXU1J6NkRad0JrUl9OTXJmUDREcjE3SUQ4d2V3WmJMTU1Wb0dKMk1MdFZTNTllcjUyd29CZk1SZXVLWDVYbnByT0pUcXhQY0hiRGxxSTZsQlhwQ1BNMnZEVHZZNjFNMi1MTnViVVRjaHlhUjVIMlV6M2ZXRHM?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "SMIC"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
     },
     {
       "id": "2f79ab06d78030124f",
@@ -725,6 +2087,23 @@
         "Lam Research"
       ],
       "collected_at": "2026-11-29T09:59:40.924795+08:00"
+    },
+    {
+      "id": "dd962c379e6957bc7c",
+      "title": "ASE, SPIL to overtake Amkor in 2027 as server CPUs shift beyond TSMC CoWoS - digitimes",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "矽品精密工業股份有限公司",
+      "region": "全球",
+      "date": "2026-11-23",
+      "source": "digitimes",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRl80Mk55RGlhbzd0QWo2bTdwZE5HYm1WY3FQUzEtdGR4dUdVc1VpdU9Ud1dIbktlZkdkbU54ZFkzVkRKZURLT2xPYXVTS1pQWGx5X245UnNwcnJoR0plVHFseDN5aVRmM0xuQi10WHNhb3JYMW9hRU5ER2JJLTJ4SDlRTGlocTQ?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "矽品精密工業股份有限公司"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
     },
     {
       "id": "d7bc422a9915db94c9",
@@ -1002,6 +2381,23 @@
         "KLA"
       ],
       "collected_at": "2026-11-23T03:34:29.115881+08:00"
+    },
+    {
+      "id": "f298155294f183ee64",
+      "title": "Samsung Orders Additional Protec Bonding Equipment for HBM Expansion - THE ELEC, Korea Electronics Industry Media",
+      "summary": "自動蒐集的新聞標題；尚未核對全文及原始公告。",
+      "category": "擴廠動態",
+      "company": "Samsung",
+      "region": "韓國",
+      "date": "2026-11-22",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vQW03aXFYZnBKdTlTOTRsZXN6UTlzSGNCQ1Iydng1dUd0X0FlOE4tb2FSU20yTEhtd1k0T3dTSXlIR1MyVXBVa0hnd0dvOVNjQVF6dUx5Y2twTjQtRjZfQlFYekR6VEE?oc=5",
+      "status": "自動蒐集・未查核",
+      "impact": "待研判；不代表已確認的擴廠、採購或設備訂單。",
+      "tags": [
+        "Samsung"
+      ],
+      "collected_at": "2026-12-06T10:01:59.826866+08:00"
     },
     {
       "id": "c0e9a27e7f580bff91",

@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-11-29T10:00:11.095315+08:00",
-  "scan_status": "檢查 313 則候選；排除不相關／財經雜訊 313 則；新增 0 筆技術線索",
+  "updated_at": "2026-12-06T10:02:34.602085+08:00",
+  "scan_status": "檢查 399 則候選；排除不相關／財經雜訊 398 則；新增 1 筆技術線索",
   "method": "關鍵字候選分類，不是官方規格確認；AI週報獨立生成。",
-  "signals": []
+  "signals": [
+    {
+      "id": "7653156a7611f844",
+      "company": "Onto Innovation",
+      "title": "Advanced Packaging Momentum Lifts Onto Innovation (NYSE:ONTO) 5% Pre-Market as Chip Equipment Rebounds - Kalkine",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkFJVXU3cFpPRzNSalNDR3JCbzFNZE5kSkEwSTBSaU1rTDA4REN0eWJGMnctc2xFQ2hpcXdpZkttdVQxVkp2bkk2MXZLSUVGYzgzRTBrd2VpSVM0SVdCWWRTM0QzQW1uMDV0eGx0NDFmRzhFVmVSdGxxWUNydHF5VTIwNDRZT2dZOV8xSDl4TGh2cXk5OWp4SE1MSFhGYW9BTjM1ZGhvNjNBQURhelVmSlgyME9naEtrcVpzQXJOQkRycWJ3U2dkNDFmRXVvdmZwSXlN?oc=5",
+      "source": "Kalkine",
+      "technologies": [
+        "packaging"
+      ],
+      "priority": "中",
+      "evidence_level": "僅RSS標題；未核實技術能力"
+    }
+  ]
 }
