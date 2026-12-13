@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T02:02:34.711695+00:00",
+  "updated_at": "2026-12-13T02:34:20.741907+00:00",
   "method": "依公司、主題、地點分組並比較每週新增標題；不推論已發生的廠區里程碑或採購。",
   "weeks_loaded": [
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
     "2026-11-29",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-13"
   ],
   "events": [
     {
@@ -16,11 +17,11 @@
       "topic": "擴廠／建廠",
       "location": "",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 4,
-      "headline_count": 8,
+      "last_seen": "2026-12-13",
+      "weeks_seen": 5,
+      "headline_count": 11,
       "change_status": "有新標題待查證",
-      "change_summary": "目前保存 4 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "change_summary": "目前保存 5 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
       "timeline": [
         {
           "week": "2026-11-23",
@@ -101,6 +102,33 @@
               "id": "b7f00b81fafa4b7d4f"
             }
           ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 3,
+          "items": [
+            {
+              "title": "What Does the Expanded PsiQuantum Deal Cover for GlobalFoundries (NASDAQ:GFS)? - Kalkine",
+              "date": "2026-12-10",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeWhzamIwRGdaYkJtd3E1VjZZVGpNek85NUNZeUh3VHRrSHA0SkRjTkxsU3VQQjduQWFVbjAxekQ0clJOUnBvVVQ1UGs1dHVxMXlZaEFXYlNKUzRTbkN5QVFwN1lzVmpNZlVqdHNEbzNFaWZyNWNaUV9wVExIcjg3aDJEYTVfZDJGMURxMXFlLVhOMndvS2lBTkxDQWl0RzR3OVo1VVhsT25RdE51dG9scGVYYw?oc=5",
+              "source": "Kalkine",
+              "id": "f6f2c15999817cac31"
+            },
+            {
+              "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership - TechPowerUp",
+              "date": "2026-12-09",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDVzdjVNWDMxRTZPN2ExSDZOT2xqZmZuQkduR0pRX2FRbUs1VGtoMk9GaEdmT25KMWwtOWNqU1dJMW5aVEhyR21UUElSM09IazJVVUhPTzd0MXNpMnBKRVdGY3hjTmVyeU1idENsdWJSbkFodWV0SDhLSnVnQjF1SmFxUFlOTmJUVEM1aW9pcDBvaXN4bVFDMU5sV1ZoYm9LX2k0OTFEOGljQdIBqgFBVV95cUxOcDVzdjVNWDMxRTZPN2ExSDZOT2xqZmZuQkduR0pRX2FRbUs1VGtoMk9GaEdmT25KMWwtOWNqU1dJMW5aVEhyR21UUElSM09IazJVVUhPTzd0MXNpMnBKRVdGY3hjTmVyeU1idENsdWJSbkFodWV0SDhLSnVnQjF1SmFxUFlOTmJUVEM1aW9pcDBvaXN4bVFDMU5sV1ZoYm9LX2k0OTFEOGljQQ?oc=5",
+              "source": "TechPowerUp",
+              "id": "a9d699435528371a4c"
+            },
+            {
+              "title": "PsiQuantum and GF expand silicon photonics partnership to advance utility-scale quantum computing - GlobalFoundries",
+              "date": "2026-12-09",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYW1xMWRacW1rYTA0VEpJcUs4THZXUUR2dzRSTFhQaDVpN2lFcmNLZURUWGcxTFFFOVlzQWhacjM4alhmZkpheENhTGU2N2J4eGNnNDNfcFJOM25TQVhORGpDRDhXYURYWVV3M19NaE1fbWhiMi03WmhDNnZNQm5fazVtUzA5Q0RUN3BUeW5QOFI2MTV0TmtKS2dGU3ZZMTE1TVgxZ0hMSlhpeTlMM0NHVHVmVlVuS3hlWmpDNy1NNlg5bVZlRWo5UGFPRnlmN1ZWTDFzT1RUNjd6azR2a210Yw?oc=5",
+              "source": "GlobalFoundries",
+              "id": "28a6fd254bc3e5108c"
+            }
+          ]
         }
       ],
       "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
@@ -111,11 +139,11 @@
       "topic": "擴廠／建廠",
       "location": "",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 4,
-      "headline_count": 7,
+      "last_seen": "2026-12-13",
+      "weeks_seen": 5,
+      "headline_count": 9,
       "change_status": "有新標題待查證",
-      "change_summary": "目前保存 4 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "change_summary": "目前保存 5 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
       "timeline": [
         {
           "week": "2026-11-22",
@@ -189,6 +217,26 @@
               "id": "49e3330aaee9aaf7d0"
             }
           ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 2,
+          "items": [
+            {
+              "title": "TSMC Phoenix Expansion Advances Semiconductor Manufacturing - Signals AZ",
+              "date": "2026-12-11",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2RjSk5YTzFMM0ZLQVExYzluV0Q1dUhnVVdIM3pxSlduMWtsN1lJeFBuRHdTLXFZN0xjbUZkYTdaTUFZb3NuMTRyVy04d0VDQ0VHV0F3WndhMlp3M3VLZVRBWE9iSVNSOVUwVjc2ZkpUb1VzSU5sakd0aW5EdFQxSURyZlhCdno0Q2NQSDVGN0hEYlFaOFFlTzQ3WQ?oc=5",
+              "source": "Signals AZ",
+              "id": "c778d299aa568f6b71"
+            },
+            {
+              "title": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant - WITN",
+              "date": "2026-12-03",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmI4SzRyclJVclpGREFWdTAtWG0zRXh1QlRmaDM2bzdQQmljS1lha2RWcGxYeEczT0tWMGgzZUFJR09pVkUwNUVPSUxlSG1KYlJmMENVSWxaeEMzR0JWc3hsSkRueEsycVJxZkNpRVdhS094ZDhac0V4VHJpU25EQmNxZWRKNU9yQjREZzVVd9IBowFBVV95cUxQTndTZDB6VkpwOVRhZ1hpNGtkY1J4aWQ0NnluZGlXVzhJSmczeWZGaFlJWGUyc3QwQ0M0VkVpbVpMOUNJSGhORmNfVm8yV054VjByTzcyX0x4eFE0aE52Vm1uQTZKT1NfSmFxVE5RUmk5ZG4wRkI3WGwzZDQ1SWIzVG5zRnI0ZXFoczFFeFd1cWd1U1pMXy1Ld1JpSVV0eTVNMi1v?oc=5",
+              "source": "WITN",
+              "id": "88a459b19d5447737b"
+            }
+          ]
         }
       ],
       "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
@@ -199,11 +247,11 @@
       "topic": "擴廠／建廠",
       "location": "",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 4,
-      "headline_count": 5,
+      "last_seen": "2026-12-13",
+      "weeks_seen": 5,
+      "headline_count": 6,
       "change_status": "有新標題待查證",
-      "change_summary": "目前保存 4 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "change_summary": "目前保存 5 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
       "timeline": [
         {
           "week": "2026-11-22",
@@ -261,6 +309,1007 @@
               "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vQW03aXFYZnBKdTlTOTRsZXN6UTlzSGNCQ1Iydng1dUd0X0FlOE4tb2FSU20yTEhtd1k0T3dTSXlIR1MyVXBVa0hnd0dvOVNjQVF6dUx5Y2twTjQtRjZfQlFYekR6VEE?oc=5",
               "source": "THE ELEC, Korea Electronics Industry Media",
               "id": "f298155294f183ee64"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Samsung, SK hynix, and Micron reportedly reconsider NAND expansion plans as prices tumble - TweakTown",
+              "date": "2026-12-12",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNlRYeW84dGVTT0Ruc2RkM0N1b25ZVEM4Snl4SXBwWEF2YW13V2FjZkVUc1hMeEMtaHJOSDZUNkpHNXJYVTl4eHpUQ0d3bHZzWlVwMFBYYklFTmdaVzdPc0MzV09leGpTUENhSDRZMnNNN0tkcEJGNUt5RlVrNEtxUDI1RUJLamU3SVFiUTBYRzFTTlRCak5qVTVQWW1TTnJoOXNFYUlVOFI3TWc2UU9pWjc0cDhEOFh3OXppeThpcHZmejQxdDJZNXpuY1ZRaTI5Ync?oc=5",
+              "source": "TweakTown",
+              "id": "e5e3096cf662b6da26"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "aadeb18493d2a8c2",
+      "company": "Applied Materials",
+      "topic": "設備／檢測",
+      "location": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 4,
+      "headline_count": 8,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 4 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-23",
+          "new_headlines": 2,
+          "items": [
+            {
+              "title": "Applied Materials to Double Equipment Output by 2028 on AI Chip Demand - THE ELEC, Korea Electronics Industry Media",
+              "date": "2026-11-17",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GcUJ3V0NrdThIZEtXMUpQei1RVjVpSDVSS2Yzc0tmV2FvMDVVRzJtR1FkS2QwX0pHbXBKQmp4bGpONzBsWWZ6M3JTc3ZZXzVlQXZDVlZ2bnRPY2RSbE8tbHdIdDlINjQ?oc=5",
+              "source": "THE ELEC, Korea Electronics Industry Media",
+              "id": "575864ead467c3ce90"
+            },
+            {
+              "title": "Applied Materials' results show strong semiconductor equipment demand, analysts say (AMAT:NASDAQ) - Seeking Alpha",
+              "date": "2026-11-13",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRXBEcHFDWDN4SVBPa2ZLempBZkhzMVk1a0ZTN3Jlall0SWUxMnhUOTB1OXRXYnc1djg4ZUkzbTVuTnR2VDRDNnotZnlmdndzVFJPc3NSQTBWYWdSUGRSYjN3SURuaWxwMkZZSDB2VXpCNTFRdXo2RUZNSDB2MGdvRF8xS0dORlN4TjM4OFpWU251STFrd01kNjBPRDl5MlZ6dk9BWkw0UC1XcFJieFBpeDhzSjBZN3BLMXhV?oc=5",
+              "source": "Seeking Alpha",
+              "id": "f123829580fd923024"
+            }
+          ]
+        },
+        {
+          "week": "2026-11-29",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Applied Materials Q4 FY 2026: AI Chip Demand Lifts Equipment Sales - The Futurum Group",
+              "date": "2026-11-16",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGVxdG5qYks1M205V1pvNzNXOUhheTVXYjlCVVlqOHlQcFo1OTVvQU9HVElfZmVoTzBCRHpyYnliRkxSa0dReEtxRDU3bEl5eGZObTVDeWdMUW95UzV2SkpGVk1RMDUxWnJTTXpjb2tBekNKM2x4blZKMThpT2pwSGxtNGdHVmNUZ1B0dUZyQ0xpYUVmVjlndEpVWkxYVndGc2c?oc=5",
+              "source": "The Futurum Group",
+              "id": "543288d808a7efed76"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-06",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Applied Materials Falls 6% Despite UBS's $575 Target as China Chip Curbs Hit Equipment Stocks; Lam Research Drops 7%, KLA Edges Lower - 24/7 Wall St.",
+              "date": "2026-11-25",
+              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdGpLOUYxV29JMndaUTJzTFlranZsdHl0bkJ2YUcxSW5aNWE2SGE2OS1KVm1TVEJ1NVN5Qm4yZkg2S1pqZlpHVGhjODJpdTJlMnJzZkpMYlkwNDhHcFJDbHl6aDJ1VURhcVFlcGVZUHZyakJ3S0ZBbC1leER3cnA3VVVBcE9ObEJMMXpxQlNIVDJWcjg4Q0owWC1tNkhTTjNPZjcyYVFFNkRJWTEzN2FHdTZFWVMtOS01N0N0NDJ6WTBzdlJXVy1IcHBpOWtJdjFIeG1ZWl96ZXV4MDFma2I4dmpKdzZRVTUxWlZRNHhISTM3R3hCa3k5eTBGZWxkTUY1?oc=5",
+              "source": "24/7 Wall St.",
+              "id": "61d18aa5a78bffe6b5"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 4,
+          "items": [
+            {
+              "title": "Applied Materials beats on Q4 and guides above forecasts as chip equipment demand holds - investingLive",
+              "date": "2026-12-11",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTW03cG1kUHctdmRQQS16RW5jaVRHd0xseHFwV2xhbkdqSUtQeVo0TjBtRGd5Nkx3WTdfMVNWcUF3bGQ3ZG9NT25VMlNJczlCcmhfRzlTVVdwMDRCR2F2UlZqbG1FQ0R1M180MkZiUTZYaG51YU40dVF4cDVYaWtwSDBwR3pyX3VVM015VWwwN0VPWkhDOWxGU1V4ajhOdEVRZHlvMmIzQjh2dk0xNV9qSXhDdjF6aVV3cHQ5WERR?oc=5",
+              "source": "investingLive",
+              "id": "aa60770a8edc5a665d"
+            },
+            {
+              "title": "Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month - 24/7 Wall St.",
+              "date": "2026-12-10",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNVVjMVlCNDE3c2s2RHZ5UU1WX0xWMmtvWWlVblRkSkpmaGhaM0dFSG51dzFVQS1TUi00MlpubmktUklpUnJzREY5NHk2Smx4cllIc0VxMm84X0VBNlZySUpuN2dZWG5lb1BGUXpTX2RySFB3R1R3VlVYb1FWVVFfVWQ5a1RHSC1oWXdETlBkWVA5R1gxUlZDX3RPMUhLaV9JYzh1d0FmTlFNWGs5UzB6Vi1NbHc4bnNBRW9lS1BsY1N0QTZ1bm1rNUZxVXFqT2xtZGRDckdlY1dTQmRqTkdaeGJtZWFBbS1ENVRz?oc=5",
+              "source": "24/7 Wall St.",
+              "id": "2c0a6eac0e8a805258"
+            },
+            {
+              "title": "Applied Materials Sees Chip Equipment Demand Through 2027, Hires 1,000 Workers a Quarter - TradingView",
+              "date": "2026-12-09",
+              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaHZfMjFldTF2c0htcWJVN0xaSEllRVRmd01QZ3pUNkxzLXlsUno1WWU5YlNRX0hCazJwMjdHaFp1T3RjNW9jNzNaQklySmtGN1ZKdVY2R1lsY0V0NlZRNlQwWWd1QkMxRDdDSFF3bFd3ZTkycDNQUFdaWElJcUszSHhJN19jRl9aNXlqc3RSMEU3a0M4WVhQTm84ampvNEY1bS1reFlqdWV3Qm1GZGlRYjBtRm9ZdFp6T0h0V1o1RXVnN2JaVFR3T3lQc2xXanNtMGRRQ3k1eGU5OUxXQmNvek9n?oc=5",
+              "source": "TradingView",
+              "id": "b82bbc3080c6eae7c3"
+            },
+            {
+              "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply - Tom's Hardware",
+              "date": "2026-12-07",
+              "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeGFtVDVoTG56dTJoQjF4b0lPWktGeUtsMlpfSWc2U19KTmdhUzFqSXlwRVRBZjBpYkxoWXRuc1Z2SFkxQ1Y1NkhfdGxmdVlZdWNvaTBPM0ljNUlHWEtFb3RCNS1ZQjJWRFdzMTJTUHFvQUlLaHNBeG5CYi1HS2N2UWtIdDI3c0xOZmo4bGRkV0dTMnl5YkRmeU5OZ3A1RDJNamw1UUR2cWJRbmRDQnNQWkdPY2dZZ2gwRUk0T3BNUllOeEZCcGQzOXdaWDlBVXhnZ3JoTFh3NGxkdjBJb1ROM1dKSEVCUkhBMlp5a0g5elBZVWZyVjlma1g4cVZKOU5xR0FCRWVUbTJiY2htSm9PejlsaDlpS25kVUxGazd0RGxLZlMwMWd6TlphbXRyZzhMaVNaSmx5d1pVRms5anNDLXhvbGZYbE5GZzFSbGdpbW1Lekh0d1gzWkZGdEpEQkNKNnYxRUgtVHVfcm5ybWh0Vlo0ZHNLazJaV0Y1RXU1ZjE?oc=5",
+              "source": "Tom's Hardware",
+              "id": "25531ac39b174a17d3"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "48464f2cb6618020",
+      "company": "台積電",
+      "topic": "擴廠／建廠",
+      "location": "亞利桑那",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 4,
+      "headline_count": 8,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 4 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-23",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "TSMC's Overseas Expansion Pays Off Big: Government Subsidies Hit Record NT$167.586 Billion in First Three Quarters; Arizona Plant Earns NT$53.986 Billion - BigGo Finance",
+              "date": "2026-11-13",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zajlhNjBRcmt0MmxuWlc2SnZETVYxTWFVaXk4ZUZGUll2R05nX0ctTUZqWkJRam1IaFBJSGdTRXJqcVNzTnBEZFZIZ2p6ODdfUHRvMzFILUdiZWhpYXpWbUZTX0pRZWFwUUF2eGRYS1NzeWxMMmc?oc=5",
+              "source": "BigGo Finance",
+              "id": "254e19eef668ff0c98"
+            }
+          ]
+        },
+        {
+          "week": "2026-11-29",
+          "new_headlines": 4,
+          "items": [
+            {
+              "title": "TSMC considers Texas for new $22B plant as Arizona waits in wings - San Luis Obispo Tribune",
+              "date": "2026-11-27",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOW1vaWR0Z3g1NHNYZHh6YVVxZUhGUTNFanZ3bEFmWlFLRVBheXVHLWVGTmI5YXJfdkdjcXNjTGZCRUhURVF2LUNrZkdrYWZraXU0Tk5ad3k3dENTVHN3cXMzWWpWTUphdHNwUElMUEU3Qjl6ZjhoVkk1N3FhUlZhbHhmdU8?oc=5",
+              "source": "San Luis Obispo Tribune",
+              "id": "b11ba08b2f8cf13a04"
+            },
+            {
+              "title": "[News] Trump to Join TSMC’s Arizona Expansion Ceremony; Jensen Huang’s Possible Visit, Fab Plans in Focus - TrendForce",
+              "date": "2026-11-26",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdEpfd2RrbG1mYy1hS2xVSDVQSUVob29reXVQYVU2NXl2bHU0NWdaU2hXQ2ZMaFZUOWh2dkJiTFBtblVmQnF4eUpsZUd4V2tlWEhhY21wZWIxU1VrcFFhaUNPS2ZNUHA3T3F6ZTZqRXNPNEVKSTVsdjVCWTdBZ2VmVnZoOWF2d2k0ZlpGUWFSdGtBWHh3QWZRaWNaSGEzaFV4ZUt0cTE1TzBERGwyZ0hENTRyaTU2VXJGOTR0V09VQ2RKOU5tU2hHN0phUkZjWFNxZWFZNmlUWkFuY28?oc=5",
+              "source": "TrendForce",
+              "id": "0909924c297b151e65"
+            },
+            {
+              "title": "Trump to Lead TSMC Groundbreaking in Arizona After Nvidia Gambit - Bloomberg.com",
+              "date": "2026-11-25",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDNXQmZYQ3VSX1plNFl4Y1pPbVR5elFiNUprUGx6aDRTdkxSS3V3d1NETjM0eEtVZFRaeDU4TnNyME1lY0ViYTk2MmVUWWxvOTg5elk4ajRtTDljczR5TGlNT1otaXVWYzJtR3hWaXhBVFRFVnJCRGVJQXRHN0xpVVVGMzF5eGVUYVZjTl9zb0V1RnA5UEZyaEJlUVZzMWRNaWotTHN6Z2ZGa2xEaVh0YmV0N1phQQ?oc=5",
+              "source": "Bloomberg.com",
+              "id": "6d35851eead6f16e99"
+            },
+            {
+              "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories - ABC News - Breaking News, Latest News and Videos",
+              "date": "2026-11-25",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXhGeVpjVWRmeUxuRFBQLXhjVVVRYVQtLXlRQVNERFd2Q25zVC1nNTk5T0pMeFVTVThOVGpUZ1I0ZEN5dFdYWlpzbV82ZDdGdDd3dTFCbjNVdWJHd0MxR2dZRFJHOGc1ZVI2eE12S0NwWjhWQ3EyV2R1UTZIVHk0YlNlWm4ySkhJMDllY1FXYzlYTUc5cGZqRnJ6ONIBoAFBVV95cUxORjNBREdoeVNiZm9qYU01TUFINmNIX0VDX2pmcEt0Q1Bac3pjU2xCN2k0QXplYTBSUXg1SXJNU2dtS0RYZmZrQXh6VkNTZllBOXRqVk5TN05QckVCVkJEOEVaNTY5UVFVWkJvQ0hDZUM0TEpxTG9kMVN4UVNBOWtfMW9iT0tZVDhpY0Z1WG1oVjBSR1BOM2FlSW5ERzZUdVJ2?oc=5",
+              "source": "ABC News - Breaking News, Latest News and Videos",
+              "id": "621a03e60bbb660571"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-06",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
+              "date": "2026-12-04",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+              "source": "Reuters",
+              "id": "7f7814b076b2a9ef19"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 2,
+          "items": [
+            {
+              "title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
+              "date": "2026-12-09",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeng1LVpCcUhxU0htU3U2UVo1aWlteExKQnJBZlBBcVNsTVc5TzRDY3FGT3Z0cWZ5dmVnVHJCUnBadEpXZ3Q4LUpuLXBTVHNNcUl1c3hNYlRPR1RNSVJQc2Fncm5rdWZqWXBSZlVIRDZQalhkeUkzT05Fb1dFZWNRRk5zblQ3WFlmMktYTmJ3?oc=5",
+              "source": "Cleanroom Technology",
+              "id": "2188063540280f86f4"
+            },
+            {
+              "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion - 9to5Mac",
+              "date": "2026-12-04",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONS14MFFFbEdpLWxuUi05N3RGYTNyU0lNaVpldDZRUDZFMmFxQlE0LVpsLVVXTVNfeW9RRzM2QnJ1VGZMTUVIdW1NTTNWTk9RQzI2eTRITDg4TTlVZ2dxWm50Z3E1TkRCTU5oLVRZOEkxVEVETkFqbDNBbC1PaTBneGFYMEFKYTRIaWNOMkpxZGhJQ0JtU1RacmhlZXhJUnRoOWE5MFl0WmxRdm5JVnZsZnNxbHhfQQ?oc=5",
+              "source": "9to5Mac",
+              "id": "ebf3340b08ffec0377"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "43ad463be229d830",
+      "company": "KLA",
+      "topic": "設備／檢測",
+      "location": "",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 4,
+      "headline_count": 4,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 4 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-22",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Bernstein Lifts 2028 Wafer-Fab Equipment Forecast to $279 Billion, Names AMAT, KLAC, LRCX and ASML Top Picks - BigGo Finance",
+              "date": "2026-11-18",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44VnVPZU5XTUptcmlpUl9yR2NaS1JWbjJOandPOFJtNUlCRXZJVUg0bXpLUktVRnZycUxyaFI3SmtqSUNVTVNWM0NHazQ0WTRKcHJGX045QmFqcURsWFNWYXloSjlsUkVMcWwzQkh4VElFRkNjTnc?oc=5",
+              "source": "BigGo Finance",
+              "id": "61379e54b1c02a4d17"
+            }
+          ]
+        },
+        {
+          "week": "2026-11-23",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "KLA Corporation Climbs Amid Broader Semiconductor Equipment Interest : 기업주식정보 : JKN - 재경일보",
+              "date": "2026-11-19",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZVURUaUtIb3VRN1RRdi1UaHN0QWptbzZHUXdXdm5rbnBWdUFGekQ4V3VCRmh3aEFuaHFUYkFIRjgxNlVXQTJnUnJBT01OUm1TMUNOQS1kNGJIMmxWcG93QXBn?oc=5",
+              "source": "재경일보",
+              "id": "23efb4e985460a961f"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-06",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Industrial Metrology Market to Reach USD 27.6 Billion by 2036, with Hexagon, Zeiss and KLA in Focus - openPR.com",
+              "date": "2026-12-03",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSmVXMVNxcGlsNGM3Z3JXVXkwVl9pd3BXZTB5eThhYmEtV3ZTMUNiUHhOdng5Y215QjQxVmgxRTZ6TWxjTFpXcWVpb2hodHVkd2o3MHVOUGJMZGZUbnBtX3F6RW1SU2xyVHRQSUFpQWtGSmR1WVd0dE9MMmFoQ3lnbGJoS3JITWxpUndoSEZzbHRJbTlNY2dJdWxyYlFQdw?oc=5",
+              "source": "openPR.com",
+              "id": "849dbd68547aec3d63"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "KLA Sees 2027 Growth Outpacing Chip Equipment Market as Backlog Builds - TradingView",
+              "date": "2026-12-06",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU0lLTzlPZllpRnJGR3dROXNMU2hYZGpSc2dVUzF1eVBudFRueXJlZ0lwa0xpVGtSdktGMEVBaFBuandydEhVWnBvb3JQM1ltdDFzQmZUbWRqNHpva3huZXo4LUg2WlluLUVhZVJ5VDNjdGdGM3huQlR3ZnNvV1RWSElkbVF3dUkxdGhJRVFic3RTdU9tYW9XM2RGUERIUUZYOEt4SEdzNUFNLXBrdGFqakN5UGJUaDhVMGpIR1lBUnptdmtBVElvVnU3Zw?oc=5",
+              "source": "TradingView",
+              "id": "c1069a740da61bf15f"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "dc4a203f488134cb",
+      "company": "台積電",
+      "topic": "投資／資本支出",
+      "location": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 3,
+      "headline_count": 3,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 3 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-23",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI - Ars Technica",
+              "date": "2026-11-11",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanhKZDVUckJDOTUyaHpuU1ozRV9Rc1I0czVKZmtueDFsM3pDTjRJZTFMQ0RDREhKcHRtTXIzQ2Zmdm1TWWNGbFN1RUE0dHBjWTNjV1VSR0lLTktuNVRrTnQxY0hfV0VXWUkzRnFyQ2otV0duQjdUVkdFcC1fWm9WQV9MN3k0Y3Y2YTY4d2w0dm56QUVyVlNaTlZmMi1QdTg?oc=5",
+              "source": "Ars Technica",
+              "id": "2b6fd193811613b104"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-06",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Trump touts chip investment at TSMC groundbreaking while skipping mention of its largest customer - The Business Journals",
+              "date": "2026-12-05",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQjdsQlBuZXJFcnNCX25JdlR5TUthQWN3Y1otbGRYVGpfMElCYjVGbUJfSko2Q2l1Y2RaV0RIcktxbE9yazZIQlU3T1Nldm1oVW83amt4MGZtbUktR21GVDdaU2lsTlhkdWNmMDRodWVDMlQwX3VZajVCUTZqZDRBLVFOUFBRRV9JQUpDZnNuQ0VHVmxadzFmOW9kTTJmQk81Z3BBeUJ3SFZIVmc?oc=5",
+              "source": "The Business Journals",
+              "id": "739b93c8f8274dae6c"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "TSMC clarifies U.S. investment remains at US$265 billion - Focus Taiwan",
+              "date": "2026-12-05",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16QXlVR3VqSXU0aEpxVU4wdFdEc2NJYXhCMzFHUGJJbzg1cnVSRzUzUE5PZEw3SUdMX29aRDFsNEI0VnlhOG00V1h6TjhEOUwwSXB1SFVEVQ?oc=5",
+              "source": "Focus Taiwan",
+              "id": "733971823c4c2d5558"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "b26e1f851ee6e4f0",
+      "company": "SK hynix",
+      "topic": "先進封裝／HBM",
+      "location": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 2,
+      "headline_count": 4,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-23",
+          "new_headlines": 3,
+          "items": [
+            {
+              "title": "SK hynix’s HBM, developed with local suppliers, helps drive ‘$1 trillion in exports’ - 더글로벌기빙뉴스",
+              "date": "2026-11-19",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FSlowRGNhYlZENm94QXU4US1vSEMzbUllcnA3SzBudk9iOTFzR0JrZnZ6alJfUTdlU0szQjA1QmRNOUFjMTVkVXRyQTVTM2ZtZ3c2bQ?oc=5",
+              "source": "더글로벌기빙뉴스",
+              "id": "d51d718d9e2b335913"
+            },
+            {
+              "title": "South Korea's SK Hynix Says HBM Drove 42.8% of Chip Exports; 'Trinity Fab' to Broaden Supplier Ecosystem - BigGo Finance",
+              "date": "2026-11-19",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTZNUWpfTzVqRFg2bWpCbWVtS0x1SC1tMEVma0xkNkt4Sjh4OXB0cHNZdUtoUXVEMHlDWlFMQmNJcGRuYmhxSjlGdFhfYkRlSFo2SVZqS3hKX2twYW14eFI2ZTVRMnM4dHVFRWFmQmNEeWNyenc?oc=5",
+              "source": "BigGo Finance",
+              "id": "8495200fc46d32dbf3"
+            },
+            {
+              "title": "[News] SK hynix Reportedly Plans New HBM4 Equipment Orders, with P&T6 in Focus Despite NVIDIA Uncertainty - TrendForce",
+              "date": "2026-11-16",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTGtLQnFrNG1wTDQ1dENSbW1jTUg3Rm9SeE9Ca1RkdENHa0NqVUs0RUpXVEV6b0JNVzlVWnN1OFZKc1hyZXNKMmU2RDV4M1ZzMnh4ekN3TUJ5YnE1YVQ0TV92QUIzOUg4aTlGaHZJZ01mRW5nckFVVC1JQVFwR0NYeFc2d24xd3d1SEJRQ2dtTVgxM0hzb3U3dS1YY0p2bVg4SWIxTXB0X0w3UGF4SDRUU3dVOGUyUkY0QU5vZW5Hc2NVZ2JBUmlPcU9TQmZrSVpPTC1ZcFlJbDZfbVhTWVE?oc=5",
+              "source": "TrendForce",
+              "id": "3920ee6910acd33d14"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "HBM in Korea and U.S., Commodity Memory in Southeast Asia: SK hynix Reshapes Back-End Network - Seoul Economic Daily",
+              "date": "2026-12-10",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3J0bzZvWk1qY3JmM0RJblNyZTZDTF9nc19MaE43dnUzYjV5NFNoQVZDeDlWWVNGdlhVSjRFbU5FS0d0ZllLZUFuVTE1T2JHZFFlY3NFenktTnJjNVFJX2ZxM240U3hpOFBobEFCUzlqYnZ0Vjd1cXRsOUxIVnhRMFVmb0MzZ1doQnhQUkxRc2tuZjNQdEJfVnpidl8xWmZTRWc?oc=5",
+              "source": "Seoul Economic Daily",
+              "id": "ecde3b82e3ef5c46a8"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "929747cf7502fd8f",
+      "company": "Micron",
+      "topic": "先進封裝／HBM",
+      "location": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 2,
+      "headline_count": 4,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-23",
+          "new_headlines": 2,
+          "items": [
+            {
+              "title": "Micron Pauses $4.5B Taiwan HBM Plant, Report Says - shattered.io",
+              "date": "2026-11-17",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTFV6em13cGpITmZ2VFh0ZkVhdFR6Z2lmS1ZSR1ZOUlBGaE8xc1ljVm5KU2dqV0VieUhwOUtPZ3BsTE91dkJ1WmVTTEhjS1JacnZnRFBRcEk1Rm9FNEs1c2gzV05DVWR3ZDhkOGdkb0Rwa2szMXh0MS1FazlrNjRsOW5nUWtiQQ?oc=5",
+              "source": "shattered.io",
+              "id": "366ad62af0295337c2"
+            },
+            {
+              "title": "SEC Wins 5.8 Billion Won HBM Inspection Order From Micron - THE ELEC, Korea Electronics Industry Media",
+              "date": "2026-11-10",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcnlySWFSQkYwdldKUzRmVkNyaVdyeEU5dERrMmhmYk53RUVYUVpHY18wN1JOakZPY2lJT08taXo3RzJENzZhQWFub1VzSmdqTEhDUEVwejZEd255NGRtM05OX28yUTA?oc=5",
+              "source": "THE ELEC, Korea Electronics Industry Media",
+              "id": "d1cc724a3e2093f044"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 2,
+          "items": [
+            {
+              "title": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix - TIKR.com",
+              "date": "2026-12-11",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUVoWlJWeEVPU3NTY0d1TVhqaExDVnVobklxT0hXQ0FnZHlRbEw4NWVmZEZEZ2psNy1JQkZEUWFBOHNHSHk4UXF6UU81NnVqVmxYQVQyYzAtcWxJVU8zbU5lal9rYVQtbk56U09WLWtMS0VDT3BJWFBubVJjVXY1WVlOZlZnTm1OMmZsU3ZfRXlUZjNraVRxOEpMZWtKeUpBdzFnb1hzbHpIeFFGS0p1NFBuV2Zuc0RmWHp5QVdCaFBJN1pESFE?oc=5",
+              "source": "TIKR.com",
+              "id": "9481f4cc27235369aa"
+            },
+            {
+              "title": "High Bandwidth Memory in NVIDIA HGX B300: Examining the Micron HBM3E Package - TechInsights",
+              "date": "2026-12-10",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2laeF9WRG9vTkNJT1Z1NlVYc3FfU25BaVNUS2MyVThYenF6Wko3NTVPMXU3VEZZNFVUUlZsOTJzdk1pb3NTN095QTIxOWFYeHMyZnpWQmIyd2dFTnU4Z0xKVkQybEN2ZUc4Q3JzOGowREVNZU9Sc3o5SWMxYWlHLVFpekUxZw?oc=5",
+              "source": "TechInsights",
+              "id": "66a625001d8f07c71b"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "b4a7348c66448982",
+      "company": "Samsung",
+      "topic": "AI／製程",
+      "location": "",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 2,
+      "headline_count": 4,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-29",
+          "new_headlines": 2,
+          "items": [
+            {
+              "title": "Samsung revamps chip division to sharpen its AI edge - KED Global",
+              "date": "2026-11-27",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kc2lURUpNNFVPbHlBOXFleG1iRkxlZTRxbDUxc2tsOW9WSndST2NYQ0l3VVNNOHJMZDJhSXVHYjUtekRwdzdUa0hRV242S0ZqXzhhM0hYUUc4R3Iwaml1OVFWY2RsUkY0eXJOSVRFa1J1M1Vya3NlRg?oc=5",
+              "source": "KED Global",
+              "id": "c2b16f0428c17b4a63"
+            },
+            {
+              "title": "Samsung Electronics deploys in-house AI to detect semiconductor defects - 헤럴드경제",
+              "date": "2026-11-17",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0weXVSbjl2MUpwbUpIUE9NZXJqVjdETm85aG11TkVNcjRHODFDZ3haYWZDUHRiS0NvLWRreDktMG0ydnphYlV1MmpkZE1Kc0VzVnZ2LUxrNA?oc=5",
+              "source": "헤럴드경제",
+              "id": "017e0315ec80e6a3cb"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 2,
+          "items": [
+            {
+              "title": "The AI war in chipmaking: Samsung and SK counter Rapidus's 'DREAM' - BigGo Finance",
+              "date": "2026-12-10",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9weWVHQkpRcUdpaE5ST0dkSFRIVkc2N2w0dGZaTnZJeGhDU243eklGalpVTlFpcVFfS2ZqLXBwYlVTZmNyTF9GcGFhTjI0cldrVUlROUVHamZpb0lfbG13bE5nT2VzZVVTTW1TaUtmMTM5b29ESnc?oc=5",
+              "source": "BigGo Finance",
+              "id": "4a142bb9711b6b350e"
+            },
+            {
+              "title": "AI Inference Chips Turn to 4nm Instead of Cutting-Edge Nodes — A Tailwind for Samsung Foundry - BigGo Finance",
+              "date": "2026-12-07",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DMVIwOGJOamFiVHk3RVJWWU8tZGVtZkpQaUVwZnJCcE9IdGd2T3N6ZlB6emR5SnRab2JfVjlVYi11a3dDZHJWNDBPN2tOcjJQb2xwSlA3S2otbUdjYVg2S3ZlaS00eVFNLUdWRDBkVjdORHhjdWc?oc=5",
+              "source": "BigGo Finance",
+              "id": "c4a214f8c145fb276c"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "0b697ef2e7e877a4",
+      "company": "SK hynix",
+      "topic": "AI／製程",
+      "location": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 2,
+      "headline_count": 3,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-23",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "SK Hynix Trinity Fab: $1B AI Memory Supply Chain - explainx.ai",
+              "date": "2026-11-16",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXZyeGEwZ3Nka1d1VW8wVXVoemRsREFVZllEUVQxUF9mRjlETHR6ck9kazRBTW96Y1dNTVpRckRLUFlXUUFOMmh4Y0JRTFIzT05IMW90R1VJbGhPWHBaX0hTbjdkNWZBYXBPUGdhSjB5S1o4V2pBWl9icDBEMGhaWmJ6dWYzRGZFM0NZT3l3SHdQN19TZlNV?oc=5",
+              "source": "explainx.ai",
+              "id": "504895074ac8cab144"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 2,
+          "items": [
+            {
+              "title": "SK hynix: An $800 Billion AI Reckoning Is Coming (NASDAQ:SKHY) - Seeking Alpha",
+              "date": "2026-12-01",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3BpVE1qSmVQTjRhdWI3QkRDQnhUcTlqeFRmYzJDUzVTZDNGTXdMQk5vMnhkRnpZTG13ell5SHVveVVaUTJrNHdabDZRakwyWVRXVmo4b3hyUWpOd3VlQnk4amJFYkhkWVJXYkpHS0lRNzVfeURkckhOQzcxb19yX3dnenpVME56azROblJCZlQ?oc=5",
+              "source": "Seeking Alpha",
+              "id": "eb0d4871d8a62bc5cd"
+            },
+            {
+              "title": "Micron and SK Hynix post roughly 80% margins as AI memory shortage deepens - Crypto Briefing",
+              "date": "2026-11-29",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MkZHTktlU3g3TUxua1NYdXJqQ2tEZFJHQ2psSURPdWZxb1pTd25hdUQ5VS1fSTdOSDdGWFhOcFpWTDVYWVJYc1UxcS1PTEpJQl8xTjBXcHk5ME9CUmcwaVlhWmR0bHppUVRrUHFBcElrdF9rNUIyNC1za3A?oc=5",
+              "source": "Crypto Briefing",
+              "id": "b9633c2173a636bbab"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "027c86f2215f8674",
+      "company": "UMC",
+      "topic": "擴廠／建廠",
+      "location": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 2,
+      "headline_count": 2,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-23",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "UMC announces new 22nm wafer fab in Singapore - Singapore Economic Development Board (EDB)",
+              "date": "2026-11-16",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYk1veTJKelFlb3RNMUNPS0VoVUJQcWFXTXNKU0haOHJLRmwtWUpEQmhjU3VDLXJDMl82M1ljbzFyNWhkbDlsNndWOWRiT256UUpMT19VLUwyamdQeW90S3JiVEhQMGtRS1d4T2dOcmhmcWhzLVo5bGFfUjZ0Y3VOV1JuOEdIWVZ5dHA2LTQ0RVMxS1k?oc=5",
+              "source": "Singapore Economic Development Board (EDB)",
+              "id": "3733b71dfd461fd8c5"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "L&K Engineering Subsidiary Wins $522 Million Order for UMC Singapore Fab Expansion - BigGo Finance",
+              "date": "2026-12-09",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4ycTd0bnVhZnFhS005ZzZoWmRDNFlBVHRUS04yV0o1aFZndkpnd2VVN2NjRC13NUhXdnhPWGZOMFhtM011bnVTTmhDeDUyY2gwSURCbEFEcXJkOENja25oQmVjZGp0dHRvcElvMmMtRGlXQ0FmTUE?oc=5",
+              "source": "BigGo Finance",
+              "id": "2a228fba6a78dc0914"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "ddb5abd46a696df5",
+      "company": "Applied Materials",
+      "topic": "投資／資本支出",
+      "location": "",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 2,
+      "headline_count": 2,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-11-23",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Applied Materials Beats Fiscal Q4 Targets On Strong Chip-Gear Sales - Investor's Business Daily",
+              "date": "2026-11-12",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkNzeHV3cnBHTlZWZXdfUThDY3Nta0RzZnZXRHBzb0NNekhXaHNSX0x5TW45dmZna0NPTU1EeEdwcUxJZnc3NjJmdHZzejVOQmVDYUhNcHlIWkx0ajdVVWVxRXlvRFBYWF9QMkVGUGZOazVwa09nVE0td2kzN2s2bkt2Nmd5UnJHblh3dFhfX2dDMUx0NEFCQlRRSQ?oc=5",
+              "source": "Investor's Business Daily",
+              "id": "282d58f100f0247c06"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Applied Materials beats on Q4 and guides above forecasts as chip equipment demand holds - investingLive",
+              "date": "2026-12-11",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTW03cG1kUHctdmRQQS16RW5jaVRHd0xseHFwV2xhbkdqSUtQeVo0TjBtRGd5Nkx3WTdfMVNWcUF3bGQ3ZG9NT25VMlNJczlCcmhfRzlTVVdwMDRCR2F2UlZqbG1FQ0R1M180MkZiUTZYaG51YU40dVF4cDVYaWtwSDBwR3pyX3VVM015VWwwN0VPWkhDOWxGU1V4ajhOdEVRZHlvMmIzQjh2dk0xNV9qSXhDdjF6aVV3cHQ5WERR?oc=5",
+              "source": "investingLive",
+              "id": "aa60770a8edc5a665d"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "32c1b7cef5044f2e",
+      "company": "台積電",
+      "topic": "投資／資本支出",
+      "location": "亞利桑那",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 2,
+      "headline_count": 2,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-06",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
+              "date": "2026-12-04",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+              "source": "Reuters",
+              "id": "7f7814b076b2a9ef19"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
+              "date": "2026-12-09",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeng1LVpCcUhxU0htU3U2UVo1aWlteExKQnJBZlBBcVNsTVc5TzRDY3FGT3Z0cWZ5dmVnVHJCUnBadEpXZ3Q4LUpuLXBTVHNNcUl1c3hNYlRPR1RNSVJQc2Fncm5rdWZqWXBSZlVIRDZQalhkeUkzT05Fb1dFZWNRRk5zblQ3WFlmMktYTmJ3?oc=5",
+              "source": "Cleanroom Technology",
+              "id": "2188063540280f86f4"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "d50474efc586aee9",
+      "company": "Lam Research",
+      "topic": "投資／資本支出",
+      "location": "",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 2,
+      "headline_count": 2,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-06",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "InvestingPro called Lam Research’s 47% drop six months early By Investing.com - Investing.com",
+              "date": "2026-12-03",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTEpXNW1wakcyOFh1UlFFRmhkUF84QzMwYmxKd1hDU09FNEN4eEN6UkFsYzd2OEw3ckh4aTRQTWEzaE5jNlJoak5KN3Y5Y3RNYmZ0RmVvRm81VDFrOUFKT0xpZ2pmajExNDUxblowdU1hckJrX3d3czd5WkQwZVIyQ29OdjJ6Mm4wbm9rZE8xRmZVckItT0Iwak8wMENmMENGVG5OMEozaWQySTdlY3FkLTYxY1dsV3FiRVlz?oc=5",
+              "source": "Investing.com",
+              "id": "6684dfb42fb5ca9e47"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Lam Research Corp. (LRCX): Why Long-Term Semiconductor Demand Still Supports the Investment Thesis - Yahoo Finance",
+              "date": "2026-12-08",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekpzNmxPVHdjUDY3YUNoX1VxWlRkZ3VibEtPSVNHcnFtT2duOHdJZUYwZVJ4OVdnVkM0NmE3cUFfLXhRalV3SVNweUlMRGR6THotRkJrTjEtREhYQW5ZU3RoQXFib3E1RUJKemQ1cDRnc3VsRFhlbUlkMHVUME1RVldLMm9zTWpLcGRKS0xzOUxRc0lMU2c?oc=5",
+              "source": "Yahoo Finance",
+              "id": "474b1374852305703c"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "830e1776cd744d05",
+      "company": "Lam Research",
+      "topic": "先進封裝／HBM",
+      "location": "",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 2,
+      "headline_count": 2,
+      "change_status": "有新標題待查證",
+      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-06",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Advanced Packaging Drives Lam Research's Growth: Can It Gain More Share? - TradingView",
+              "date": "2026-11-26",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ1RUNl9rWlc4TnR6cUlhS0hFT1NrZzZBZWVaYVBLYmdNTE9VVG1NMzJWeXNuTUVKcnNKRTVKczF0M2t4c0NzYWJ0T3ZHRExqZjQ2VmFCLWlOeWpXY3ZoRzBGR2V5WFJyMlZrRTVaeVlwVkVSXzdfLVhPWHJ1SnRlQk5ad1U0SkRlZ01jY2RmZ0daZWRwcUJjRWh3SnEtNEZ4UU1VY3lIdUFwOWE5Sm13dk44OUhCcmdLbEdQNHZHVVVkdzBQ?oc=5",
+              "source": "TradingView",
+              "id": "a3b399b9f22c964f9a"
+            }
+          ]
+        },
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Lam Research Sees Advanced Packaging Growth Above 70% as Chipmakers Push for Speed - TradingView",
+              "date": "2026-12-02",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYVgteXM3V0xDSzlXTTFaTXNJaGJESEVjTTNFZHdhRzNlbHVTdVRYRlRnMTA4aVZDc0w5dnZnZmc5dGJ3MUN3YUJ5Y20taFdrNEZYX1lNMmNPQjh4bDExU1FOVWs1RVFlNEhGTU03TkZjSi1zLWNIMnlHRVBSS3RPSkZNS24tZ3VTbkM5WDE4a3BrblRtSDlwS0k1WllYUXl2MDltVkpidEVBNkdoLTZMSk1kUERvaDlyV1d0aHNHM2VrOUhDMlB5N2RZcW1ROHZJX1lwM2tnVGR1QQ?oc=5",
+              "source": "TradingView",
+              "id": "ce50bc796b978f6dc4"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "3b21ddc069eab1cb",
+      "company": "Lam Research",
+      "topic": "擴廠／建廠",
+      "location": "",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 1,
+      "headline_count": 2,
+      "change_status": "首次觀察／基準",
+      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-13",
+          "new_headlines": 2,
+          "items": [
+            {
+              "title": "Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce - Berkeley Engineering",
+              "date": "2026-12-10",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVnozeEFQdXVFaVplSVllNzcwVVA1dHZjTzNqcTZIb2N0MWhaWEJTTWRXRlVmTkxBa2h2UVlzSko4M042djRuVi0zaE1pcXlQRjNBX3RNOFdjdUszSUw2UFNxcURZcFJfNHYyX0NOZFp5ZXlBLVlkcEhKN2JzbDF6Q3phMVJwZ1ozM1ZDRWk0am9KTUNnM3MtZE5vNGhjbXR3RENFaHdHWVVqUUo3cC1CWHRNMWRTY1ltWHYyOWQ1blJnWjA?oc=5",
+              "source": "Berkeley Engineering",
+              "id": "652fe53cee66931006"
+            },
+            {
+              "title": "Lam Research and UC Berkeley Engineering Expand Semiconductor Collaboration - Lam Research Newsroom",
+              "date": "2026-12-10",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzBYT1N6cC1QVkdvU3FOcW5TMGxCVTMyY2VJVFFLeVR1bXlDTkpyaUE0WmdfXzBsQ2gtREJUQXphdHhKZm5GcWxoQzRab19VbXV6Z0NlTWJyQlR3Z0JOaXB3T3NCbDJMQXh2ZTFVazVWOFF6UW51ZjI3MXd2NUFKQ19KRjExZkQxdUpWMXNmMmc?oc=5",
+              "source": "Lam Research Newsroom",
+              "id": "5bbffd8289aac25739"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "a5142f0a2b2e2fc1",
+      "company": "SK hynix",
+      "topic": "擴廠／建廠",
+      "location": "馬來西亞",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 1,
+      "headline_count": 1,
+      "change_status": "首次觀察／基準",
+      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "SK Hynix Considers Malaysia Chip Processing Facility as Memory Production Expands - Tekedia",
+              "date": "2026-12-11",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1RfQ3JZS2VUaDdxTGM0RV9OajVtOGhyYV9BbzlyaEItbHF2ZHJCXzJGbmxpa0JmYWk2cU02Wno0SHJPLTRyeUpJaDhySlkxYW82dVdTZUwxN29RM2oxRXhJV3RCSnBQRkRZT1NaR0M2bk9iQ2MyRkNlc3RJS1JXcWpBOUFkVnFBdkM1OFR4Rkc1MlBONlYwRllEQjNIWWlvQWdtYWgyd21Zdw?oc=5",
+              "source": "Tekedia",
+              "id": "ca30b4fe12b733d864"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "571f80ede8feae76",
+      "company": "SK hynix",
+      "topic": "擴廠／建廠",
+      "location": "紐約",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 1,
+      "headline_count": 1,
+      "change_status": "首次觀察／基準",
+      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York - EE Times",
+              "date": "2026-12-07",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNWxKUi1iNFFENkhDRFdLbUdLNEM3RGpvLTl5WDRPNlNDUno3M1ZWWUxzTWhUSXZNaWI0bXlnQXgtWnJrb1F1ZzFhVHpfeTgwTGh2d1VRMHBfVXRkX1NLeFRJaXdINU9yWm96YTJaUUJLWl9CaDBjZDNyUmVHRl9SYk1lQjVoMVk?oc=5",
+              "source": "EE Times",
+              "id": "96678d17d3d9918474"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "a6d8a73847836a95",
+      "company": "KLA",
+      "topic": "投資／資本支出",
+      "location": "",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 1,
+      "headline_count": 1,
+      "change_status": "首次觀察／基準",
+      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Here's How Much a $1000 Investment in KLA Made 10 Years Ago Would Be Worth Today - Yahoo Finance",
+              "date": "2026-12-07",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb0xwWGNqRnNzOHNuc2JZckctbDdxWHJBM3FaaDBxcFdFY1RPSDctYm1uTzhFS3FsR2xZSWhwdmR6VDdiV1pCVVQ3SUtaYnBHeVM2VFBsM28xLWZtQ1djYmNoZXhNWk9fV2t1QlV0MXB2US0yQlBPNnYzZlFqREdoLW5GUV84UW1rM3lmZFFzVzl5Z09Oanp6b09Mbw?oc=5",
+              "source": "Yahoo Finance",
+              "id": "9245d23e64209ba472"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "5bd009c993505625",
+      "company": "Applied Materials",
+      "topic": "擴廠／建廠",
+      "location": "",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 1,
+      "headline_count": 1,
+      "change_status": "首次觀察／基準",
+      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply - Tom's Hardware",
+              "date": "2026-12-07",
+              "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeGFtVDVoTG56dTJoQjF4b0lPWktGeUtsMlpfSWc2U19KTmdhUzFqSXlwRVRBZjBpYkxoWXRuc1Z2SFkxQ1Y1NkhfdGxmdVlZdWNvaTBPM0ljNUlHWEtFb3RCNS1ZQjJWRFdzMTJTUHFvQUlLaHNBeG5CYi1HS2N2UWtIdDI3c0xOZmo4bGRkV0dTMnl5YkRmeU5OZ3A1RDJNamw1UUR2cWJRbmRDQnNQWkdPY2dZZ2gwRUk0T3BNUllOeEZCcGQzOXdaWDlBVXhnZ3JoTFh3NGxkdjBJb1ROM1dKSEVCUkhBMlp5a0g5elBZVWZyVjlma1g4cVZKOU5xR0FCRWVUbTJiY2htSm9PejlsaDlpS25kVUxGazd0RGxLZlMwMWd6TlphbXRyZzhMaVNaSmx5d1pVRms5anNDLXhvbGZYbE5GZzFSbGdpbW1Lekh0d1gzWkZGdEpEQkNKNnYxRUgtVHVfcm5ybWh0Vlo0ZHNLazJaV0Y1RXU1ZjE?oc=5",
+              "source": "Tom's Hardware",
+              "id": "25531ac39b174a17d3"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "b02bdd112286eb3b",
+      "company": "Micron",
+      "topic": "投資／資本支出",
+      "location": "",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 1,
+      "headline_count": 1,
+      "change_status": "首次觀察／基準",
+      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy. - Nasdaq",
+              "date": "2026-12-05",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHBRQXVCT1Y4WldpWnZjamhndEhhVHZOSTJGZWUzX2h3bDVwUWFPQ1ZlUHFEbDRBTS1xcm50SXBWQ3UxR2ZJU1oxY2xlU242blA4OVFzU25BVTFDekJyQ19lUVNLbkJUOVJ5MVk1YXNDT2R0a3d2clllREhpeXdsdjl2MGQ3MGVnaXF2ak0zM3NFbUVSY3VJQ2dDcUx3NDBSMW0tck1UaXJHN3JlM09aV0x3?oc=5",
+              "source": "Nasdaq",
+              "id": "02110407b846b9261c"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "2cc3a0d144fcb948",
+      "company": "Intel",
+      "topic": "投資／資本支出",
+      "location": "",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 1,
+      "headline_count": 1,
+      "change_status": "首次觀察／基準",
+      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Intel Foundry customers mulling equity investments, CFO reveals — 'We do not need to raise money,' company says prepayments also being considered - Tom's Hardware",
+              "date": "2026-12-04",
+              "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMG8wTFRxbG45U2xRWm0xMmF3eC1aa29MSVJRWW9rdjBzX05aVkFtMTlNUV9oSjY1bjczV3pHLUxZeUhxTHRkeEhTS2RlYWxZc2hTZy1wY0xScXhTMjFHd2VXWjRBUmFzYkFTb2w2em9wdXF1TjE0ZHphdS12bF9kZVpZVS1nU1ZzZS1QRXV4dGJjdk41UGNWbDJiSm9JY19Uak82NFhmVUJvVDZjZldkSVZ4dThfN2tBdmFNb3pEV1FGallieVUxeWFxMzJEV1diMGZMSjg1YXJuRUtnVk14SWlURGpnWEZveExtWWR6SXhxQ08zS1RrLW5FNTFfd3ZGYldIem02alBPTzA0NTNHOHJYMWZ0a1czdm1DMUM1U1p1Z2M?oc=5",
+              "source": "Tom's Hardware",
+              "id": "b01e34331bd7da4b4c"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "6e922314ce7fd4eb",
+      "company": "Intel",
+      "topic": "擴廠／建廠",
+      "location": "德州",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 1,
+      "headline_count": 1,
+      "change_status": "首次觀察／基準",
+      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Intel Falls on Report of Delay at Musk’s Terafab Manufacturing Plant in Texas - Barron's",
+              "date": "2026-12-02",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjd1NVlZelJUd3hCUFBtUU12WGY1c1pDWEkxRVRsNUJpaUhLSEVaMWstem8yQmFUU1R1ZWxid1JrcXc5TVhjZlR4TFZPaEVqS0RndjlEYTdfRUUybmVoUmJuaExwZXZBM2lfLTBYWEdHTm1wamJhWkZweXFwOWxlc2FMQ1dFTkl0NXhndHNfRnR2UUU?oc=5",
+              "source": "Barron's",
+              "id": "ecf9f7ca913770c635"
+            }
+          ]
+        }
+      ],
+      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
+    },
+    {
+      "id": "875c85218e0d2ab0",
+      "company": "GlobalFoundries",
+      "topic": "AI／製程",
+      "location": "",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "weeks_seen": 1,
+      "headline_count": 1,
+      "change_status": "首次觀察／基準",
+      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
+      "timeline": [
+        {
+          "week": "2026-12-13",
+          "new_headlines": 1,
+          "items": [
+            {
+              "title": "Singapore key to US chipmaker GlobalFoundries’ quest to equip humanoid robots with AI - Singapore Economic Development Board (EDB)",
+              "date": "2026-12-01",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ19OV1JqVmlUQ3pHMHUwQU9FM1RsNUUxdWpOTjkwMDhTU2RjZkJJVllMX2FCOWlHcVNEZktVS1RhZ05UZmp3TE9DVEpzLXJiU3JXd0RRVndMTTFxcFg5OFpYcGdQdnFPcmpRa0w4bkI4TUNhdzlWVDQwS3Y0eXhMUmlxQ0dleng1aEZPUVJUcnR2Ul9QUXVBSXd3c2FzYVdxOG5XaTZRb2h3WElPOFgtT04tVDlqeHl1dDVKdDA0S29ZR1k?oc=5",
+              "source": "Singapore Economic Development Board (EDB)",
+              "id": "e166a0f2bdf457a700"
             }
           ]
         }
@@ -417,142 +1466,6 @@
       "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
     },
     {
-      "id": "48464f2cb6618020",
-      "company": "台積電",
-      "topic": "擴廠／建廠",
-      "location": "亞利桑那",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 3,
-      "headline_count": 6,
-      "change_status": "有新標題待查證",
-      "change_summary": "目前保存 3 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-23",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "TSMC's Overseas Expansion Pays Off Big: Government Subsidies Hit Record NT$167.586 Billion in First Three Quarters; Arizona Plant Earns NT$53.986 Billion - BigGo Finance",
-              "date": "2026-11-13",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zajlhNjBRcmt0MmxuWlc2SnZETVYxTWFVaXk4ZUZGUll2R05nX0ctTUZqWkJRam1IaFBJSGdTRXJqcVNzTnBEZFZIZ2p6ODdfUHRvMzFILUdiZWhpYXpWbUZTX0pRZWFwUUF2eGRYS1NzeWxMMmc?oc=5",
-              "source": "BigGo Finance",
-              "id": "254e19eef668ff0c98"
-            }
-          ]
-        },
-        {
-          "week": "2026-11-29",
-          "new_headlines": 4,
-          "items": [
-            {
-              "title": "TSMC considers Texas for new $22B plant as Arizona waits in wings - San Luis Obispo Tribune",
-              "date": "2026-11-27",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOW1vaWR0Z3g1NHNYZHh6YVVxZUhGUTNFanZ3bEFmWlFLRVBheXVHLWVGTmI5YXJfdkdjcXNjTGZCRUhURVF2LUNrZkdrYWZraXU0Tk5ad3k3dENTVHN3cXMzWWpWTUphdHNwUElMUEU3Qjl6ZjhoVkk1N3FhUlZhbHhmdU8?oc=5",
-              "source": "San Luis Obispo Tribune",
-              "id": "b11ba08b2f8cf13a04"
-            },
-            {
-              "title": "[News] Trump to Join TSMC’s Arizona Expansion Ceremony; Jensen Huang’s Possible Visit, Fab Plans in Focus - TrendForce",
-              "date": "2026-11-26",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdEpfd2RrbG1mYy1hS2xVSDVQSUVob29reXVQYVU2NXl2bHU0NWdaU2hXQ2ZMaFZUOWh2dkJiTFBtblVmQnF4eUpsZUd4V2tlWEhhY21wZWIxU1VrcFFhaUNPS2ZNUHA3T3F6ZTZqRXNPNEVKSTVsdjVCWTdBZ2VmVnZoOWF2d2k0ZlpGUWFSdGtBWHh3QWZRaWNaSGEzaFV4ZUt0cTE1TzBERGwyZ0hENTRyaTU2VXJGOTR0V09VQ2RKOU5tU2hHN0phUkZjWFNxZWFZNmlUWkFuY28?oc=5",
-              "source": "TrendForce",
-              "id": "0909924c297b151e65"
-            },
-            {
-              "title": "Trump to Lead TSMC Groundbreaking in Arizona After Nvidia Gambit - Bloomberg.com",
-              "date": "2026-11-25",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDNXQmZYQ3VSX1plNFl4Y1pPbVR5elFiNUprUGx6aDRTdkxSS3V3d1NETjM0eEtVZFRaeDU4TnNyME1lY0ViYTk2MmVUWWxvOTg5elk4ajRtTDljczR5TGlNT1otaXVWYzJtR3hWaXhBVFRFVnJCRGVJQXRHN0xpVVVGMzF5eGVUYVZjTl9zb0V1RnA5UEZyaEJlUVZzMWRNaWotTHN6Z2ZGa2xEaVh0YmV0N1phQQ?oc=5",
-              "source": "Bloomberg.com",
-              "id": "6d35851eead6f16e99"
-            },
-            {
-              "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories - ABC News - Breaking News, Latest News and Videos",
-              "date": "2026-11-25",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXhGeVpjVWRmeUxuRFBQLXhjVVVRYVQtLXlRQVNERFd2Q25zVC1nNTk5T0pMeFVTVThOVGpUZ1I0ZEN5dFdYWlpzbV82ZDdGdDd3dTFCbjNVdWJHd0MxR2dZRFJHOGc1ZVI2eE12S0NwWjhWQ3EyV2R1UTZIVHk0YlNlWm4ySkhJMDllY1FXYzlYTUc5cGZqRnJ6ONIBoAFBVV95cUxORjNBREdoeVNiZm9qYU01TUFINmNIX0VDX2pmcEt0Q1Bac3pjU2xCN2k0QXplYTBSUXg1SXJNU2dtS0RYZmZrQXh6VkNTZllBOXRqVk5TN05QckVCVkJEOEVaNTY5UVFVWkJvQ0hDZUM0TEpxTG9kMVN4UVNBOWtfMW9iT0tZVDhpY0Z1WG1oVjBSR1BOM2FlSW5ERzZUdVJ2?oc=5",
-              "source": "ABC News - Breaking News, Latest News and Videos",
-              "id": "621a03e60bbb660571"
-            }
-          ]
-        },
-        {
-          "week": "2026-12-06",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
-              "date": "2026-12-04",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-              "source": "Reuters",
-              "id": "7f7814b076b2a9ef19"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
-      "id": "aadeb18493d2a8c2",
-      "company": "Applied Materials",
-      "topic": "設備／檢測",
-      "location": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 3,
-      "headline_count": 4,
-      "change_status": "有新標題待查證",
-      "change_summary": "目前保存 3 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-23",
-          "new_headlines": 2,
-          "items": [
-            {
-              "title": "Applied Materials to Double Equipment Output by 2028 on AI Chip Demand - THE ELEC, Korea Electronics Industry Media",
-              "date": "2026-11-17",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GcUJ3V0NrdThIZEtXMUpQei1RVjVpSDVSS2Yzc0tmV2FvMDVVRzJtR1FkS2QwX0pHbXBKQmp4bGpONzBsWWZ6M3JTc3ZZXzVlQXZDVlZ2bnRPY2RSbE8tbHdIdDlINjQ?oc=5",
-              "source": "THE ELEC, Korea Electronics Industry Media",
-              "id": "575864ead467c3ce90"
-            },
-            {
-              "title": "Applied Materials' results show strong semiconductor equipment demand, analysts say (AMAT:NASDAQ) - Seeking Alpha",
-              "date": "2026-11-13",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRXBEcHFDWDN4SVBPa2ZLempBZkhzMVk1a0ZTN3Jlall0SWUxMnhUOTB1OXRXYnc1djg4ZUkzbTVuTnR2VDRDNnotZnlmdndzVFJPc3NSQTBWYWdSUGRSYjN3SURuaWxwMkZZSDB2VXpCNTFRdXo2RUZNSDB2MGdvRF8xS0dORlN4TjM4OFpWU251STFrd01kNjBPRDl5MlZ6dk9BWkw0UC1XcFJieFBpeDhzSjBZN3BLMXhV?oc=5",
-              "source": "Seeking Alpha",
-              "id": "f123829580fd923024"
-            }
-          ]
-        },
-        {
-          "week": "2026-11-29",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "Applied Materials Q4 FY 2026: AI Chip Demand Lifts Equipment Sales - The Futurum Group",
-              "date": "2026-11-16",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGVxdG5qYks1M205V1pvNzNXOUhheTVXYjlCVVlqOHlQcFo1OTVvQU9HVElfZmVoTzBCRHpyYnliRkxSa0dReEtxRDU3bEl5eGZObTVDeWdMUW95UzV2SkpGVk1RMDUxWnJTTXpjb2tBekNKM2x4blZKMThpT2pwSGxtNGdHVmNUZ1B0dUZyQ0xpYUVmVjlndEpVWkxYVndGc2c?oc=5",
-              "source": "The Futurum Group",
-              "id": "543288d808a7efed76"
-            }
-          ]
-        },
-        {
-          "week": "2026-12-06",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "Applied Materials Falls 6% Despite UBS's $575 Target as China Chip Curbs Hit Equipment Stocks; Lam Research Drops 7%, KLA Edges Lower - 24/7 Wall St.",
-              "date": "2026-11-25",
-              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdGpLOUYxV29JMndaUTJzTFlranZsdHl0bkJ2YUcxSW5aNWE2SGE2OS1KVm1TVEJ1NVN5Qm4yZkg2S1pqZlpHVGhjODJpdTJlMnJzZkpMYlkwNDhHcFJDbHl6aDJ1VURhcVFlcGVZUHZyakJ3S0ZBbC1leER3cnA3VVVBcE9ObEJMMXpxQlNIVDJWcjg4Q0owWC1tNkhTTjNPZjcyYVFFNkRJWTEzN2FHdTZFWVMtOS01N0N0NDJ6WTBzdlJXVy1IcHBpOWtJdjFIeG1ZWl96ZXV4MDFma2I4dmpKdzZRVTUxWlZRNHhISTM3R3hCa3k5eTBGZWxkTUY1?oc=5",
-              "source": "24/7 Wall St.",
-              "id": "61d18aa5a78bffe6b5"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
       "id": "42682ecbd1854cf7",
       "company": "KLA",
       "topic": "AI／製程",
@@ -607,60 +1520,6 @@
               "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQenNxRFpEMEVDNUJVU3N5eGVNdkRvZnRGbXFlV2F1M2RXNGJhcnJlVm5NbHZZY3I3cjNLSC1IX3ktOURKRklyVTAycHVITlN2UFVkX3RCdHFneTVHVmpMeG5BRUFWSGo5VFdKS002NXdPUWhWbmN6dUp1dmw1R3BJNVNuVWxwVVVxNWxET3Z4VGttR2ZOaVhVNzg3VzJ3STFWTkZQWTlOV0N5UW1jQ21WLVJEa296WDZtNW4xWmhJNGEzTmNGRV9HZEJLMElCZVo2TldlLVNIX0lzUHk1VkVtRExlMk0?oc=5",
               "source": "The Globe and Mail",
               "id": "4cd471221af54697d3"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
-      "id": "43ad463be229d830",
-      "company": "KLA",
-      "topic": "設備／檢測",
-      "location": "",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 3,
-      "headline_count": 3,
-      "change_status": "有新標題待查證",
-      "change_summary": "目前保存 3 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-22",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "Bernstein Lifts 2028 Wafer-Fab Equipment Forecast to $279 Billion, Names AMAT, KLAC, LRCX and ASML Top Picks - BigGo Finance",
-              "date": "2026-11-18",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44VnVPZU5XTUptcmlpUl9yR2NaS1JWbjJOandPOFJtNUlCRXZJVUg0bXpLUktVRnZycUxyaFI3SmtqSUNVTVNWM0NHazQ0WTRKcHJGX045QmFqcURsWFNWYXloSjlsUkVMcWwzQkh4VElFRkNjTnc?oc=5",
-              "source": "BigGo Finance",
-              "id": "61379e54b1c02a4d17"
-            }
-          ]
-        },
-        {
-          "week": "2026-11-23",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "KLA Corporation Climbs Amid Broader Semiconductor Equipment Interest : 기업주식정보 : JKN - 재경일보",
-              "date": "2026-11-19",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZVURUaUtIb3VRN1RRdi1UaHN0QWptbzZHUXdXdm5rbnBWdUFGekQ4V3VCRmh3aEFuaHFUYkFIRjgxNlVXQTJnUnJBT01OUm1TMUNOQS1kNGJIMmxWcG93QXBn?oc=5",
-              "source": "재경일보",
-              "id": "23efb4e985460a961f"
-            }
-          ]
-        },
-        {
-          "week": "2026-12-06",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "Industrial Metrology Market to Reach USD 27.6 Billion by 2036, with Hexagon, Zeiss and KLA in Focus - openPR.com",
-              "date": "2026-12-03",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSmVXMVNxcGlsNGM3Z3JXVXkwVl9pd3BXZTB5eThhYmEtV3ZTMUNiUHhOdng5Y215QjQxVmgxRTZ6TWxjTFpXcWVpb2hodHVkd2o3MHVOUGJMZGZUbnBtX3F6RW1SU2xyVHRQSUFpQWtGSmR1WVd0dE9MMmFoQ3lnbGJoS3JITWxpUndoSEZzbHRJbTlNY2dJdWxyYlFQdw?oc=5",
-              "source": "openPR.com",
-              "id": "849dbd68547aec3d63"
             }
           ]
         }
@@ -1126,47 +1985,6 @@
       "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
     },
     {
-      "id": "dc4a203f488134cb",
-      "company": "台積電",
-      "topic": "投資／資本支出",
-      "location": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 2,
-      "headline_count": 2,
-      "change_status": "有新標題待查證",
-      "change_summary": "目前保存 2 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-23",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI - Ars Technica",
-              "date": "2026-11-11",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanhKZDVUckJDOTUyaHpuU1ozRV9Rc1I0czVKZmtueDFsM3pDTjRJZTFMQ0RDREhKcHRtTXIzQ2Zmdm1TWWNGbFN1RUE0dHBjWTNjV1VSR0lLTktuNVRrTnQxY0hfV0VXWUkzRnFyQ2otV0duQjdUVkdFcC1fWm9WQV9MN3k0Y3Y2YTY4d2w0dm56QUVyVlNaTlZmMi1QdTg?oc=5",
-              "source": "Ars Technica",
-              "id": "2b6fd193811613b104"
-            }
-          ]
-        },
-        {
-          "week": "2026-12-06",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "Trump touts chip investment at TSMC groundbreaking while skipping mention of its largest customer - The Business Journals",
-              "date": "2026-12-05",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQjdsQlBuZXJFcnNCX25JdlR5TUthQWN3Y1otbGRYVGpfMElCYjVGbUJfSko2Q2l1Y2RaV0RIcktxbE9yazZIQlU3T1Nldm1oVW83amt4MGZtbUktR21GVDdaU2lsTlhkdWNmMDRodWVDMlQwX3VZajVCUTZqZDRBLVFOUFBRRV9JQUpDZnNuQ0VHVmxadzFmOW9kTTJmQk81Z3BBeUJ3SFZIVmc?oc=5",
-              "source": "The Business Journals",
-              "id": "739b93c8f8274dae6c"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
       "id": "71ee70ba98c401b0",
       "company": "UMC",
       "topic": "AI／製程",
@@ -1292,34 +2110,6 @@
       "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
     },
     {
-      "id": "32c1b7cef5044f2e",
-      "company": "台積電",
-      "topic": "投資／資本支出",
-      "location": "亞利桑那",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 1,
-      "headline_count": 1,
-      "change_status": "首次觀察／基準",
-      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-12-06",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
-              "date": "2026-12-04",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-              "source": "Reuters",
-              "id": "7f7814b076b2a9ef19"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
       "id": "e72069457eb9a7b3",
       "company": "Camtek",
       "topic": "投資／資本支出",
@@ -1341,34 +2131,6 @@
               "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1Yya1RSNlNqWlBYdllpb0NaRm52SEdLQ3FsVWdCcTY1UDJmRUdQQk5zVThSY0l2U2w0TzFTYkxNYXFrempMU1pJWF83V2w5V004anVjeXJ3bm5xVjJkZVRReWd3LXhWdi1LM19SWkxVLWhUQW1uN05wRVVTRkE2cnBjQW1LdDJnMUlzMkdIcEJiUkVKbkdjUi1jeHBqVnNBei0w?oc=5",
               "source": "Spherical Insights",
               "id": "87d2850bac8e1023e5"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
-      "id": "d50474efc586aee9",
-      "company": "Lam Research",
-      "topic": "投資／資本支出",
-      "location": "",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 1,
-      "headline_count": 1,
-      "change_status": "首次觀察／基準",
-      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-12-06",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "InvestingPro called Lam Research’s 47% drop six months early By Investing.com - Investing.com",
-              "date": "2026-12-03",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTEpXNW1wakcyOFh1UlFFRmhkUF84QzMwYmxKd1hDU09FNEN4eEN6UkFsYzd2OEw3ckh4aTRQTWEzaE5jNlJoak5KN3Y5Y3RNYmZ0RmVvRm81VDFrOUFKT0xpZ2pmajExNDUxblowdU1hckJrX3d3czd5WkQwZVIyQ29OdjJ6Mm4wbm9rZE8xRmZVckItT0Iwak8wMENmMENGVG5OMEozaWQySTdlY3FkLTYxY1dsV3FiRVlz?oc=5",
-              "source": "Investing.com",
-              "id": "6684dfb42fb5ca9e47"
             }
           ]
         }
@@ -1453,34 +2215,6 @@
               "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkFJVXU3cFpPRzNSalNDR3JCbzFNZE5kSkEwSTBSaU1rTDA4REN0eWJGMnctc2xFQ2hpcXdpZkttdVQxVkp2bkk2MXZLSUVGYzgzRTBrd2VpSVM0SVdCWWRTM0QzQW1uMDV0eGx0NDFmRzhFVmVSdGxxWUNydHF5VTIwNDRZT2dZOV8xSDl4TGh2cXk5OWp4SE1MSFhGYW9BTjM1ZGhvNjNBQURhelVmSlgyME9naEtrcVpzQXJOQkRycWJ3U2dkNDFmRXVvdmZwSXlN?oc=5",
               "source": "Kalkine",
               "id": "fe7e66cfd2077db4ac"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
-      "id": "830e1776cd744d05",
-      "company": "Lam Research",
-      "topic": "先進封裝／HBM",
-      "location": "",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "weeks_seen": 1,
-      "headline_count": 1,
-      "change_status": "首次觀察／基準",
-      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-12-06",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "Advanced Packaging Drives Lam Research's Growth: Can It Gain More Share? - TradingView",
-              "date": "2026-11-26",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ1RUNl9rWlc4TnR6cUlhS0hFT1NrZzZBZWVaYVBLYmdNTE9VVG1NMzJWeXNuTUVKcnNKRTVKczF0M2t4c0NzYWJ0T3ZHRExqZjQ2VmFCLWlOeWpXY3ZoRzBGR2V5WFJyMlZrRTVaeVlwVkVSXzdfLVhPWHJ1SnRlQk5ad1U0SkRlZ01jY2RmZ0daZWRwcUJjRWh3SnEtNEZ4UU1VY3lIdUFwOWE5Sm13dk44OUhCcmdLbEdQNHZHVVVkdzBQ?oc=5",
-              "source": "TradingView",
-              "id": "a3b399b9f22c964f9a"
             }
           ]
         }
@@ -1844,41 +2578,6 @@
               "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNSnBJMnEtekQ4Q0M3YzhBYUI5Mk5rTzlydVBDeG9HX2JQYWUxYWpmOXBsX2R5OWVZYlM4bmJwUmg1RDRkX25zUWQyRVp1eHFKZEFoRER4SzBHajRyUDQyNGxuY1Zad3BoUWNNcnpRSTdHS3hIREwxRWpEbnpzcG56eDB6S2JnYWxTbThEd2VqSE1ZeTlHV284SGdYcU9zeTNiSmNQeUxGcFgzWlVOMTlsOUItclN6NDRlWjZsY1FrbEhERkZtNjZ6ME1BVnJtcXUyRmpnTzRfY1Qyb2hkUGVNVTdLNjZBeW43Uk5INjVYTFlUemtQSTY3bkg5V1FWOHFla21UVW5iMVlJNWtoZVhockFfTDdLMFBEY3NIWFhsSW5iZWRzY18yZE1zZzIxdw?oc=5",
               "source": "Tom's Hardware",
               "id": "8dd9fce7b864b597ea"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
-      "id": "b4a7348c66448982",
-      "company": "Samsung",
-      "topic": "AI／製程",
-      "location": "",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "weeks_seen": 1,
-      "headline_count": 2,
-      "change_status": "首次觀察／基準",
-      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-29",
-          "new_headlines": 2,
-          "items": [
-            {
-              "title": "Samsung revamps chip division to sharpen its AI edge - KED Global",
-              "date": "2026-11-27",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kc2lURUpNNFVPbHlBOXFleG1iRkxlZTRxbDUxc2tsOW9WSndST2NYQ0l3VVNNOHJMZDJhSXVHYjUtekRwdzdUa0hRV242S0ZqXzhhM0hYUUc4R3Iwaml1OVFWY2RsUkY0eXJOSVRFa1J1M1Vya3NlRg?oc=5",
-              "source": "KED Global",
-              "id": "c2b16f0428c17b4a63"
-            },
-            {
-              "title": "Samsung Electronics deploys in-house AI to detect semiconductor defects - 헤럴드경제",
-              "date": "2026-11-17",
-              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0weXVSbjl2MUpwbUpIUE9NZXJqVjdETm85aG11TkVNcjRHODFDZ3haYWZDUHRiS0NvLWRreDktMG0ydnphYlV1MmpkZE1Kc0VzVnZ2LUxrNA?oc=5",
-              "source": "헤럴드경제",
-              "id": "017e0315ec80e6a3cb"
             }
           ]
         }
@@ -2273,83 +2972,6 @@
       "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
     },
     {
-      "id": "b26e1f851ee6e4f0",
-      "company": "SK hynix",
-      "topic": "先進封裝／HBM",
-      "location": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "weeks_seen": 1,
-      "headline_count": 3,
-      "change_status": "首次觀察／基準",
-      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-23",
-          "new_headlines": 3,
-          "items": [
-            {
-              "title": "SK hynix’s HBM, developed with local suppliers, helps drive ‘$1 trillion in exports’ - 더글로벌기빙뉴스",
-              "date": "2026-11-19",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FSlowRGNhYlZENm94QXU4US1vSEMzbUllcnA3SzBudk9iOTFzR0JrZnZ6alJfUTdlU0szQjA1QmRNOUFjMTVkVXRyQTVTM2ZtZ3c2bQ?oc=5",
-              "source": "더글로벌기빙뉴스",
-              "id": "d51d718d9e2b335913"
-            },
-            {
-              "title": "South Korea's SK Hynix Says HBM Drove 42.8% of Chip Exports; 'Trinity Fab' to Broaden Supplier Ecosystem - BigGo Finance",
-              "date": "2026-11-19",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTZNUWpfTzVqRFg2bWpCbWVtS0x1SC1tMEVma0xkNkt4Sjh4OXB0cHNZdUtoUXVEMHlDWlFMQmNJcGRuYmhxSjlGdFhfYkRlSFo2SVZqS3hKX2twYW14eFI2ZTVRMnM4dHVFRWFmQmNEeWNyenc?oc=5",
-              "source": "BigGo Finance",
-              "id": "8495200fc46d32dbf3"
-            },
-            {
-              "title": "[News] SK hynix Reportedly Plans New HBM4 Equipment Orders, with P&T6 in Focus Despite NVIDIA Uncertainty - TrendForce",
-              "date": "2026-11-16",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTGtLQnFrNG1wTDQ1dENSbW1jTUg3Rm9SeE9Ca1RkdENHa0NqVUs0RUpXVEV6b0JNVzlVWnN1OFZKc1hyZXNKMmU2RDV4M1ZzMnh4ekN3TUJ5YnE1YVQ0TV92QUIzOUg4aTlGaHZJZ01mRW5nckFVVC1JQVFwR0NYeFc2d24xd3d1SEJRQ2dtTVgxM0hzb3U3dS1YY0p2bVg4SWIxTXB0X0w3UGF4SDRUU3dVOGUyUkY0QU5vZW5Hc2NVZ2JBUmlPcU9TQmZrSVpPTC1ZcFlJbDZfbVhTWVE?oc=5",
-              "source": "TrendForce",
-              "id": "3920ee6910acd33d14"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
-      "id": "929747cf7502fd8f",
-      "company": "Micron",
-      "topic": "先進封裝／HBM",
-      "location": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "weeks_seen": 1,
-      "headline_count": 2,
-      "change_status": "首次觀察／基準",
-      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-23",
-          "new_headlines": 2,
-          "items": [
-            {
-              "title": "Micron Pauses $4.5B Taiwan HBM Plant, Report Says - shattered.io",
-              "date": "2026-11-17",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTFV6em13cGpITmZ2VFh0ZkVhdFR6Z2lmS1ZSR1ZOUlBGaE8xc1ljVm5KU2dqV0VieUhwOUtPZ3BsTE91dkJ1WmVTTEhjS1JacnZnRFBRcEk1Rm9FNEs1c2gzV05DVWR3ZDhkOGdkb0Rwa2szMXh0MS1FazlrNjRsOW5nUWtiQQ?oc=5",
-              "source": "shattered.io",
-              "id": "366ad62af0295337c2"
-            },
-            {
-              "title": "SEC Wins 5.8 Billion Won HBM Inspection Order From Micron - THE ELEC, Korea Electronics Industry Media",
-              "date": "2026-11-10",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcnlySWFSQkYwdldKUzRmVkNyaVdyeEU5dERrMmhmYk53RUVYUVpHY18wN1JOakZPY2lJT08taXo3RzJENzZhQWFub1VzSmdqTEhDUEVwejZEd255NGRtM05OX28yUTA?oc=5",
-              "source": "THE ELEC, Korea Electronics Industry Media",
-              "id": "d1cc724a3e2093f044"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
       "id": "916a451d3d5d3e0f",
       "company": "Samsung",
       "topic": "投資／資本支出",
@@ -2441,62 +3063,6 @@
       "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
     },
     {
-      "id": "0b697ef2e7e877a4",
-      "company": "SK hynix",
-      "topic": "AI／製程",
-      "location": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "weeks_seen": 1,
-      "headline_count": 1,
-      "change_status": "首次觀察／基準",
-      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-23",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "SK Hynix Trinity Fab: $1B AI Memory Supply Chain - explainx.ai",
-              "date": "2026-11-16",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXZyeGEwZ3Nka1d1VW8wVXVoemRsREFVZllEUVQxUF9mRjlETHR6ck9kazRBTW96Y1dNTVpRckRLUFlXUUFOMmh4Y0JRTFIzT05IMW90R1VJbGhPWHBaX0hTbjdkNWZBYXBPUGdhSjB5S1o4V2pBWl9icDBEMGhaWmJ6dWYzRGZFM0NZT3l3SHdQN19TZlNV?oc=5",
-              "source": "explainx.ai",
-              "id": "504895074ac8cab144"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
-      "id": "027c86f2215f8674",
-      "company": "UMC",
-      "topic": "擴廠／建廠",
-      "location": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "weeks_seen": 1,
-      "headline_count": 1,
-      "change_status": "首次觀察／基準",
-      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-23",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "UMC announces new 22nm wafer fab in Singapore - Singapore Economic Development Board (EDB)",
-              "date": "2026-11-16",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYk1veTJKelFlb3RNMUNPS0VoVUJQcWFXTXNKU0haOHJLRmwtWUpEQmhjU3VDLXJDMl82M1ljbzFyNWhkbDlsNndWOWRiT256UUpMT19VLUwyamdQeW90S3JiVEhQMGtRS1d4T2dOcmhmcWhzLVo5bGFfUjZ0Y3VOV1JuOEdIWVZ5dHA2LTQ0RVMxS1k?oc=5",
-              "source": "Singapore Economic Development Board (EDB)",
-              "id": "3733b71dfd461fd8c5"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
       "id": "fbcc31e5bc76ef16",
       "company": "台積電",
       "topic": "先進封裝／HBM",
@@ -2574,34 +3140,6 @@
               "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlFZM284UkEyNEF0dzh1bF9pTkNNVnhiaUVhV1hoS2JFeGJIUXZnRldVeEw3VE9yWEdvT0xDZmo2VVl4d2hKOEsxQzZnT082WDFQdlQ0cW8wakluWTYxblBKZ0FVeFRmM1RBTzk5ZzZvLTAtRkxrdlpWbFoxaGhsT01mbmZSZmdZd2k2NHFkcjlLMjJEbUR3RUJNQWhIc28zSjk1M09hVmx0OThveWphd3dRdGtCT01Vc3c?oc=5",
               "source": "investingLive",
               "id": "1734485d34b908add9"
-            }
-          ]
-        }
-      ],
-      "evidence_level": "RSS 標題聚合，未核對全文；並非官方進度"
-    },
-    {
-      "id": "ddb5abd46a696df5",
-      "company": "Applied Materials",
-      "topic": "投資／資本支出",
-      "location": "",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "weeks_seen": 1,
-      "headline_count": 1,
-      "change_status": "首次觀察／基準",
-      "change_summary": "目前保存 1 期不同的新聞標題。不同標題不代表廠區或技術真的有進展。",
-      "timeline": [
-        {
-          "week": "2026-11-23",
-          "new_headlines": 1,
-          "items": [
-            {
-              "title": "Applied Materials Beats Fiscal Q4 Targets On Strong Chip-Gear Sales - Investor's Business Daily",
-              "date": "2026-11-12",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkNzeHV3cnBHTlZWZXdfUThDY3Nta0RzZnZXRHBzb0NNekhXaHNSX0x5TW45dmZna0NPTU1EeEdwcUxJZnc3NjJmdHZzejVOQmVDYUhNcHlIWkx0ajdVVWVxRXlvRFBYWF9QMkVGUGZOazVwa09nVE0td2kzN2s2bkt2Nmd5UnJHblh3dFhfX2dDMUx0NEFCQlRRSQ?oc=5",
-              "source": "Investor's Business Daily",
-              "id": "282d58f100f0247c06"
             }
           ]
         }

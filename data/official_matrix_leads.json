@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-06T02:02:34.791955+00:00",
+  "updated_at": "2026-12-13T02:34:20.823710+00:00",
   "method": "官方公開頁面文字擷取；片段為自動候選，絕不直接寫入已核實能力。網站不可讀取時保留既有人工核實證據。",
   "pages": [
     {
       "company": "KLA",
       "url": "https://ir.kla.com/news-events/press-releases/detail/9/kla-announces-enhanced-portfolio-of-systems-for-advanced",
-      "checked_at": "2026-12-06T02:02:34.791955+00:00",
+      "checked_at": "2026-12-13T02:34:20.823710+00:00",
       "status": "fetched",
       "matches": {
         "3d": {
@@ -34,7 +34,7 @@
     {
       "company": "Camtek",
       "url": "https://www.camtek.com/markets/advanced-packaging/",
-      "checked_at": "2026-12-06T02:02:34.791955+00:00",
+      "checked_at": "2026-12-13T02:34:20.823710+00:00",
       "status": "fetched",
       "matches": {
         "3d": {
@@ -63,7 +63,7 @@
     {
       "company": "Camtek",
       "url": "https://www.camtek.com/products/eaglet-ap/",
-      "checked_at": "2026-12-06T02:02:34.791955+00:00",
+      "checked_at": "2026-12-13T02:34:20.823710+00:00",
       "status": "fetched",
       "matches": {
         "3d": {
@@ -91,7 +91,7 @@
     {
       "company": "Onto Innovation",
       "url": "https://ontoinnovation.com/products/dragonfly-g3/",
-      "checked_at": "2026-12-06T02:02:34.791955+00:00",
+      "checked_at": "2026-12-13T02:34:20.823710+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {
@@ -130,12 +130,12 @@
       },
       "changed_since_last_scan": true,
       "page_title": "Sub-Micron 2D/3D Inspection + Metrology System | Onto Innovation",
-      "page_text_hash": "2b2fd5973fb3d75baeabd30426cf7eea3672ac8a02135affad207427d706e2d4"
+      "page_text_hash": "52404a5934267cd00b230189a5b938bef346e23601a0db452288f70d7856befd"
     },
     {
       "company": "由田",
       "url": "https://www.utechzone.com.tw/",
-      "checked_at": "2026-12-06T02:02:34.791955+00:00",
+      "checked_at": "2026-12-13T02:34:20.823710+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {
@@ -147,14 +147,14 @@
           ]
         }
       },
-      "changed_since_last_scan": false,
+      "changed_since_last_scan": true,
       "page_title": "由田新技股份有限公司",
-      "page_text_hash": "af9f9e30dcd80cc7e68cb04cdedc5e34bb1feaf67e4c0bce48f241e277efadbc"
+      "page_text_hash": "cc8a1ac2e95f41739926cf520ec815ed12e56be8abb840a4e60b7cca92496891"
     },
     {
       "company": "牧德",
       "url": "https://www.machvision.com.tw/",
-      "checked_at": "2026-12-06T02:02:34.791955+00:00",
+      "checked_at": "2026-12-13T02:34:20.823710+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {
@@ -174,20 +174,20 @@
         },
         "packaging": {
           "evidence_level": "官網原文片段（未審核）",
-          "excerpt": "ACHVISION｜PCB & 半導體光學檢測設備專家 — AOI、AVI、3D 檢測 繁體中文 繁體中文 English 简体中文 牧德所見，良率即現 SCROLL 技術整合 01 光學技術 02 機構設計 03 電子系統 04 軟體技術 05 人工智慧 產品布局 電子組裝 軟板 硬板 IC載板 電路板檢測 四線電測 電路板 封裝 晶圓 封裝IC檢測 晶圓檢測 封裝 半導體前段 產品方案 閱讀更多 晶圓檢測 晶圓檢測 閱讀更多 封裝IC檢測 封裝IC檢測 閱讀更多 四線電測 四線電測 閱讀更多 電路板檢測 電路板檢測 閱讀更多 最新消息 2026.11.10 新聞中心 牧德科技榮獲「115年度企業聘用運動指導員」表揚！ 2026.11.02 新聞中心 牧德科技榮獲勞動部「2026年工作生活平衡獎－友善家庭獎」 2026.10.29 展會",
+          "excerpt": "ACHVISION｜PCB & 半導體光學檢測設備專家 — AOI、AVI、3D 檢測 繁體中文 繁體中文 English 简体中文 牧德所見，良率即現 SCROLL 技術整合 01 光學技術 02 機構設計 03 電子系統 04 軟體技術 05 人工智慧 產品布局 電子組裝 軟板 硬板 IC載板 電路板檢測 四線電測 電路板 封裝 晶圓 封裝IC檢測 晶圓檢測 封裝 半導體前段 產品方案 閱讀更多 晶圓檢測 晶圓檢測 閱讀更多 封裝IC檢測 封裝IC檢測 閱讀更多 四線電測 四線電測 閱讀更多 電路板檢測 電路板檢測 閱讀更多 最新消息 2026.12.08 投資人訊息 2026/12/22 線上-法人說明會 2026.11.10 新聞中心 牧德科技榮獲「115年度企業聘用運動指導員」表揚！ 2026.11.02 新聞中心 牧德科技榮獲",
           "excerpts": [
-            "ACHVISION｜PCB & 半導體光學檢測設備專家 — AOI、AVI、3D 檢測 繁體中文 繁體中文 English 简体中文 牧德所見，良率即現 SCROLL 技術整合 01 光學技術 02 機構設計 03 電子系統 04 軟體技術 05 人工智慧 產品布局 電子組裝 軟板 硬板 IC載板 電路板檢測 四線電測 電路板 封裝 晶圓 封裝IC檢測 晶圓檢測 封裝 半導體前段 產品方案 閱讀更多 晶圓檢測 晶圓檢測 閱讀更多 封裝IC檢測 封裝IC檢測 閱讀更多 四線電測 四線電測 閱讀更多 電路板檢測 電路板檢測 閱讀更多 最新消息 2026.11.10 新聞中心 牧德科技榮獲「115年度企業聘用運動指導員」表揚！ 2026.11.02 新聞中心 牧德科技榮獲勞動部「2026年工作生活平衡獎－友善家庭獎」 2026.10.29 展會"
+            "ACHVISION｜PCB & 半導體光學檢測設備專家 — AOI、AVI、3D 檢測 繁體中文 繁體中文 English 简体中文 牧德所見，良率即現 SCROLL 技術整合 01 光學技術 02 機構設計 03 電子系統 04 軟體技術 05 人工智慧 產品布局 電子組裝 軟板 硬板 IC載板 電路板檢測 四線電測 電路板 封裝 晶圓 封裝IC檢測 晶圓檢測 封裝 半導體前段 產品方案 閱讀更多 晶圓檢測 晶圓檢測 閱讀更多 封裝IC檢測 封裝IC檢測 閱讀更多 四線電測 四線電測 閱讀更多 電路板檢測 電路板檢測 閱讀更多 最新消息 2026.12.08 投資人訊息 2026/12/22 線上-法人說明會 2026.11.10 新聞中心 牧德科技榮獲「115年度企業聘用運動指導員」表揚！ 2026.11.02 新聞中心 牧德科技榮獲"
           ]
         }
       },
-      "changed_since_last_scan": false,
+      "changed_since_last_scan": true,
       "page_title": "MACHVISION｜PCB & 半導體光學檢測設備專家 — AOI、AVI、3D 檢測",
-      "page_text_hash": "1ab7000e07bad58b0cb311959ed16ed03b442a471ebd23c1a279d6dc5769f8ad"
+      "page_text_hash": "700f718962dbfdadee4e93fc9877246ca764d682bd5955aa405cbc04fcfc2fbc"
     },
     {
       "company": "SixSense",
       "url": "https://www.sixsense.ai/product/",
-      "checked_at": "2026-12-06T02:02:34.791955+00:00",
+      "checked_at": "2026-12-13T02:34:20.823710+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {

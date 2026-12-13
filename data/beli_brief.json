@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-06T10:02:58+08:00",
+  "generated_at": "2026-12-13T10:34:43+08:00",
   "model": "gpt-4.1-mini",
   "title": "倍利科技本週決策封面",
   "focus": {
@@ -24,13 +24,13 @@
   "basis": "最近30日公開 RSS 新聞標題（非全文）；僅引用本次候選新聞 ID",
   "priorities": [
     {
-      "headline": "Micron首台設備進駐新加坡HBM先進封裝廠",
+      "headline": "Micron首套設備進駐新加坡HBM先進封裝廠",
       "company": "Micron",
       "priority": "高",
       "impact_type": "擴廠動態",
-      "evidence_summary": "Micron在新加坡先進封裝廠首次導入設備，顯示HBM先進封裝產能擴充趨勢",
-      "beli_implication": "推論倍利應關注HBM相關先進封裝檢測設備需求增加，可能帶來設備驗證與導入時程的商機",
-      "next_check": "確認Micron在該封裝廠使用何種先進檢測技術與設備型號",
+      "evidence_summary": "Micron已經開始在新加坡的HBM包裝廠導入設備，顯示擴廠與量產啟動進度。",
+      "beli_implication": "推論倍利若能提供先進封裝相關檢測或量測設備，有潛在合作機會。",
+      "next_check": "Micron封裝廠導入設備具體需求與倍利相關產品的匹配程度？",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
@@ -57,13 +57,72 @@
       ]
     },
     {
-      "headline": "Samsung追加Protec鍵合設備，擴大HBM產能",
-      "company": "Samsung",
+      "headline": "SK hynix推動全晶圓檢測提升晶片良率",
+      "company": "SK hynix",
+      "priority": "中",
+      "impact_type": "技術趨勢",
+      "evidence_summary": "SK hynix工程師積極推動晶圓級檢測新技術，關注良率提升相關技術演進。",
+      "beli_implication": "推論倍利可關注AI缺陷分類及先進檢測設備的開發以因應晶圓檢測市場需求。",
+      "next_check": "SK hynix全晶圓檢測技術的設備選型及應用場景詳情？",
+      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
+      "sources": [
+        {
+          "id": "48a41995367b38cb5d",
+          "title": "South Korea's MIR Tech Takes On Chip Yield: A 33-Year SK Hynix Engineer Bets on Full-Wafer Inspection - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZlVXRzNoZDgxZDNsNjU1YkFPY2ZOXzN0R2Q3LTZZSHI4eTR1d3M0VVdpMFpxZGc2Zmw2bHVRQ0FZUklmOC04enBUeUR1c0VFbE83aUVKZWM0dlluNFltNHVYcFgxMU4yRy1qZjJWMXMyRnFWZ0E?oc=5",
+          "date": "2026-11-20",
+          "source": "BigGo Finance"
+        },
+        {
+          "id": "8495200fc46d32dbf3",
+          "title": "South Korea's SK Hynix Says HBM Drove 42.8% of Chip Exports; 'Trinity Fab' to Broaden Supplier Ecosystem - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTZNUWpfTzVqRFg2bWpCbWVtS0x1SC1tMEVma0xkNkt4Sjh4OXB0cHNZdUtoUXVEMHlDWlFMQmNJcGRuYmhxSjlGdFhfYkRlSFo2SVZqS3hKX2twYW14eFI2ZTVRMnM4dHVFRWFmQmNEeWNyenc?oc=5",
+          "date": "2026-11-19",
+          "source": "BigGo Finance"
+        }
+      ]
+    },
+    {
+      "headline": "台積電亞利桑那廠持續擴廠建設",
+      "company": "台積電",
       "priority": "高",
       "impact_type": "擴廠動態",
-      "evidence_summary": "Samsung因HBM擴廠需求追加鍵合設備，展現先進封裝設備需求持續增加",
-      "beli_implication": "推論倍利應追蹤三星先進封裝產線設備的種類與規格，掌握新訂單與技術趨勢",
-      "next_check": "查證Samsung Protec鍵合設備具體導入規模與預期完工時間",
+      "evidence_summary": "台積電亞利桑那廠持續進行擴建，並舉行擴廠典禮，擴廠帶動設備及封裝需求。",
+      "beli_implication": "假設倍利可從先進封裝和檢測設備角度追蹤設備導入機會。",
+      "next_check": "台積電亞利桑那廠擴建具體封裝與檢測設備需求進度？",
+      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
+      "sources": [
+        {
+          "id": "c778d299aa568f6b71",
+          "title": "TSMC Phoenix Expansion Advances Semiconductor Manufacturing - Signals AZ",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2RjSk5YTzFMM0ZLQVExYzluV0Q1dUhnVVdIM3pxSlduMWtsN1lJeFBuRHdTLXFZN0xjbUZkYTdaTUFZb3NuMTRyVy04d0VDQ0VHV0F3WndhMlp3M3VLZVRBWE9iSVNSOVUwVjc2ZkpUb1VzSU5sakd0aW5EdFQxSURyZlhCdno0Q2NQSDVGN0hEYlFaOFFlTzQ3WQ?oc=5",
+          "date": "2026-12-11",
+          "source": "Signals AZ"
+        },
+        {
+          "id": "2188063540280f86f4",
+          "title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeng1LVpCcUhxU0htU3U2UVo1aWlteExKQnJBZlBBcVNsTVc5TzRDY3FGT3Z0cWZ5dmVnVHJCUnBadEpXZ3Q4LUpuLXBTVHNNcUl1c3hNYlRPR1RNSVJQc2Fncm5rdWZqWXBSZlVIRDZQalhkeUkzT05Fb1dFZWNRRk5zblQ3WFlmMktYTmJ3?oc=5",
+          "date": "2026-12-09",
+          "source": "Cleanroom Technology"
+        },
+        {
+          "id": "0909924c297b151e65",
+          "title": "[News] Trump to Join TSMC’s Arizona Expansion Ceremony; Jensen Huang’s Possible Visit, Fab Plans in Focus - TrendForce",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdEpfd2RrbG1mYy1hS2xVSDVQSUVob29reXVQYVU2NXl2bHU0NWdaU2hXQ2ZMaFZUOWh2dkJiTFBtblVmQnF4eUpsZUd4V2tlWEhhY21wZWIxU1VrcFFhaUNPS2ZNUHA3T3F6ZTZqRXNPNEVKSTVsdjVCWTdBZ2VmVnZoOWF2d2k0ZlpGUWFSdGtBWHh3QWZRaWNaSGEzaFV4ZUt0cTE1TzBERGwyZ0hENTRyaTU2VXJGOTR0V09VQ2RKOU5tU2hHN0phUkZjWFNxZWFZNmlUWkFuY28?oc=5",
+          "date": "2026-11-26",
+          "source": "TrendForce"
+        }
+      ]
+    },
+    {
+      "headline": "三星為HBM擴產追加Protec Bonding設備訂單",
+      "company": "Samsung",
+      "priority": "中",
+      "impact_type": "擴廠動態",
+      "evidence_summary": "三星在HBM產能擴充中追加專用鍵合設備訂單，顯示先進封裝設備需求增加。",
+      "beli_implication": "推論倍利應留意HBM及PoP封裝檢測相關設備需求變化。",
+      "next_check": "三星HBM線路新增設備型號及採購趨勢？",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
@@ -76,59 +135,28 @@
       ]
     },
     {
-      "headline": "SK hynix推行整片晶圓檢測技術，提升良率",
-      "company": "SK hynix",
-      "priority": "中",
-      "impact_type": "技術趨勢",
-      "evidence_summary": "SK hynix研發整片晶圓全檢技術，強化芯片製造良率與缺陷辨識能力，亦與AI檢測相關",
-      "beli_implication": "推論倍利可關注該公司在AI缺陷分類及先進檢測設備的應用動態，掌握技術趨勢",
-      "next_check": "確認SK hynix所採用的整片檢測技術是否需特定AOI或ADC設備支持",
-      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
-      "sources": [
-        {
-          "id": "48a41995367b38cb5d",
-          "title": "South Korea's MIR Tech Takes On Chip Yield: A 33-Year SK Hynix Engineer Bets on Full-Wafer Inspection - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZlVXRzNoZDgxZDNsNjU1YkFPY2ZOXzN0R2Q3LTZZSHI4eTR1d3M0VVdpMFpxZGc2Zmw2bHVRQ0FZUklmOC04enBUeUR1c0VFbE83aUVKZWM0dlluNFltNHVYcFgxMU4yRy1qZjJWMXMyRnFWZ0E?oc=5",
-          "date": "2026-11-20",
-          "source": "BigGo Finance"
-        }
-      ]
-    },
-    {
-      "headline": "日月光規劃105億美元資本支出，因應AI需求",
-      "company": "日月光",
-      "priority": "中",
-      "impact_type": "擴廠動態",
-      "evidence_summary": "日月光擬投入大量資本支出擴展先進封裝產能，反映市場對AI應用與先進封裝的強勁需求",
-      "beli_implication": "推論倍利可能受惠於先進封裝檢測設備及應用機會增長，特別是AI缺陷分類技術",
-      "next_check": "評估日月光資本支出中設備採購的具體範圍及導入時程",
-      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
-      "sources": [
-        {
-          "id": "d56464ae998848250e",
-          "title": "Is ASE Technology's $10.5B CapEx Plan Key to Capturing AI Demand? - qz.com",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWZhLURfanNzTTRfUnNvVGt3RDE2NE1RSWo4c2ZUbnRRcks5TXE2d3FsZThHX0RRaTM2OWN4NmVTdnBHM19qQWVtZTdOZG1ISUdleDJxWG9jU1ByMkh6ZlVsVWxMSzRMZ2RPRkR4Tk9jTUlFSHlDREJCYXRlQzRyY2paQVE?oc=5",
-          "date": "2026-12-01",
-          "source": "qz.com"
-        }
-      ]
-    },
-    {
-      "headline": "檢測設備需求強勁，Camtek及牧德等業者表現突出",
-      "company": "Camtek, 牧德",
+      "headline": "AI引領檢測設備市場，Onto Innovation受關注",
+      "company": "Onto Innovation",
       "priority": "中",
       "impact_type": "檢測設備",
-      "evidence_summary": "亞太區檢測設備業者Camtek與牧德受AI檢測需求帶動股價反應強烈，顯示檢測設備市場擴張",
-      "beli_implication": "推論倍利可關切這些競爭者的技術布局及市場動態，掌握AOI與AI檢測設備趨勢",
-      "next_check": "調查Camtek和牧德最新AI檢測設備技術與應用案例",
+      "evidence_summary": "市場報告指出AI芯片與先進封裝推動檢測設備市場增長，Onto Innovation的股票獲分析師青睞。",
+      "beli_implication": "假設倍利可提升AI缺陷分類與AOI相關技術，增強競爭力。",
+      "next_check": "Onto Innovation最新AI檢測方案技術與市場策略？",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
-          "id": "c5f83ea219a4066dda",
-          "title": "【11/12 產業即時新聞】機器視覺/AOI 族群強勢表態，高階檢測需求引爆資金回補，致茂、牧德領軍奔高 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2V4MDlXWDN3SmpvRHRFeFlYYzZsd2p3OWx2c1BGVFd3S1puVzI2Rkg2MnZTd2wtd0hrOHdXVGhqSUVxdlpGbnZhb21yUXBQREdwbW92YjVpS0JFaEhuNnlhWnphTDRuQnVRMGd5UllNQm9ndU5NazFpd0s1bDY2QWpwN0RkMkY0cXAxNFFn?oc=5",
-          "date": "2026-11-12",
-          "source": "CMoney投資網誌"
+          "id": "fe7e66cfd2077db4ac",
+          "title": "Advanced Packaging Momentum Lifts Onto Innovation (NYSE:ONTO) 5% Pre-Market as Chip Equipment Rebounds - Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkFJVXU3cFpPRzNSalNDR3JCbzFNZE5kSkEwSTBSaU1rTDA4REN0eWJGMnctc2xFQ2hpcXdpZkttdVQxVkp2bkk2MXZLSUVGYzgzRTBrd2VpSVM0SVdCWWRTM0QzQW1uMDV0eGx0NDFmRzhFVmVSdGxxWUNydHF5VTIwNDRZT2dZOV8xSDl4TGh2cXk5OWp4SE1MSFhGYW9BTjM1ZGhvNjNBQURhelVmSlgyME9naEtrcVpzQXJOQkRycWJ3U2dkNDFmRXVvdmZwSXlN?oc=5",
+          "date": "2026-12-01",
+          "source": "Kalkine"
+        },
+        {
+          "id": "d218774c86f074c05d",
+          "title": "Metrology Market Growth Could Strengthen The Case For Onto Innovation Stock - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQajlLbDhvT0RDOFNFeEFKb1RiV3ZBTHliLTFoQVkteGVVNGxHUmlXQzZfaTN2djVOV1U5WkNvckxiNHc1cXZQTFRTdWFXd1luVFgyMnBqbkFaWU84WnhrOHhFLV9FNEpVNHVKa0lpdjNPbElENExtMXJhNEItQm54cmtrOXhhbFFqNTgyMjVWQy1weHVRUzBuVVcyaEZLTG0zQmRkTkU3Zm5mTnVINnlHaTMxRVMxQWdBTXk2MkJpUklwaGI5QUlGRUpZbjVmSjFxRHVqdtIB2gFBVV95cUxQLTRWYWdRWW0yNUhQUkhKYk9EcXZHdlJfMGo4aTNvT3dqSllUanNHOWhwMmVydUtqLTZOOF9zOGd2YVo1SGFvZTZnOElteTZ1SlpfNFU5YTlWcW9pRnVTcWFtakROMkhxYkU2eHh6MDAzdS11T2tCbnp5ZE00OWY2dnBORENIOFJNeExQQzEzRUkxZGlJTzFra1RCekNiTnE4WjVvekNlOHlpUWl4Nm12SjJyM1ZybTlKbXBxOEt5RFJjc3ppbGRtN25hN25sRGFmOHMyT0pCVXB0QQ?oc=5",
+          "date": "2026-12-04",
+          "source": "Simply Wall St"
         }
       ]
     }
@@ -136,50 +164,50 @@
   "actions": [
     {
       "priority": "本週優先",
+      "owner_suggestion": "FAE,業務",
+      "question": "Micron新加坡HBM封裝廠有哪些重點設備導入需求？",
+      "why": "追蹤先進封裝擴廠設備需求，發掘商機線索"
+    },
+    {
+      "priority": "持續追蹤",
+      "owner_suggestion": "研發,PM",
+      "question": "SK hynix的全晶圓檢測技術導入狀況與需求設備特性？",
+      "why": "技術趨勢指引檢測設備方向與開發重點"
+    },
+    {
+      "priority": "持續追蹤",
+      "owner_suggestion": "管理層,業務",
+      "question": "台積電亞利桑那新廠封裝及測試設備採購計劃細節？",
+      "why": "大客戶擴廠帶動設備需求，掌握投標與合作窗口"
+    },
+    {
+      "priority": "本週優先",
+      "owner_suggestion": "業務",
+      "question": "三星HBM擴產鍵合設備的具體技術規格與需求？",
+      "why": "關鍵材料設備訂單指示市場熱度及標桿客戶採購風向"
+    },
+    {
+      "priority": "持續追蹤",
       "owner_suggestion": "研發",
-      "question": "Micron新加坡HBM封裝廠導入的檢測設備技術細節為何？",
-      "why": "Micron擴廠帶動HBM先進封裝設備需求，掌握技術協助產品開發與競爭分析"
-    },
-    {
-      "priority": "本週優先",
-      "owner_suggestion": "業務",
-      "question": "Samsung追加Protec鍵合設備訂單的具體時間表與規模？",
-      "why": "有利評估關鍵先進封裝設備的市場需求及導入節奏，調整倍利銷售策略"
-    },
-    {
-      "priority": "持續追蹤",
-      "owner_suggestion": "FAE",
-      "question": "SK hynix整片晶圓檢測技術是否導入新型AOI或AI輔助缺陷分類技術？",
-      "why": "掌握先進檢測技術趨勢，有助制定技術支援方案與產品規劃"
-    },
-    {
-      "priority": "本週優先",
-      "owner_suggestion": "管理層",
-      "question": "日月光105億美元資本支出中，先進封裝設備的預估占比及重點投資項？",
-      "why": "評估公司擴廠投資趨勢，提前布局倍利的產品供應鏈與戰略定位"
-    },
-    {
-      "priority": "持續追蹤",
-      "owner_suggestion": "業務",
-      "question": "Camtek與牧德AI檢測設備技術如何影響市場競爭？",
-      "why": "競爭者新技術推動市場需求，關鍵洞察作為倍利改進與差異化發展依據"
+      "question": "Onto Innovation等品牌如何運用AI推動先進檢測設備技術？",
+      "why": "了解競爭對手AI檢測技術革新，作為研發參考依據"
     }
   ],
   "risks": [
     {
       "level": "中",
-      "title": "先進封裝設備精密度與導入時程不確定風險",
-      "detail": "新廠房設備引進與正式量產前檢測設備的驗證與導入進度存在不確定性，可能影響倍利設備市場開拓節奏"
-    },
-    {
-      "level": "低",
-      "title": "競爭加劇風險",
-      "detail": "品牌大廠如Camtek及牧德積極推動AI檢測設備技術，可能對倍利造成技術與客戶競爭壓力"
+      "title": "先進封裝設備需求不確定性",
+      "detail": "多家大廠持續擴廠，但實際設備採購與版圖尚未完全明朗，可能影響設備商供貨節奏。"
     },
     {
       "level": "中",
-      "title": "地緣政治及政策影響風險",
-      "detail": "如台積電及其它大廠在美國的擴張與政策支持，可能影響區域設備供應鏈布局與市場需求變化"
+      "title": "晶片良率檢測技術競爭加劇",
+      "detail": "各大廠投入AI及全晶圓檢測技術，競爭態勢激烈，可能壓低設備利潤空間。"
+    },
+    {
+      "level": "低",
+      "title": "全球供應鏈地緣政治影響",
+      "detail": "擴廠多集中在美國與亞洲，政治政策變化可能影響投資與設備導入時程。"
     }
   ],
   "disclaimer": "此封面僅根據公開 RSS 新聞標題進行初步推論；未交叉核對全文、企業官方公告、機型規格或客戶資訊。所列商機、產品應用、建議確認方向與風險均為假設，不代表倍利已具備相關能力、已有客戶採購需求或取得訂單。禁止放入任何未公開的 Intel／客戶或公司內部保密資料。"
