@@ -1,8 +1,34 @@
 {
-  "updated_at": "2026-12-13T10:34:20.610278+08:00",
-  "scan_status": "檢查 450 則候選；排除不相關／財經雜訊 449 則；新增 0 筆技術線索",
+  "updated_at": "2026-12-27T09:45:43.101035+08:00",
+  "scan_status": "檢查 450 則候選；排除不相關／財經雜訊 448 則；新增 2 筆技術線索",
   "method": "關鍵字候選分類，不是官方規格確認；AI週報獨立生成。",
   "signals": [
+    {
+      "id": "fb9f22c3057c52ee",
+      "company": "KLA",
+      "title": "KLA and Camtek could benefit from rising demand for chip inspection and advanced packaging tools, the article says. - Pluang",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHh0X0RoZTRDVXFLejJCQl9nbmQxN001Q3N2czQ1SkpMQUdsa094dnMzZTZSQkd3SWluOGVqalFsZUhNM2pNYVdnODhXSHZ2T3RQWlppU1V4WjM5bk4zeXZHcmI4RUlfOXlJUWM4WlJqY09DX1BuOTBud1NaTy1QMkNUamRpZU5YczBUTUZnVXZwTzVk?oc=5",
+      "source": "Pluang",
+      "technologies": [
+        "packaging"
+      ],
+      "priority": "中",
+      "evidence_level": "僅RSS標題；未核實技術能力"
+    },
+    {
+      "id": "87b3207188091528",
+      "company": "Camtek",
+      "title": "KLA and Camtek could benefit from rising demand for chip inspection and advanced packaging tools, the article says. - Pluang",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHh0X0RoZTRDVXFLejJCQl9nbmQxN001Q3N2czQ1SkpMQUdsa094dnMzZTZSQkd3SWluOGVqalFsZUhNM2pNYVdnODhXSHZ2T3RQWlppU1V4WjM5bk4zeXZHcmI4RUlfOXlJUWM4WlJqY09DX1BuOTBud1NaTy1QMkNUamRpZU5YczBUTUZnVXZwTzVk?oc=5",
+      "source": "Pluang",
+      "technologies": [
+        "packaging"
+      ],
+      "priority": "中",
+      "evidence_level": "僅RSS標題；未核實技術能力"
+    },
     {
       "id": "7653156a7611f844",
       "company": "Onto Innovation",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-13T10:34:43+08:00",
+  "generated_at": "2026-12-27T09:46:02+08:00",
   "model": "gpt-4.1-mini",
   "title": "倍利科技本週決策封面",
   "focus": {
@@ -24,139 +24,139 @@
   "basis": "最近30日公開 RSS 新聞標題（非全文）；僅引用本次候選新聞 ID",
   "priorities": [
     {
-      "headline": "Micron首套設備進駐新加坡HBM先進封裝廠",
+      "headline": "Samsung擴張德州廠至5座晶圓廠",
+      "company": "Samsung",
+      "priority": "高",
+      "impact_type": "擴廠動態",
+      "evidence_summary": "新聞指出Samsung在德州Taylor擴廠計畫涵蓋5座晶圓廠，並增設2nm以下邏輯及先進封裝支援",
+      "beli_implication": "推論：此擴廠計畫可能帶來先進封裝設備及檢測工具需求增加，值得倍利密切關注相關設備導入時程及需求動向",
+      "next_check": "Samsung先進封裝與檢測設備供應商名單及導入進度為何？",
+      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
+      "sources": [
+        {
+          "id": "82e4df47c46f32c812",
+          "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan — adds 2nm-and-below logic, HBM base dies, and packaging support - Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOTBDS3R0Z3pBUzFMUnJ3VFlseGRGUS1xTFZsTHZwT05xUjY0SzBNdzFueEk1MzhYRV9jLVNoQ19WTGVwX3BMTDF4aWp4NUo0bmlkOGxTU2drT0x5ME9peUw0ejU5ZTk0YUd6LWM2TFR0cVVHVFBkbkJmSnVmNjFOaXJ0ZUxjNlRma2p0dXpJSUVSMVdqNnZfSzM1ckhhZVl5cFRhZXM3eHdQa01RZWRRNmFLMGRid1NCQURSS0lqaW9OVjJBY1o3dGV5WEdCTUw5Z1JITERHMEpVdmpYODlQQkVKV3p6UWJaU0JCVE01NjRoaFkwU3VIQlQxdGZ1MUJySlV6NVdJM2ZBVmlaLUNXdTdXR0I5dDYxdjJEaVRoRQ?oc=5",
+          "date": "2026-12-17",
+          "source": "Tom's Hardware"
+        },
+        {
+          "id": "da62556fc8f34a7fc0",
+          "title": "Samsung Electronics expands US semiconductor push beyond foundry to advanced packaging - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHUmozY25YNUNFU1pTN3BRY1BqZ2pwb0Fab1NaVnBlVGQ3ZmV0Wk9qREp2ZUprUnZEbnFqcm9Yc2pvdFZrWGM0UnIweUFfd0QyUGYzSVM1ODc2bFVLa1k3a3B3TGc2dDRZNjZjTU4wRzE?oc=5",
+          "date": "2026-12-17",
+          "source": "머니투데이"
+        },
+        {
+          "id": "5325c2921ec47d002e",
+          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Nikkei Asia",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHNzaEhVX1dMWmlqRDdscTJTNkNjZHQwMndOUVJtb0gwQ2Q3MGJDTVV2amUyMHpmS01QVkQ5UVpRUENvWGxuN2hIaDRidDJ0TExFYXpFZmVlcHNoWWlhTkRFcE5mRHlCSFBycEgwMUVXazdWRmdkREZ0ejVRdzhkMUZIeW1aTVlsNFVqMTdQc0hNMmVwMUdWZXl1dC1CcWlfVTAzSjkzZmhhY1M3ckd1V1FlQWhSU1NETjZiV0h3?oc=5",
+          "date": "2026-12-27",
+          "source": "Nikkei Asia"
+        }
+      ]
+    },
+    {
+      "headline": "Micron斥資250億美元建美國HBM封裝廠",
       "company": "Micron",
       "priority": "高",
       "impact_type": "擴廠動態",
-      "evidence_summary": "Micron已經開始在新加坡的HBM包裝廠導入設備，顯示擴廠與量產啟動進度。",
-      "beli_implication": "推論倍利若能提供先進封裝相關檢測或量測設備，有潛在合作機會。",
-      "next_check": "Micron封裝廠導入設備具體需求與倍利相關產品的匹配程度？",
+      "evidence_summary": "Micron宣布在紐約建設25億美元人工智慧HBM封裝廠，預計2031年啟用，產能擴增明顯",
+      "beli_implication": "推論：Micron封裝產能擴張可能帶動對先進封裝自動化檢測設備的需求，倍利可追蹤相關設備導入及驗證合作機會",
+      "next_check": "Micron新建HBM封裝廠所需的檢測設備技術規格及導入時間？",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
-          "id": "7368cdedadb8880f7b",
-          "title": "Micron marks first tool move-in at Singapore HBM advanced packaging facility - Singapore Economic Development Board (EDB)",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjZ6clZHX1Z6QkhFS2xfa2o1OHgxMDZ6QWU5OTM5eEIyTnJ2aHZucm4tTGd3c3lsR3JsLXhqTmcwQXJfVURaTnhSZGlWbTZVY3VVMmNaZm5yN3AxbmpjVGN4WVRpaG9rSW11UjdQZ2J5ZVc3c0hFVjZXSDhuQ0FIOHE1LU9MVFJCMHNQVFZQV3FLdlgwR1NWc3A0TmJTa3pVOHd0QUthS2RKS1FwcnNxaUV0T1BBc1RNRUNmNg?oc=5",
-          "date": "2026-11-20",
-          "source": "Singapore Economic Development Board (EDB)"
+          "id": "16726f81e0c13aef66",
+          "title": "Micron announces $25 billion HBM packaging facility in New York state — site expected to begin production in 2031, create 18,000 jobs - Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRWI0WmNQelBEUUZUekE3aTVQYWlmSlduSHFOU1FMbkUwSC0yV1ZlOFRHVEUtMXVDTHlIai04djZhR2R6cGtGV0RXNGpSYUVVdjhOSkViMDBTTEo5OTZfdVgycHdhVGZ5YlBUb3lyRTJBeDkxSFMwT0ZlN3A5UW5ESjJxU0hVNEllVENLNFVkNWlrUDUyVEs3WGg5WE1MV2NiQlY2T3dXYmxUbldlNExIN25zTDlYQUFrUlh1YkZObUVwY3dxV3JNcUZEUHpULTRPRnBTX28ybkUycW1rc3FEWU82ZGdiRFpCVWpCdE54RW1tbFotemQ4ZHNLZVRicWpQdGJvWksxUWNXeFRqVlJ4TmRPZHBNRl9DMFE?oc=5",
+          "date": "2026-12-17",
+          "source": "Tom's Hardware"
         },
         {
-          "id": "7d301230fcabe92560",
-          "title": "Micron's First Tool Moves Into Singapore HBM Plant as Taoyuan Labor Standoff Becomes Biggest Variable for Expansion - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KYmFnYlhwQlp0MnhvMGhubkRaNUppLUY4c0RkT0JiOXBuLVAxRTFyUi1wVzZxa3VzOTVCQUVMX3RxYnVTWmxRTldHSjVxRWtsUVdRVGJ0aDFMMzROczR4QjA0M3hrbUN3Rk92Vk5hOXZndGNCV0E?oc=5",
-          "date": "2026-11-20",
-          "source": "BigGo Finance"
+          "id": "7ab7324d6b5d89fcc9",
+          "title": "Micron to build HBM products in upstate New York - Electronic Products & Technology",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RZUFWcWZfclVXa215a2lCa3g5NFhEVTlYajY0YUhhRDZFaUd2YkNiOE1JemptWTlBbWNXVTZUQTBfclN5R2ZDazFFelB4dElZa2xOQmlRRzlrTDg4b1NzSkdfYjhFNERlQWExd3ZTMV9rNVM4SHFZ?oc=5",
+          "date": "2026-12-24",
+          "source": "Electronic Products & Technology"
         },
         {
-          "id": "488cb5aec46fe4a0e2",
-          "title": "US Micron moves first tool into Singapore HBM packaging plant, output due early 2027 - TNGlobal",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmtGSGVTNm83ZGl1eXRRb0JBZTROdG01T3B2SWNmV1c4NGI4Mk9ndHl4R24xN3RFdHFRUDBZMlE3MzRvZWszMTZnTnVPd2dBY2ZlZTlsUXJGU1c0c0lOSDh3YzZSeHRNbm1hNEVkT3RrNXV2RFF5NXpUSTV3NEpmanBvcHYwU0lMQjRHMjhtS1EzNnhIVFVXdVpoVkktZ2V4MVZ4MGtWZU1XZ0hnMUhhNC1sWnhKc1AxbGp3?oc=5",
-          "date": "2026-11-20",
-          "source": "TNGlobal"
+          "id": "90f523d2a1549d2afb",
+          "title": "Inside Micron’s US$25bn AI HBM Packaging Hub in Marcy, NY - Technology Magazine",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnczUVVfTU9weUtmRHFTakd5QTNqWE9oMDdzLUJpdk5xZnZDejNyYmtVYXFERzk0TVRva3VOZHBCWnRIeFlVTE8tWXEyUHNBQW5KeWJhRXNHTmVPVWJ1MUg1bjJVakRqeVN6LUdGTEVpLWpXeGZEd2ZiRnIzb1NCYVJIZFRnWnVxYkpDT1hLRkNUd1NB?oc=5",
+          "date": "2026-12-18",
+          "source": "Technology Magazine"
         }
       ]
     },
     {
-      "headline": "SK hynix推動全晶圓檢測提升晶片良率",
-      "company": "SK hynix",
+      "headline": "牧德AI檢測設備訂單突破20億元",
+      "company": "牧德",
+      "priority": "中",
+      "impact_type": "商機線索",
+      "evidence_summary": "牧德切入先進封裝檢測，且AI檢測設備訂單已突破20億元，且有AMD認證支持",
+      "beli_implication": "推論：先進AI檢測技術成熟且商機增加，倍利可評估在ADC及AOI領域的技術追趕與合作潛力",
+      "next_check": "牧德AI檢測技術細節及目前客戶結構為何？",
+      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
+      "sources": [
+        {
+          "id": "00b1e5a402326032f0",
+          "title": "牧德科技切入先進封裝檢測 在手訂單衝破20億元 - 商傳媒 - SUN MEDIA",
+          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQM0JqZk8wV1dEcV9YUnpXd1k0S3EtMEc2UFMwdUc5WTNMNlR5blNQVVFiWE1WLU9malV3ZVJDQ3p6c0ZZS2puMi1SVG5tN3Rma3hEdVI0ZFBjSXZQYzh4YWdqYlBLZjIzR2Q5S2xyWU1KSkxVdFdMSGRYOGVpMUJ6bFRtS3hUS254UXY4M1ltaFhBOEx6dV9RUXFoNU9sWExVOHFTYldtMFFhZDlZbklSNnY4QWxRMExrd3NXbWlwS3pPMmZhTk5HeEhnckdlQXJVOU40NldpcGhISjdheS1hVmVCbUFwbm5adXZDdW92UFpxZXhhN0ppS0dzWmNWZ2tEcmZfNloxNUs5WXRvWnBSdGVDeTR4Wmx4TDVlZ1hGdEQ2cDRCNGtCWVlsS1h4VnJVanl5cWJrNGduMlNWaUFyT2ZsSHcxWmE5d2NZX1pPcUd1TUdrY0dDLWt3?oc=5",
+          "date": "2026-12-23",
+          "source": "商傳媒 - SUN MEDIA"
+        },
+        {
+          "id": "40b32efea7716ff101",
+          "title": "【12:43 即時新聞】牧德(3563)亮燈漲停，AI檢測設備題材受關注 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX19qVm11SnpSWDdBbzZXYWFJVW5RS0ZVVjdqS3dYNnpGY0pYVEtVRXdLUjZUUmw0Ri1hWkhWaGNVWS1udzNxallHRGsyUGxCaVcxY3U5ekoyUkNEM2NHTFBGZk12YVJMZVpuOElVMnNuRWdMeWZyUnVKZDF2WEZmUVdyWTVwMjdodEZpYmVR?oc=5",
+          "date": "2026-12-03",
+          "source": "CMoney投資網誌"
+        },
+        {
+          "id": "7e1c356a6397b0d0ed",
+          "title": "牧德通過 AMD 相關設備認證，訂單滿載、交期延至八個月 - TechNews 科技新報",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2drM201UUhxbkZwT3VQS0dMX1QtOVFXalF5bThHWTdOcFpyOWxFRFBMY1lQT1dIaFFGeEkyX250NWdCTDB6eGVSX0Z4RmxPTnM2NkVGcm1jTHhuOHIyMlJvcUdaLXZWV2dPdkFIYUVOWG5KeWJqY0R0WERoWmpxM1dKbFpCUkV5em5ubHRaTzVBaXg5NGZDN3lId3JJZzQ?oc=5",
+          "date": "2026-12-22",
+          "source": "TechNews 科技新報"
+        }
+      ]
+    },
+    {
+      "headline": "新型X-Ray非破壞晶片通道檢測技術出現",
+      "company": "多家公司",
       "priority": "中",
       "impact_type": "技術趨勢",
-      "evidence_summary": "SK hynix工程師積極推動晶圓級檢測新技術，關注良率提升相關技術演進。",
-      "beli_implication": "推論倍利可關注AI缺陷分類及先進檢測設備的開發以因應晶圓檢測市場需求。",
-      "next_check": "SK hynix全晶圓檢測技術的設備選型及應用場景詳情？",
+      "evidence_summary": "中國科學家發明0.1奈米非破壞性X-Ray檢測系統，能檢測埋藏晶體管通道并提升良率",
+      "beli_implication": "推論：先進X-Ray與CT檢測技術提升，可能改變晶片檢測需求，倍利可持續關注技術發展及可能的應用場景",
+      "next_check": "此技術商用推動狀況及其他國際廠商反應？",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
-          "id": "48a41995367b38cb5d",
-          "title": "South Korea's MIR Tech Takes On Chip Yield: A 33-Year SK Hynix Engineer Bets on Full-Wafer Inspection - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZlVXRzNoZDgxZDNsNjU1YkFPY2ZOXzN0R2Q3LTZZSHI4eTR1d3M0VVdpMFpxZGc2Zmw2bHVRQ0FZUklmOC04enBUeUR1c0VFbE83aUVKZWM0dlluNFltNHVYcFgxMU4yRy1qZjJWMXMyRnFWZ0E?oc=5",
-          "date": "2026-11-20",
-          "source": "BigGo Finance"
-        },
-        {
-          "id": "8495200fc46d32dbf3",
-          "title": "South Korea's SK Hynix Says HBM Drove 42.8% of Chip Exports; 'Trinity Fab' to Broaden Supplier Ecosystem - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTZNUWpfTzVqRFg2bWpCbWVtS0x1SC1tMEVma0xkNkt4Sjh4OXB0cHNZdUtoUXVEMHlDWlFMQmNJcGRuYmhxSjlGdFhfYkRlSFo2SVZqS3hKX2twYW14eFI2ZTVRMnM4dHVFRWFmQmNEeWNyenc?oc=5",
-          "date": "2026-11-19",
-          "source": "BigGo Finance"
+          "id": "98d3f5ed27f4c91fd7",
+          "title": "Chinese Scientists Have Found A Way To Inspect Buried Transistor Channels And Boost Chip Yields Through A 0.1nm Non-Destructive X-Ray Inspection System - Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BcmltdlZlMURxQnJnNjRUNUxrNzFaTFZWZmFzMTQ0OVZFWC0tVkNldVRTcnpQeFlUdkhOd2twTGlIYlRWcy1QQ2l0U2VXT21sbVJTV0dKT1hBTVBzNTJqUTh0eVpwSmZzaWFHSV8yby1Xb01vbzlSczBB0gF_QVVfeXFMT2Fob3ZIbVRlcktQUXhsNzhkbHhPY09DalZ1LXg2dFFGSzhLRzk0Nnd5Ql9OMjgyNGJuaTVBUWZIdjBiUWFyS21Eb3g2a3N4ZzJ4d2U5dUpTZVl2R3RrVXVINTdDTTRjNVdub3hpYWNpWkd5VnM2aWtpNzFBMWVWRQ?oc=5",
+          "date": "2026-12-10",
+          "source": "Wccftech"
         }
       ]
     },
     {
-      "headline": "台積電亞利桑那廠持續擴廠建設",
-      "company": "台積電",
-      "priority": "高",
-      "impact_type": "擴廠動態",
-      "evidence_summary": "台積電亞利桑那廠持續進行擴建，並舉行擴廠典禮，擴廠帶動設備及封裝需求。",
-      "beli_implication": "假設倍利可從先進封裝和檢測設備角度追蹤設備導入機會。",
-      "next_check": "台積電亞利桑那廠擴建具體封裝與檢測設備需求進度？",
-      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
-      "sources": [
-        {
-          "id": "c778d299aa568f6b71",
-          "title": "TSMC Phoenix Expansion Advances Semiconductor Manufacturing - Signals AZ",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2RjSk5YTzFMM0ZLQVExYzluV0Q1dUhnVVdIM3pxSlduMWtsN1lJeFBuRHdTLXFZN0xjbUZkYTdaTUFZb3NuMTRyVy04d0VDQ0VHV0F3WndhMlp3M3VLZVRBWE9iSVNSOVUwVjc2ZkpUb1VzSU5sakd0aW5EdFQxSURyZlhCdno0Q2NQSDVGN0hEYlFaOFFlTzQ3WQ?oc=5",
-          "date": "2026-12-11",
-          "source": "Signals AZ"
-        },
-        {
-          "id": "2188063540280f86f4",
-          "title": "TSMC breaks ground on fifth Arizona semiconductor fab as US investment reaches $265bn - Cleanroom Technology",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeng1LVpCcUhxU0htU3U2UVo1aWlteExKQnJBZlBBcVNsTVc5TzRDY3FGT3Z0cWZ5dmVnVHJCUnBadEpXZ3Q4LUpuLXBTVHNNcUl1c3hNYlRPR1RNSVJQc2Fncm5rdWZqWXBSZlVIRDZQalhkeUkzT05Fb1dFZWNRRk5zblQ3WFlmMktYTmJ3?oc=5",
-          "date": "2026-12-09",
-          "source": "Cleanroom Technology"
-        },
-        {
-          "id": "0909924c297b151e65",
-          "title": "[News] Trump to Join TSMC’s Arizona Expansion Ceremony; Jensen Huang’s Possible Visit, Fab Plans in Focus - TrendForce",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdEpfd2RrbG1mYy1hS2xVSDVQSUVob29reXVQYVU2NXl2bHU0NWdaU2hXQ2ZMaFZUOWh2dkJiTFBtblVmQnF4eUpsZUd4V2tlWEhhY21wZWIxU1VrcFFhaUNPS2ZNUHA3T3F6ZTZqRXNPNEVKSTVsdjVCWTdBZ2VmVnZoOWF2d2k0ZlpGUWFSdGtBWHh3QWZRaWNaSGEzaFV4ZUt0cTE1TzBERGwyZ0hENTRyaTU2VXJGOTR0V09VQ2RKOU5tU2hHN0phUkZjWFNxZWFZNmlUWkFuY28?oc=5",
-          "date": "2026-11-26",
-          "source": "TrendForce"
-        }
-      ]
-    },
-    {
-      "headline": "三星為HBM擴產追加Protec Bonding設備訂單",
-      "company": "Samsung",
+      "headline": "全球晶片檢測設備需求見升溫",
+      "company": "KLA",
       "priority": "中",
-      "impact_type": "擴廠動態",
-      "evidence_summary": "三星在HBM產能擴充中追加專用鍵合設備訂單，顯示先進封裝設備需求增加。",
-      "beli_implication": "推論倍利應留意HBM及PoP封裝檢測相關設備需求變化。",
-      "next_check": "三星HBM線路新增設備型號及採購趨勢？",
+      "impact_type": "商機線索",
+      "evidence_summary": "新聞提及KLA及Camtek 將受益於晶片檢測與先進封裝工具需求提升",
+      "beli_implication": "推論：全球檢測設備市場擴大，倍利可觀察主要競品動態與技術趨勢，調整產品策略",
+      "next_check": "主要競品近期產品發布及技術創新動態為何？",
       "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
       "sources": [
         {
-          "id": "f298155294f183ee64",
-          "title": "Samsung Orders Additional Protec Bonding Equipment for HBM Expansion - THE ELEC, Korea Electronics Industry Media",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vQW03aXFYZnBKdTlTOTRsZXN6UTlzSGNCQ1Iydng1dUd0X0FlOE4tb2FSU20yTEhtd1k0T3dTSXlIR1MyVXBVa0hnd0dvOVNjQVF6dUx5Y2twTjQtRjZfQlFYekR6VEE?oc=5",
-          "date": "2026-11-22",
-          "source": "THE ELEC, Korea Electronics Industry Media"
-        }
-      ]
-    },
-    {
-      "headline": "AI引領檢測設備市場，Onto Innovation受關注",
-      "company": "Onto Innovation",
-      "priority": "中",
-      "impact_type": "檢測設備",
-      "evidence_summary": "市場報告指出AI芯片與先進封裝推動檢測設備市場增長，Onto Innovation的股票獲分析師青睞。",
-      "beli_implication": "假設倍利可提升AI缺陷分類與AOI相關技術，增強競爭力。",
-      "next_check": "Onto Innovation最新AI檢測方案技術與市場策略？",
-      "evidence_level": "僅 RSS 標題線索，未查證新聞全文",
-      "sources": [
-        {
-          "id": "fe7e66cfd2077db4ac",
-          "title": "Advanced Packaging Momentum Lifts Onto Innovation (NYSE:ONTO) 5% Pre-Market as Chip Equipment Rebounds - Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkFJVXU3cFpPRzNSalNDR3JCbzFNZE5kSkEwSTBSaU1rTDA4REN0eWJGMnctc2xFQ2hpcXdpZkttdVQxVkp2bkk2MXZLSUVGYzgzRTBrd2VpSVM0SVdCWWRTM0QzQW1uMDV0eGx0NDFmRzhFVmVSdGxxWUNydHF5VTIwNDRZT2dZOV8xSDl4TGh2cXk5OWp4SE1MSFhGYW9BTjM1ZGhvNjNBQURhelVmSlgyME9naEtrcVpzQXJOQkRycWJ3U2dkNDFmRXVvdmZwSXlN?oc=5",
-          "date": "2026-12-01",
-          "source": "Kalkine"
-        },
-        {
-          "id": "d218774c86f074c05d",
-          "title": "Metrology Market Growth Could Strengthen The Case For Onto Innovation Stock - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQajlLbDhvT0RDOFNFeEFKb1RiV3ZBTHliLTFoQVkteGVVNGxHUmlXQzZfaTN2djVOV1U5WkNvckxiNHc1cXZQTFRTdWFXd1luVFgyMnBqbkFaWU84WnhrOHhFLV9FNEpVNHVKa0lpdjNPbElENExtMXJhNEItQm54cmtrOXhhbFFqNTgyMjVWQy1weHVRUzBuVVcyaEZLTG0zQmRkTkU3Zm5mTnVINnlHaTMxRVMxQWdBTXk2MkJpUklwaGI5QUlGRUpZbjVmSjFxRHVqdtIB2gFBVV95cUxQLTRWYWdRWW0yNUhQUkhKYk9EcXZHdlJfMGo4aTNvT3dqSllUanNHOWhwMmVydUtqLTZOOF9zOGd2YVo1SGFvZTZnOElteTZ1SlpfNFU5YTlWcW9pRnVTcWFtakROMkhxYkU2eHh6MDAzdS11T2tCbnp5ZE00OWY2dnBORENIOFJNeExQQzEzRUkxZGlJTzFra1RCekNiTnE4WjVvekNlOHlpUWl4Nm12SjJyM1ZybTlKbXBxOEt5RFJjc3ppbGRtN25hN25sRGFmOHMyT0pCVXB0QQ?oc=5",
-          "date": "2026-12-04",
-          "source": "Simply Wall St"
+          "id": "0f098709d60ee8b42c",
+          "title": "KLA and Camtek could benefit from rising demand for chip inspection and advanced packaging tools, the article says. - Pluang",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHh0X0RoZTRDVXFLejJCQl9nbmQxN001Q3N2czQ1SkpMQUdsa094dnMzZTZSQkd3SWluOGVqalFsZUhNM2pNYVdnODhXSHZ2T3RQWlppU1V4WjM5bk4zeXZHcmI4RUlfOXlJUWM4WlJqY09DX1BuOTBud1NaTy1QMkNUamRpZU5YczBUTUZnVXZwTzVk?oc=5",
+          "date": "2026-12-25",
+          "source": "Pluang"
         }
       ]
     }
@@ -164,50 +164,50 @@
   "actions": [
     {
       "priority": "本週優先",
-      "owner_suggestion": "FAE,業務",
-      "question": "Micron新加坡HBM封裝廠有哪些重點設備導入需求？",
-      "why": "追蹤先進封裝擴廠設備需求，發掘商機線索"
-    },
-    {
-      "priority": "持續追蹤",
-      "owner_suggestion": "研發,PM",
-      "question": "SK hynix的全晶圓檢測技術導入狀況與需求設備特性？",
-      "why": "技術趨勢指引檢測設備方向與開發重點"
-    },
-    {
-      "priority": "持續追蹤",
-      "owner_suggestion": "管理層,業務",
-      "question": "台積電亞利桑那新廠封裝及測試設備採購計劃細節？",
-      "why": "大客戶擴廠帶動設備需求，掌握投標與合作窗口"
+      "owner_suggestion": "業務",
+      "question": "Samsung與Micron擴廠的設備需求及導入時程為何？",
+      "why": "因擴廠計畫可能帶來設備採購機會，掌握時間可快速布局業務"
     },
     {
       "priority": "本週優先",
-      "owner_suggestion": "業務",
-      "question": "三星HBM擴產鍵合設備的具體技術規格與需求？",
-      "why": "關鍵材料設備訂單指示市場熱度及標桿客戶採購風向"
+      "owner_suggestion": "研發/FAE",
+      "question": "牧德AI檢測設備技術與應用領域具體細節？",
+      "why": "確認競爭對手AI缺陷分類能力及可能形成的技術壁壘"
     },
     {
       "priority": "持續追蹤",
-      "owner_suggestion": "研發",
-      "question": "Onto Innovation等品牌如何運用AI推動先進檢測設備技術？",
-      "why": "了解競爭對手AI檢測技術革新，作為研發參考依據"
+      "owner_suggestion": "技術研究",
+      "question": "0.1奈米非破壞X-Ray技術的商用推動與競爭態勢？",
+      "why": "判斷技術趨勢對目前檢測技術的衝擊與機會"
+    },
+    {
+      "priority": "持續追蹤",
+      "owner_suggestion": "管理層/業務",
+      "question": "KLA、Camtek等競品最新產品策略與客戶布局狀況？",
+      "why": "評估競爭態勢與自家策略調整可能"
+    },
+    {
+      "priority": "本週優先",
+      "owner_suggestion": "PM/業務",
+      "question": "倍利內部在ADC與AOI領域的技術佈局及差距？",
+      "why": "因AI檢測設備商機上升需掌握自家競爭力定位"
     }
   ],
   "risks": [
     {
       "level": "中",
-      "title": "先進封裝設備需求不確定性",
-      "detail": "多家大廠持續擴廠，但實際設備採購與版圖尚未完全明朗，可能影響設備商供貨節奏。"
+      "title": "國際競品技術快速演進風險",
+      "detail": "競爭廠商如KLA、牧德積極部署AI檢測等先進技術，若倍利反應不及，可能錯失先進封裝檢測市場商機"
     },
     {
       "level": "中",
-      "title": "晶片良率檢測技術競爭加劇",
-      "detail": "各大廠投入AI及全晶圓檢測技術，競爭態勢激烈，可能壓低設備利潤空間。"
+      "title": "供應鏈與設備驗證延遲風險",
+      "detail": "主要晶圓廠與封測廠的擴廠計畫視設備導入及驗證時程進展，如遇延遲或變動，將影響後端設備需求與交期安排"
     },
     {
-      "level": "低",
-      "title": "全球供應鏈地緣政治影響",
-      "detail": "擴廠多集中在美國與亞洲，政治政策變化可能影響投資與設備導入時程。"
+      "level": "中",
+      "title": "新興檢測技術替代風險",
+      "detail": "非破壞性奈米級X-Ray檢測技術若快速成熟並被市場接受，傳統檢測方法及設備可能面臨被替代風險"
     }
   ],
   "disclaimer": "此封面僅根據公開 RSS 新聞標題進行初步推論；未交叉核對全文、企業官方公告、機型規格或客戶資訊。所列商機、產品應用、建議確認方向與風險均為假設，不代表倍利已具備相關能力、已有客戶採購需求或取得訂單。禁止放入任何未公開的 Intel／客戶或公司內部保密資料。"

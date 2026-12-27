@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T10:34:06.136173+08:00",
-  "scan_status": "6 個廠區已執行搜尋；雜訊排除 9 則；新增 7 筆；AI 比對完成（僅標題層級，須人工查證）；RSS 警告 0 項",
+  "updated_at": "2026-12-27T09:45:38.056404+08:00",
+  "scan_status": "6 個廠區已執行搜尋；雜訊排除 6 則；新增 2 筆；AI 比對完成（僅標題層級，須人工查證）；RSS 警告 0 項",
   "warnings": [],
   "proposals": [
     {
@@ -56,6 +56,42 @@
       "proposed_stage": "設備進駐",
       "ai_status": "AI初步比對（未查核）",
       "relevance": "低"
+    },
+    {
+      "id": "f4ac1ce6842e0c37",
+      "project_id": "tsmc-az-fab2",
+      "project_name": "Arizona Fab 2",
+      "current_stage": "設備進駐",
+      "current_summary": "台積電於 2026 年第三季法說表示第二廠建築工程已完成，正在進行設備搬入與安裝。",
+      "latest_verified": "2026-10-15",
+      "title": "TSMC Breaks Ground on Fifth Arizona Fab, Unveils South Campus in North Phoenix - Real Estate Daily News",
+      "source_date": "2026-12-07",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3RLa0lMSUpZQWdfLUZ2dlhGS1ZTeHZKV3E1ZlJiYi1oQjg4dXFUSUJmUmgzYXdncUltSzBUMVhwdzBoSlNkUHhVTFZ6eDNTeWxfelNCV1R1MUlINnNIUXhEd0twclF2WDJNUnA4d1VpejBHZ1VoempneEMyQXUxTmpOVGZ1UE9PdlJEYWd0Zm9wVWRyRnZWZUVMNWJwU1V3YW15WUJiVnpoUU9pRTlRZA?oc=5",
+      "source_name": "Real Estate Daily News",
+      "status": "pending",
+      "first_seen": "2026-12-27T09:45:38.056404+08:00",
+      "comparison": "標題為Fab 5開工及南園區揭牌，Fab 2仍為設備進駐，標題未證明Fab 2階段變更",
+      "proposed_stage": "保持原階段",
+      "ai_status": "AI初步比對（未查核）",
+      "relevance": "中"
+    },
+    {
+      "id": "868ee97bce20ca5e",
+      "project_id": "tsmc-az-fab2",
+      "project_name": "Arizona Fab 2",
+      "current_stage": "設備進駐",
+      "current_summary": "台積電於 2026 年第三季法說表示第二廠建築工程已完成，正在進行設備搬入與安裝。",
+      "latest_verified": "2026-10-15",
+      "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab - Construction Dive",
+      "source_date": "2026-12-07",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOXRfZ0NWMWJvQnJuYmNWRUNweHR5dVpoN1pCS21kMGNMT25USVRvbXJHRC04RzFBWVdtaHpsbVlNcU0wakx3Wk4zb2FyQ3BQZGdWZ1VIY080Nnh2VENkeHBGN1hqSVdENjhDOXdoanpQYmFMb25pTXNyTThnZ1NSbzhsV3FZc3JsV24yLU1ZVWlWdEtK?oc=5",
+      "source_name": "Construction Dive",
+      "status": "pending",
+      "first_seen": "2026-12-27T09:45:38.056404+08:00",
+      "comparison": "標題稱Fab 5開工與新投資計劃，與Fab 2設備進駐未有明顯進度更新關聯",
+      "proposed_stage": "保持原階段",
+      "ai_status": "AI初步比對（未查核）",
+      "relevance": "中"
     },
     {
       "id": "af01dc65241d9789",

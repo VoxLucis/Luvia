@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-13T02:34:20.823710+00:00",
+  "updated_at": "2026-12-27T01:45:43.325456+00:00",
   "method": "官方公開頁面文字擷取；片段為自動候選，絕不直接寫入已核實能力。網站不可讀取時保留既有人工核實證據。",
   "pages": [
     {
       "company": "KLA",
       "url": "https://ir.kla.com/news-events/press-releases/detail/9/kla-announces-enhanced-portfolio-of-systems-for-advanced",
-      "checked_at": "2026-12-13T02:34:20.823710+00:00",
+      "checked_at": "2026-12-27T01:45:43.325456+00:00",
       "status": "fetched",
       "matches": {
         "3d": {
@@ -34,7 +34,7 @@
     {
       "company": "Camtek",
       "url": "https://www.camtek.com/markets/advanced-packaging/",
-      "checked_at": "2026-12-13T02:34:20.823710+00:00",
+      "checked_at": "2026-12-27T01:45:43.325456+00:00",
       "status": "fetched",
       "matches": {
         "3d": {
@@ -63,7 +63,7 @@
     {
       "company": "Camtek",
       "url": "https://www.camtek.com/products/eaglet-ap/",
-      "checked_at": "2026-12-13T02:34:20.823710+00:00",
+      "checked_at": "2026-12-27T01:45:43.325456+00:00",
       "status": "fetched",
       "matches": {
         "3d": {
@@ -91,7 +91,7 @@
     {
       "company": "Onto Innovation",
       "url": "https://ontoinnovation.com/products/dragonfly-g3/",
-      "checked_at": "2026-12-13T02:34:20.823710+00:00",
+      "checked_at": "2026-12-27T01:45:43.325456+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {
@@ -124,18 +124,18 @@
           "excerpts": [
             "cal Dimension (OCD) and Film metrology products to help ensure accuracy and repeatability for semiconductor manufacturers worldwide. Lithography Advanced packaging steppers designed to tackle manufacturing challenges, maximizing throughput while ensuring high resolution and precise overlay Process Control & Analytics Software Empowering digital transformation in semiconductor manufactu",
             "ftware connects data for competitive advantage and industry 4.0 success. Market Segments Wafer & Panel Manufacturing CMOS Technologies Specialty Advanced Packaging Industrial A–Z Products Index Worldwide Reach Find Local Support: Select Your Country: China Europe Global Japan (日本) Korea Malaysia Singapore Taiwan USA Vietnam Customer Success Service Programs Providing world-class custom",
-            "by AI, MEMs, analog and compound semiconductor technologies Resources by Market Segment Wafer & Panel Manufacturing CMOS Technologies Specialty Advanced Packaging Industrial Browse All Resources Upcoming Events SEMICON Europa Dec 9 — Dec 11, 2026 Onto Innovation is a proud exhibitor at SEMICON Japan. Read More News & Updates 11/16/26 Onto Innovation Announces $400 Million Share Repurc"
+            "by AI, MEMs, analog and compound semiconductor technologies Resources by Market Segment Wafer & Panel Manufacturing CMOS Technologies Specialty Advanced Packaging Industrial Browse All Resources Upcoming Events SEMICON Korea Feb 17 — Feb 19, 2027 Onto Innovation is a proud exhibitor at SEMICON Korea. Read More News & Updates 11/16/26 Onto Innovation Announces $400 Million Share Repurc"
           ]
         }
       },
       "changed_since_last_scan": true,
       "page_title": "Sub-Micron 2D/3D Inspection + Metrology System | Onto Innovation",
-      "page_text_hash": "52404a5934267cd00b230189a5b938bef346e23601a0db452288f70d7856befd"
+      "page_text_hash": "ab287e21ae6bdbcfae7fca75e21cb5b56efb2246bb0d78ffdfbdc8c5f26ea065"
     },
     {
       "company": "由田",
       "url": "https://www.utechzone.com.tw/",
-      "checked_at": "2026-12-13T02:34:20.823710+00:00",
+      "checked_at": "2026-12-27T01:45:43.325456+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {
@@ -147,14 +147,14 @@
           ]
         }
       },
-      "changed_since_last_scan": true,
+      "changed_since_last_scan": false,
       "page_title": "由田新技股份有限公司",
       "page_text_hash": "cc8a1ac2e95f41739926cf520ec815ed12e56be8abb840a4e60b7cca92496891"
     },
     {
       "company": "牧德",
       "url": "https://www.machvision.com.tw/",
-      "checked_at": "2026-12-13T02:34:20.823710+00:00",
+      "checked_at": "2026-12-27T01:45:43.325456+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {
@@ -180,14 +180,14 @@
           ]
         }
       },
-      "changed_since_last_scan": true,
+      "changed_since_last_scan": false,
       "page_title": "MACHVISION｜PCB & 半導體光學檢測設備專家 — AOI、AVI、3D 檢測",
       "page_text_hash": "700f718962dbfdadee4e93fc9877246ca764d682bd5955aa405cbc04fcfc2fbc"
     },
     {
       "company": "SixSense",
       "url": "https://www.sixsense.ai/product/",
-      "checked_at": "2026-12-13T02:34:20.823710+00:00",
+      "checked_at": "2026-12-27T01:45:43.325456+00:00",
       "status": "fetched",
       "matches": {
         "aoi": {

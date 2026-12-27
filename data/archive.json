@@ -28,5 +28,10 @@
     "date": "2026-12-13",
     "file": "data/archive/2026-12-13.json",
     "count": 450
+  },
+  {
+    "date": "2026-12-27",
+    "file": "data/archive/2026-12-27.json",
+    "count": 450
   }
 ]
